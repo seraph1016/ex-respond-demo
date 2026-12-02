@@ -167,7 +167,7 @@ async function init() {
   demo = config.demo;
   if (demo) {
     $("#mode-today").hidden = true;
-    $("#demo-note").textContent = "공개 데모입니다. 받아 둔 과거 자료로 만든 시연이며, 실시간 자료와 연락처는 넣지 않았습니다. 실제 대응에는 쓰지 마세요.";
+    $("#demo-note").textContent = "공개 데모입니다. 받아 둔 과거 자료로 만든 시연이며 실시간 자료는 쓰지 않습니다. 실제 대응에는 쓰지 마세요.";
     $("#demo-note").hidden = false;
   }
   form.elements.route.append(...routes.map((r) => option(r.name)));
