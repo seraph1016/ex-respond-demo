@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>EX-RESPOND · 대응 시나리오</title>
+  <meta name="theme-color" content="#ffffff">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <img src="/icon.svg" alt="" width="36" height="36">
+      <div>
+        <h1>EX-RESPOND</h1>
+        <p>고속도로 사고 대응 시나리오</p>
+      </div>
+    </div>
+    <div class="modes" role="tablist" aria-label="입력 방식">
+      <button type="button" role="tab" id="mode-direct" aria-selected="true">직접 입력</button>
+      <button type="button" role="tab" id="mode-today" aria-selected="false">오늘 사고 <b id="today-count"></b></button>
+      <button type="button" role="tab" id="mode-history" aria-selected="false">과거 사고</button>
+    </div>
+    <div class="top-side">
+      <button type="button" id="alert-open" class="bell">사고 알림 <b id="alert-count">0</b></button>
+      <button type="button" id="alert-demo">알림 시연</button>
+      <p class="disclaimer">의사결정 <strong>지원</strong>용 · 자동 실행 없음 · 최종 결정은 운영자</p>
+    </div>
+  </header>
+
+  <p class="demo-note" id="demo-note" role="note" hidden></p>
+
+  <aside class="popup" id="alert-popup" role="dialog" aria-label="사고 알림" hidden>
+    <div class="popup-head">
+      <h2 id="alert-title">새 사고 알림</h2>
+      <button type="button" id="alert-close" aria-label="알림 창 닫기">✕</button>
+    </div>
+    <p class="hint" id="alert-status"></p>
+    <ul id="alert-list"></ul>
+  </aside>
+
+  <form id="form" aria-label="사고 입력">
+    <div class="searchbar">
+      <label class="seg">노선<select name="route"></select></label>
+
+      <div id="direct-fields" class="group">
+        <label class="seg">방향<select name="direction"></select></label>
+        <label class="seg">이정 (km)<input name="km" inputmode="decimal" placeholder="예: 374" autocomplete="off"></label>
+      </div>
+
+      <div id="history-fields" class="group" hidden>
+        <label class="seg">날짜<select name="history"></select></label>
+        <label class="seg wide">사고<select name="pick"></select></label>
+      </div>
+
+      <label class="seg">차단 차로<input name="blocked" placeholder="갓길 · 2 · 1,2 · 전면" autocomplete="off"></label>
+      <button type="submit" class="primary">시나리오 만들기</button>
+    </div>
+
+    <div class="options">
+      <div class="pick-row">
+        <span class="row-name">편도 차로 수</span>
+        <div class="chips" id="lane-chips" role="group" aria-label="편도 차로 수"></div>
+        <input type="hidden" name="lanes">
+        <span class="hint" id="lane-note" role="status"></span>
+      </div>
+      <div class="pick-row">
+        <span class="row-name">차단 차로</span>
+        <div class="chips" id="block-chips" role="group" aria-label="차단 차로 빠른 선택"></div>
+      </div>
+      <label id="type-field">유형<select name="type"></select></label>
+      <label>발생 위치<select name="place"></select></label>
+    </div>
+    <p class="hint" id="pick-text"></p>
+    <p class="error" id="error" role="alert" hidden></p>
+  </form>
+
+  <section class="today" id="today" aria-label="오늘 사고" hidden>
+    <div class="today-head">
+      <p class="hint" id="today-status" role="status"></p>
+      <button type="button" id="today-refresh">새로고침</button>
+    </div>
+    <ul id="today-list"></ul>
+  </section>
+
+  <main class="results" id="results" aria-live="polite">
+    <p class="empty">위에서 사고를 입력하고 <strong>시나리오 만들기</strong>를 누르세요.</p>
+  </main>
+</body>
+</html>

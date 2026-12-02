@@ -1,0 +1,6168 @@
+{
+  "source": "facilities_ramps",
+  "apiPath": "/openapi/ctsrMngmEtctPrcd/emrgRamp",
+  "collectedAt": "2026-11-23T06:18:42.058Z",
+  "count": 308,
+  "items": [
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 1,
+      "headquarters": "부산경남본부",
+      "branch": "서울산지사",
+      "bypassRoad": null,
+      "frontIc": "구서IC",
+      "backIc": "구서IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "부산경남본부",
+        "brof": "서울산지사",
+        "shift": "1.0000",
+        "bypsRoad": null,
+        "frwdIc": "구서IC",
+        "bgwdIc": "구서IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "양방향",
+      "shiftKm": 19.2,
+      "headquarters": "부산경남본부",
+      "branch": "서울산지사",
+      "bypassRoad": "지방도 1028호선",
+      "frontIc": "통도사IC",
+      "backIc": "양산IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "부산경남본부",
+        "brof": "서울산지사",
+        "shift": "19.2000",
+        "bypsRoad": "지방도 1028호선",
+        "frwdIc": "통도사IC",
+        "bgwdIc": "양산IC",
+        "drveDrctNm": "양방향"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "기점",
+      "shiftKm": 19.4,
+      "headquarters": "부산경남본부",
+      "branch": "양산지사",
+      "bypassRoad": "국도35호선",
+      "frontIc": "",
+      "backIc": "",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "부산경남본부",
+        "brof": "양산지사",
+        "shift": "19.4000",
+        "bypsRoad": "국도35호선",
+        "frwdIc": "",
+        "bgwdIc": "",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 19.4,
+      "headquarters": "부산경남본부",
+      "branch": "양산지사",
+      "bypassRoad": "국도35호선",
+      "frontIc": "",
+      "backIc": "",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "부산경남본부",
+        "brof": "양산지사",
+        "shift": "19.4000",
+        "bypsRoad": "국도35호선",
+        "frwdIc": "",
+        "bgwdIc": "",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "기점",
+      "shiftKm": 43.5,
+      "headquarters": "부산경남본부",
+      "branch": "울산지사",
+      "bypassRoad": "국도35호선-농로-작업로",
+      "frontIc": "",
+      "backIc": "경주IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "부산경남본부",
+        "brof": "울산지사",
+        "shift": "43.5000",
+        "bypsRoad": "국도35호선-농로-작업로",
+        "frwdIc": "",
+        "bgwdIc": "경주IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 44.2,
+      "headquarters": "부산경남본부",
+      "branch": "울산지사",
+      "bypassRoad": "현장길-국도35호선",
+      "frontIc": "경주IC",
+      "backIc": "",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "부산경남본부",
+        "brof": "울산지사",
+        "shift": "44.2000",
+        "bypsRoad": "현장길-국도35호선",
+        "frwdIc": "경주IC",
+        "bgwdIc": "",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 50.4,
+      "headquarters": "부산경남본부",
+      "branch": "울산지사",
+      "bypassRoad": "국도35호선-군도28호선",
+      "frontIc": "경주IC",
+      "backIc": "",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "부산경남본부",
+        "brof": "울산지사",
+        "shift": "50.4000",
+        "bypsRoad": "국도35호선-군도28호선",
+        "frwdIc": "경주IC",
+        "bgwdIc": "",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 52.1,
+      "headquarters": "부산경남본부",
+      "branch": "울산지사",
+      "bypassRoad": "리도203호선-국도35호선",
+      "frontIc": "경주IC",
+      "backIc": "",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "부산경남본부",
+        "brof": "울산지사",
+        "shift": "52.1000",
+        "bypsRoad": "리도203호선-국도35호선",
+        "frwdIc": "경주IC",
+        "bgwdIc": "",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "기점",
+      "shiftKm": 53.2,
+      "headquarters": "부산경남본부",
+      "branch": "울산지사",
+      "bypassRoad": "리도203호선-국도35호선",
+      "frontIc": "",
+      "backIc": "경주IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "부산경남본부",
+        "brof": "울산지사",
+        "shift": "53.2000",
+        "bypsRoad": "리도203호선-국도35호선",
+        "frwdIc": "",
+        "bgwdIc": "경주IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 57.2,
+      "headquarters": "부산경남본부",
+      "branch": "울산지사",
+      "bypassRoad": "국도35호선-군도31호선-북울산IC",
+      "frontIc": "경주IC",
+      "backIc": "",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "부산경남본부",
+        "brof": "울산지사",
+        "shift": "57.2000",
+        "bypsRoad": "국도35호선-군도31호선-북울산IC",
+        "frwdIc": "경주IC",
+        "bgwdIc": "",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 63.2,
+      "headquarters": "부산경남본부",
+      "branch": "울산지사",
+      "bypassRoad": "군도10호선-국도35호선",
+      "frontIc": "경주IC",
+      "backIc": "",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "부산경남본부",
+        "brof": "울산지사",
+        "shift": "63.2000",
+        "bypsRoad": "군도10호선-국도35호선",
+        "frwdIc": "경주IC",
+        "bgwdIc": "",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "기점",
+      "shiftKm": 66.1,
+      "headquarters": "부산경남본부",
+      "branch": "울산지사",
+      "bypassRoad": "국도35호선-리도201호선",
+      "frontIc": "",
+      "backIc": "경주IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "부산경남본부",
+        "brof": "울산지사",
+        "shift": "66.1000",
+        "bypsRoad": "국도35호선-리도201호선",
+        "frwdIc": "",
+        "bgwdIc": "경주IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "기점",
+      "shiftKm": 66.2,
+      "headquarters": "대구경북본부",
+      "branch": "대구지사",
+      "bypassRoad": "지방도→울산IC",
+      "frontIc": "경주IC",
+      "backIc": "경주IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대구경북본부",
+        "brof": "대구지사",
+        "shift": "66.2000",
+        "bypsRoad": "지방도→울산IC",
+        "frwdIc": "경주IC",
+        "bgwdIc": "경주IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 66.3,
+      "headquarters": "부산경남본부",
+      "branch": "울산지사",
+      "bypassRoad": "국도35호선-리도201호선",
+      "frontIc": "경주IC",
+      "backIc": "",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "부산경남본부",
+        "brof": "울산지사",
+        "shift": "66.3000",
+        "bypsRoad": "국도35호선-리도201호선",
+        "frwdIc": "경주IC",
+        "bgwdIc": "",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 66.4,
+      "headquarters": "대구경북본부",
+      "branch": "대구지사",
+      "bypassRoad": "지방도→경주",
+      "frontIc": "경주IC",
+      "backIc": "경주IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대구경북본부",
+        "brof": "대구지사",
+        "shift": "66.4000",
+        "bypsRoad": "지방도→경주",
+        "frwdIc": "경주IC",
+        "bgwdIc": "경주IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "기점",
+      "shiftKm": 76,
+      "headquarters": "대구경북본부",
+      "branch": "대구지사",
+      "bypassRoad": "국도4호→건천IC",
+      "frontIc": "서경주IC",
+      "backIc": "경주IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대구경북본부",
+        "brof": "대구지사",
+        "shift": "76.0000",
+        "bypsRoad": "국도4호→건천IC",
+        "frwdIc": "서경주IC",
+        "bgwdIc": "경주IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 76,
+      "headquarters": "대구경북본부",
+      "branch": "대구지사",
+      "bypassRoad": "국도4호→건천IC",
+      "frontIc": "서경주IC",
+      "backIc": "경주IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대구경북본부",
+        "brof": "대구지사",
+        "shift": "76.0000",
+        "bypsRoad": "국도4호→건천IC",
+        "frwdIc": "서경주IC",
+        "bgwdIc": "경주IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "기점",
+      "shiftKm": 103,
+      "headquarters": "대구경북본부",
+      "branch": "대구지사",
+      "bypassRoad": "국도4호→영천IC",
+      "frontIc": "경산IC",
+      "backIc": "영천IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대구경북본부",
+        "brof": "대구지사",
+        "shift": "103.0000",
+        "bypsRoad": "국도4호→영천IC",
+        "frwdIc": "경산IC",
+        "bgwdIc": "영천IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 103,
+      "headquarters": "대구경북본부",
+      "branch": "대구지사",
+      "bypassRoad": "국도4호→영천IC",
+      "frontIc": "경산IC",
+      "backIc": "영천IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대구경북본부",
+        "brof": "대구지사",
+        "shift": "103.0000",
+        "bypsRoad": "국도4호→영천IC",
+        "frwdIc": "경산IC",
+        "bgwdIc": "영천IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "기점",
+      "shiftKm": 105.6,
+      "headquarters": "대구경북본부",
+      "branch": "대구지사",
+      "bypassRoad": "국도4→영천IC",
+      "frontIc": "경산IC",
+      "backIc": "영천IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대구경북본부",
+        "brof": "대구지사",
+        "shift": "105.6000",
+        "bypsRoad": "국도4→영천IC",
+        "frwdIc": "경산IC",
+        "bgwdIc": "영천IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "기점",
+      "shiftKm": 110.3,
+      "headquarters": "대구경북본부",
+      "branch": "대구지사",
+      "bypassRoad": "지방도919호",
+      "frontIc": "영천IC",
+      "backIc": "경산IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대구경북본부",
+        "brof": "대구지사",
+        "shift": "110.3000",
+        "bypsRoad": "지방도919호",
+        "frwdIc": "영천IC",
+        "bgwdIc": "경산IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 111,
+      "headquarters": "대구경북본부",
+      "branch": "대구지사",
+      "bypassRoad": "국도4호→경산IC",
+      "frontIc": "경산IC",
+      "backIc": "영천IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대구경북본부",
+        "brof": "대구지사",
+        "shift": "111.0000",
+        "bypsRoad": "국도4호→경산IC",
+        "frwdIc": "경산IC",
+        "bgwdIc": "영천IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "기점",
+      "shiftKm": 140.1,
+      "headquarters": "대구경북본부",
+      "branch": "구미지사",
+      "bypassRoad": "시가지도로",
+      "frontIc": "칠곡물류IC",
+      "backIc": "칠곡물류IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대구경북본부",
+        "brof": "구미지사",
+        "shift": "140.1000",
+        "bypsRoad": "시가지도로",
+        "frwdIc": "칠곡물류IC",
+        "bgwdIc": "칠곡물류IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 140.1,
+      "headquarters": "대구경북본부",
+      "branch": "구미지사",
+      "bypassRoad": "시가지도로",
+      "frontIc": "칠곡물류IC",
+      "backIc": "칠곡물류IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대구경북본부",
+        "brof": "구미지사",
+        "shift": "140.1000",
+        "bypsRoad": "시가지도로",
+        "frwdIc": "칠곡물류IC",
+        "bgwdIc": "칠곡물류IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "기점",
+      "shiftKm": 140.1,
+      "headquarters": "대구경북본부",
+      "branch": "대구지사",
+      "bypassRoad": "국도4호",
+      "frontIc": "북대구IC",
+      "backIc": "북대구IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대구경북본부",
+        "brof": "대구지사",
+        "shift": "140.1000",
+        "bypsRoad": "국도4호",
+        "frwdIc": "북대구IC",
+        "bgwdIc": "북대구IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 140.1,
+      "headquarters": "대구경북본부",
+      "branch": "대구지사",
+      "bypassRoad": "국도4호→북대구IC",
+      "frontIc": "북대구IC",
+      "backIc": "북대구IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대구경북본부",
+        "brof": "대구지사",
+        "shift": "140.1000",
+        "bypsRoad": "국도4호→북대구IC",
+        "frwdIc": "북대구IC",
+        "bgwdIc": "북대구IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 158,
+      "headquarters": "대구경북본부",
+      "branch": "구미지사",
+      "bypassRoad": "지방도79호",
+      "frontIc": "남구미IC",
+      "backIc": "왜관IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대구경북본부",
+        "brof": "구미지사",
+        "shift": "158.0000",
+        "bypsRoad": "지방도79호",
+        "frwdIc": "남구미IC",
+        "bgwdIc": "왜관IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "기점",
+      "shiftKm": 158.1,
+      "headquarters": "대구경북본부",
+      "branch": "구미지사",
+      "bypassRoad": "지방도79호",
+      "frontIc": "왜관IC",
+      "backIc": "남구미IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대구경북본부",
+        "brof": "구미지사",
+        "shift": "158.1000",
+        "bypsRoad": "지방도79호",
+        "frwdIc": "왜관IC",
+        "bgwdIc": "남구미IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 183.6,
+      "headquarters": "대구경북본부",
+      "branch": "구미지사",
+      "bypassRoad": "지방도514호",
+      "frontIc": "동김천IC",
+      "backIc": "구미IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대구경북본부",
+        "brof": "구미지사",
+        "shift": "183.6000",
+        "bypsRoad": "지방도514호",
+        "frwdIc": "동김천IC",
+        "bgwdIc": "구미IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "기점",
+      "shiftKm": 183.9,
+      "headquarters": "대구경북본부",
+      "branch": "구미지사",
+      "bypassRoad": "지방도514호",
+      "frontIc": "구미IC",
+      "backIc": "동김천IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대구경북본부",
+        "brof": "구미지사",
+        "shift": "183.9000",
+        "bypsRoad": "지방도514호",
+        "frwdIc": "구미IC",
+        "bgwdIc": "동김천IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 184,
+      "headquarters": "대구경북본부",
+      "branch": "구미지사",
+      "bypassRoad": "지방도514호",
+      "frontIc": "동김천IC",
+      "backIc": "구미IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대구경북본부",
+        "brof": "구미지사",
+        "shift": "184.0000",
+        "bypsRoad": "지방도514호",
+        "frwdIc": "동김천IC",
+        "bgwdIc": "구미IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "기점",
+      "shiftKm": 186.6,
+      "headquarters": "대구경북본부",
+      "branch": "구미지사",
+      "bypassRoad": "지방도 514호",
+      "frontIc": "구미IC",
+      "backIc": "동김천IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대구경북본부",
+        "brof": "구미지사",
+        "shift": "186.6000",
+        "bypsRoad": "지방도 514호",
+        "frwdIc": "구미IC",
+        "bgwdIc": "동김천IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 206.3,
+      "headquarters": "대구경북본부",
+      "branch": "구미지사",
+      "bypassRoad": "구 국도4호선",
+      "frontIc": "추풍령IC",
+      "backIc": "김천IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대구경북본부",
+        "brof": "구미지사",
+        "shift": "206.3000",
+        "bypsRoad": "구 국도4호선",
+        "frwdIc": "추풍령IC",
+        "bgwdIc": "김천IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "기점",
+      "shiftKm": 207.2,
+      "headquarters": "대구경북본부",
+      "branch": "구미지사",
+      "bypassRoad": "구 국도4호선",
+      "frontIc": "김천IC",
+      "backIc": "추풍령IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대구경북본부",
+        "brof": "구미지사",
+        "shift": "207.2000",
+        "bypsRoad": "구 국도4호선",
+        "frwdIc": "김천IC",
+        "bgwdIc": "추풍령IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 214.54,
+      "headquarters": "대전충남본부",
+      "branch": "영동지사",
+      "bypassRoad": "부체도로-국도4호",
+      "frontIc": "황간IC",
+      "backIc": "추풍령IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대전충남본부",
+        "brof": "영동지사",
+        "shift": "214.5400",
+        "bypsRoad": "부체도로-국도4호",
+        "frwdIc": "황간IC",
+        "bgwdIc": "추풍령IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "기점",
+      "shiftKm": 229.06,
+      "headquarters": "대전충남본부",
+      "branch": "영동지사",
+      "bypassRoad": "지방도901-국도4호",
+      "frontIc": "황간IC",
+      "backIc": "영동IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대전충남본부",
+        "brof": "영동지사",
+        "shift": "229.0600",
+        "bypsRoad": "지방도901-국도4호",
+        "frwdIc": "황간IC",
+        "bgwdIc": "영동IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 229.15,
+      "headquarters": "대전충남본부",
+      "branch": "영동지사",
+      "bypassRoad": "지방도901-지방도514호",
+      "frontIc": "영동IC",
+      "backIc": "황간IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대전충남본부",
+        "brof": "영동지사",
+        "shift": "229.1500",
+        "bypsRoad": "지방도901-지방도514호",
+        "frwdIc": "영동IC",
+        "bgwdIc": "황간IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 233.3,
+      "headquarters": "대전충남본부",
+      "branch": "영동지사",
+      "bypassRoad": "국도19호-지방도505-금강로",
+      "frontIc": "금강IC",
+      "backIc": "영동IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대전충남본부",
+        "brof": "영동지사",
+        "shift": "233.3000",
+        "bypsRoad": "국도19호-지방도505-금강로",
+        "frwdIc": "금강IC",
+        "bgwdIc": "영동IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 252.78,
+      "headquarters": "대전충남본부",
+      "branch": "영동지사",
+      "bypassRoad": "리도-지방도501-군도",
+      "frontIc": "옥천IC",
+      "backIc": "금강IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대전충남본부",
+        "brof": "영동지사",
+        "shift": "252.7800",
+        "bypsRoad": "리도-지방도501-군도",
+        "frwdIc": "옥천IC",
+        "bgwdIc": "금강IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 257.08,
+      "headquarters": "대전충남본부",
+      "branch": "영동지사",
+      "bypassRoad": "부체도로-군도-옥천IC",
+      "frontIc": "옥천IC",
+      "backIc": "금강IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대전충남본부",
+        "brof": "영동지사",
+        "shift": "257.0800",
+        "bypsRoad": "부체도로-군도-옥천IC",
+        "frwdIc": "옥천IC",
+        "bgwdIc": "금강IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 263,
+      "headquarters": "대전충남본부",
+      "branch": "영동지사",
+      "bypassRoad": "①국도4호→시도(대전) ②국도4호선(판암)",
+      "frontIc": "비룡JCT",
+      "backIc": "옥천IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대전충남본부",
+        "brof": "영동지사",
+        "shift": "263.0000",
+        "bypsRoad": "①국도4호→시도(대전) ②국도4호선(판암)",
+        "frwdIc": "비룡JCT",
+        "bgwdIc": "옥천IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 276.5,
+      "headquarters": "대전충남본부",
+      "branch": "대전지사",
+      "bypassRoad": "부체도로-국도 17",
+      "frontIc": "신탄진IC",
+      "backIc": "대전IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대전충남본부",
+        "brof": "대전지사",
+        "shift": "276.5000",
+        "bypsRoad": "부체도로-국도 17",
+        "frwdIc": "신탄진IC",
+        "bgwdIc": "대전IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 283.9,
+      "headquarters": "대전충남본부",
+      "branch": "대전지사",
+      "bypassRoad": "리도-국도 17",
+      "frontIc": "남청주IC",
+      "backIc": "신탄진IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대전충남본부",
+        "brof": "대전지사",
+        "shift": "283.9000",
+        "bypsRoad": "리도-국도 17",
+        "frwdIc": "남청주IC",
+        "bgwdIc": "신탄진IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 295.2,
+      "headquarters": "대전충남본부",
+      "branch": "대전지사",
+      "bypassRoad": "부체도로-국도 17",
+      "frontIc": "남이JCT",
+      "backIc": "남청주IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대전충남본부",
+        "brof": "대전지사",
+        "shift": "295.2000",
+        "bypsRoad": "부체도로-국도 17",
+        "frwdIc": "남이JCT",
+        "bgwdIc": "남청주IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "기점",
+      "shiftKm": 295.9,
+      "headquarters": "대전충남본부",
+      "branch": "대전지사",
+      "bypassRoad": "부체도로-국도 17",
+      "frontIc": "남청주IC",
+      "backIc": "남이JCT",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대전충남본부",
+        "brof": "대전지사",
+        "shift": "295.9000",
+        "bypsRoad": "부체도로-국도 17",
+        "frwdIc": "남청주IC",
+        "bgwdIc": "남이JCT",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "기점",
+      "shiftKm": 298.3,
+      "headquarters": "대전충남본부",
+      "branch": "대전지사",
+      "bypassRoad": "리도-국도 17",
+      "frontIc": "남청주IC",
+      "backIc": "남이JCT",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대전충남본부",
+        "brof": "대전지사",
+        "shift": "298.3000",
+        "bypsRoad": "리도-국도 17",
+        "frwdIc": "남청주IC",
+        "bgwdIc": "남이JCT",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 301,
+      "headquarters": "대전충남본부",
+      "branch": "대전지사",
+      "bypassRoad": "지방도594-지방도507-국도36호",
+      "frontIc": "남청주IC",
+      "backIc": "남이JCT",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대전충남본부",
+        "brof": "대전지사",
+        "shift": "301.0000",
+        "bypsRoad": "지방도594-지방도507-국도36호",
+        "frwdIc": "남청주IC",
+        "bgwdIc": "남이JCT",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "기점",
+      "shiftKm": 301.2,
+      "headquarters": "대전충남본부",
+      "branch": "대전지사",
+      "bypassRoad": "리도-지방도594-국도17호",
+      "frontIc": "남청주IC",
+      "backIc": "남이JCT",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대전충남본부",
+        "brof": "대전지사",
+        "shift": "301.2000",
+        "bypsRoad": "리도-지방도594-국도17호",
+        "frwdIc": "남청주IC",
+        "bgwdIc": "남이JCT",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "기점",
+      "shiftKm": 311.9,
+      "headquarters": "대전충남본부",
+      "branch": "천안지사",
+      "bypassRoad": "지방도 596",
+      "frontIc": "청주IC",
+      "backIc": "독립기념관IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대전충남본부",
+        "brof": "천안지사",
+        "shift": "311.9000",
+        "bypsRoad": "지방도 596",
+        "frwdIc": "청주IC",
+        "bgwdIc": "독립기념관IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "양방향",
+      "shiftKm": 313.3,
+      "headquarters": "대전충남본부",
+      "branch": "천안지사",
+      "bypassRoad": "농로-지방도596",
+      "frontIc": "독립기념관IC",
+      "backIc": "청주IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대전충남본부",
+        "brof": "천안지사",
+        "shift": "313.3000",
+        "bypsRoad": "농로-지방도596",
+        "frwdIc": "독립기념관IC",
+        "bgwdIc": "청주IC",
+        "drveDrctNm": "양방향"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "양방향",
+      "shiftKm": 321.4,
+      "headquarters": "대전충남본부",
+      "branch": "천안지사",
+      "bypassRoad": "농로-지방도693",
+      "frontIc": "청주IC",
+      "backIc": "독립기념관IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대전충남본부",
+        "brof": "천안지사",
+        "shift": "321.4000",
+        "bypsRoad": "농로-지방도693",
+        "frwdIc": "청주IC",
+        "bgwdIc": "독립기념관IC",
+        "drveDrctNm": "양방향"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "기점",
+      "shiftKm": 350.5,
+      "headquarters": "대전충남본부",
+      "branch": "천안지사",
+      "bypassRoad": "34번 국도",
+      "frontIc": "북천안IC",
+      "backIc": "안성IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대전충남본부",
+        "brof": "천안지사",
+        "shift": "350.5000",
+        "bypsRoad": "34번 국도",
+        "frwdIc": "북천안IC",
+        "bgwdIc": "안성IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 350.5,
+      "headquarters": "대전충남본부",
+      "branch": "천안지사",
+      "bypassRoad": "34번 국도",
+      "frontIc": "안성IC",
+      "backIc": "북천안IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대전충남본부",
+        "brof": "천안지사",
+        "shift": "350.5000",
+        "bypsRoad": "34번 국도",
+        "frwdIc": "안성IC",
+        "bgwdIc": "북천안IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 355,
+      "headquarters": "대전충남본부",
+      "branch": "천안지사",
+      "bypassRoad": "농로-지방도70",
+      "frontIc": "안성IC",
+      "backIc": "북천안IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "대전충남본부",
+        "brof": "천안지사",
+        "shift": "355.0000",
+        "bypsRoad": "농로-지방도70",
+        "frwdIc": "안성IC",
+        "bgwdIc": "북천안IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "기점",
+      "shiftKm": 362,
+      "headquarters": "서울경기본부",
+      "branch": "수원지사",
+      "bypassRoad": "안성(부산)휴게소→국도38호선→국도45호",
+      "frontIc": "안성JCT",
+      "backIc": "안성JCT",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "서울경기본부",
+        "brof": "수원지사",
+        "shift": "362.0000",
+        "bypsRoad": "안성(부산)휴게소→국도38호선→국도45호",
+        "frwdIc": "안성JCT",
+        "bgwdIc": "안성JCT",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 366.1,
+      "headquarters": "서울경기본부",
+      "branch": "수원지사",
+      "bypassRoad": "부체도로→국도45호선->국지도23호선",
+      "frontIc": "오산IC",
+      "backIc": "안성JCT",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "서울경기본부",
+        "brof": "수원지사",
+        "shift": "366.1000",
+        "bypsRoad": "부체도로→국도45호선->국지도23호선",
+        "frwdIc": "오산IC",
+        "bgwdIc": "안성JCT",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 367.7,
+      "headquarters": "서울경기본부",
+      "branch": "수원지사",
+      "bypassRoad": "부체도로→국도45->국지도23호선",
+      "frontIc": "오산IC",
+      "backIc": "안성JCT",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "서울경기본부",
+        "brof": "수원지사",
+        "shift": "367.7000",
+        "bypsRoad": "부체도로→국도45->국지도23호선",
+        "frwdIc": "오산IC",
+        "bgwdIc": "안성JCT",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "기점",
+      "shiftKm": 368.3,
+      "headquarters": "서울경기본부",
+      "branch": "수원지사",
+      "bypassRoad": "지방도312->송탄IC,안성(서울)휴게소->경부선서울방향",
+      "frontIc": "안성JCT",
+      "backIc": "오산IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "서울경기본부",
+        "brof": "수원지사",
+        "shift": "368.3000",
+        "bypsRoad": "지방도312->송탄IC,안성(서울)휴게소->경부선서울방향",
+        "frwdIc": "안성JCT",
+        "bgwdIc": "오산IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 369,
+      "headquarters": "서울경기본부",
+      "branch": "수원지사",
+      "bypassRoad": "안성(서울)휴게소→부체도로→국지도23호선",
+      "frontIc": "오산IC",
+      "backIc": "안성JCT",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "서울경기본부",
+        "brof": "수원지사",
+        "shift": "369.0000",
+        "bypsRoad": "안성(서울)휴게소→부체도로→국지도23호선",
+        "frwdIc": "오산IC",
+        "bgwdIc": "안성JCT",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 373.1,
+      "headquarters": "서울경기본부",
+      "branch": "수원지사",
+      "bypassRoad": "부체도로→ 국지도 310호선",
+      "frontIc": "오산IC",
+      "backIc": "안성JCT",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "서울경기본부",
+        "brof": "수원지사",
+        "shift": "373.1000",
+        "bypsRoad": "부체도로→ 국지도 310호선",
+        "frwdIc": "오산IC",
+        "bgwdIc": "안성JCT",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "기점",
+      "shiftKm": 375.6,
+      "headquarters": "서울경기본부",
+      "branch": "수원지사",
+      "bypassRoad": "부체도로→지방도310호선",
+      "frontIc": "안성JCT",
+      "backIc": "오산IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "서울경기본부",
+        "brof": "수원지사",
+        "shift": "375.6000",
+        "bypsRoad": "부체도로→지방도310호선",
+        "frwdIc": "안성JCT",
+        "bgwdIc": "오산IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 379.5,
+      "headquarters": "서울경기본부",
+      "branch": "수원지사",
+      "bypassRoad": "부체도로→지방도 82호선",
+      "frontIc": "기흥IC",
+      "backIc": "오산IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "서울경기본부",
+        "brof": "수원지사",
+        "shift": "379.5000",
+        "bypsRoad": "부체도로→지방도 82호선",
+        "frwdIc": "기흥IC",
+        "bgwdIc": "오산IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "기점",
+      "shiftKm": 387.5,
+      "headquarters": "서울경기본부",
+      "branch": "수원지사",
+      "bypassRoad": "기흥적치장→지방도317호선",
+      "frontIc": "기흥IC",
+      "backIc": "수원신갈IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "서울경기본부",
+        "brof": "수원지사",
+        "shift": "387.5000",
+        "bypsRoad": "기흥적치장→지방도317호선",
+        "frwdIc": "기흥IC",
+        "bgwdIc": "수원신갈IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "기점",
+      "shiftKm": 396.5,
+      "headquarters": "서울경기본부",
+      "branch": "수원지사",
+      "bypassRoad": "국지도23호선",
+      "frontIc": "신갈JCT",
+      "backIc": "판교IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "서울경기본부",
+        "brof": "수원지사",
+        "shift": "396.5000",
+        "bypsRoad": "국지도23호선",
+        "frwdIc": "신갈JCT",
+        "bgwdIc": "판교IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 397.1,
+      "headquarters": "서울경기본부",
+      "branch": "수원지사",
+      "bypassRoad": "부체도로->국지도23호선",
+      "frontIc": "판교IC",
+      "backIc": "신갈JCT",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "서울경기본부",
+        "brof": "수원지사",
+        "shift": "397.1000",
+        "bypsRoad": "부체도로->국지도23호선",
+        "frwdIc": "판교IC",
+        "bgwdIc": "신갈JCT",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "기점",
+      "shiftKm": 398,
+      "headquarters": "서울경기본부",
+      "branch": "수원지사",
+      "bypassRoad": "국지도23호선",
+      "frontIc": "신갈JCT",
+      "backIc": "판교IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "서울경기본부",
+        "brof": "수원지사",
+        "shift": "398.0000",
+        "bypsRoad": "국지도23호선",
+        "frwdIc": "신갈JCT",
+        "bgwdIc": "판교IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "기점",
+      "shiftKm": 399.3,
+      "headquarters": "서울경기본부",
+      "branch": "수원지사",
+      "bypassRoad": "국지도23호선",
+      "frontIc": "신갈JCT",
+      "backIc": "판교IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "서울경기본부",
+        "brof": "수원지사",
+        "shift": "399.3000",
+        "bypsRoad": "국지도23호선",
+        "frwdIc": "신갈JCT",
+        "bgwdIc": "판교IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 399.3,
+      "headquarters": "서울경기본부",
+      "branch": "수원지사",
+      "bypassRoad": "죽전휴게소→국도43호선→국지도23호",
+      "frontIc": "판교IC",
+      "backIc": "신갈JCT",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "서울경기본부",
+        "brof": "수원지사",
+        "shift": "399.3000",
+        "bypsRoad": "죽전휴게소→국도43호선→국지도23호",
+        "frwdIc": "판교IC",
+        "bgwdIc": "신갈JCT",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "기점",
+      "shiftKm": 403.1,
+      "headquarters": "서울경기본부",
+      "branch": "수원지사",
+      "bypassRoad": "서울영업소→국지도23호선",
+      "frontIc": "신갈JCT",
+      "backIc": "판교IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "서울경기본부",
+        "brof": "수원지사",
+        "shift": "403.1000",
+        "bypsRoad": "서울영업소→국지도23호선",
+        "frwdIc": "신갈JCT",
+        "bgwdIc": "판교IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 410.8,
+      "headquarters": "서울경기본부",
+      "branch": "수원지사",
+      "bypassRoad": "부체도로→국지도 23호선",
+      "frontIc": "양재IC",
+      "backIc": "판교IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "서울경기본부",
+        "brof": "수원지사",
+        "shift": "410.8000",
+        "bypsRoad": "부체도로→국지도 23호선",
+        "frwdIc": "양재IC",
+        "bgwdIc": "판교IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "기점",
+      "shiftKm": 411.3,
+      "headquarters": "서울경기본부",
+      "branch": "수원지사",
+      "bypassRoad": "상적BS→지방도393호→국지도23호선",
+      "frontIc": "판교IC",
+      "backIc": "양재IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "서울경기본부",
+        "brof": "수원지사",
+        "shift": "411.3000",
+        "bypsRoad": "상적BS→지방도393호→국지도23호선",
+        "frwdIc": "판교IC",
+        "bgwdIc": "양재IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "종점",
+      "shiftKm": 411.3,
+      "headquarters": "서울경기본부",
+      "branch": "수원지사",
+      "bypassRoad": "상적BS→지방도393호→국지도23호선",
+      "frontIc": "양재IC",
+      "backIc": "판교IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "서울경기본부",
+        "brof": "수원지사",
+        "shift": "411.3000",
+        "bypsRoad": "상적BS→지방도393호→국지도23호선",
+        "frwdIc": "양재IC",
+        "bgwdIc": "판교IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "기점",
+      "shiftKm": 411.9,
+      "headquarters": "서울경기본부",
+      "branch": "수원지사",
+      "bypassRoad": "부체도로",
+      "frontIc": "판교IC",
+      "backIc": "양재IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "서울경기본부",
+        "brof": "수원지사",
+        "shift": "411.9000",
+        "bypsRoad": "부체도로",
+        "frwdIc": "판교IC",
+        "bgwdIc": "양재IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "기점",
+      "shiftKm": 413.8,
+      "headquarters": "서울경기본부",
+      "branch": "수원지사",
+      "bypassRoad": "부체도로",
+      "frontIc": "판교IC",
+      "backIc": "양재IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "서울경기본부",
+        "brof": "수원지사",
+        "shift": "413.8000",
+        "bypsRoad": "부체도로",
+        "frwdIc": "판교IC",
+        "bgwdIc": "양재IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "경부선",
+      "direction": "기점",
+      "shiftKm": 415.5,
+      "headquarters": "서울경기본부",
+      "branch": "수원지사",
+      "bypassRoad": "만남의광장→국도47호선",
+      "frontIc": "판교IC",
+      "backIc": "양재IC",
+      "raw": {
+        "routeNm": "경부선",
+        "mnof": "서울경기본부",
+        "brof": "수원지사",
+        "shift": "415.5000",
+        "bypsRoad": "만남의광장→국도47호선",
+        "frwdIc": "판교IC",
+        "bgwdIc": "양재IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "남해선(영암순천)",
+      "direction": "기점",
+      "shiftKm": 12,
+      "headquarters": "광주전남본부",
+      "branch": "보성지사",
+      "bypassRoad": "학용로->국도2호선(영암)->서호교차로->에프1경주장로->서영암IC",
+      "frontIc": "서영암IC",
+      "backIc": "강진무위사IC",
+      "raw": {
+        "routeNm": "남해선(영암순천)",
+        "mnof": "광주전남본부",
+        "brof": "보성지사",
+        "shift": "12.0000",
+        "bypsRoad": "학용로->국도2호선(영암)->서호교차로->에프1경주장로->서영암IC",
+        "frwdIc": "서영암IC",
+        "bgwdIc": "강진무위사IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "남해선(영암순천)",
+      "direction": "종점",
+      "shiftKm": 12,
+      "headquarters": "광주전남본부",
+      "branch": "보성지사",
+      "bypassRoad": "학용로->국도2호선(강진)->남성전삼거리->지방도830호선->강진무위사IC",
+      "frontIc": "강진무위사IC",
+      "backIc": "학산IC",
+      "raw": {
+        "routeNm": "남해선(영암순천)",
+        "mnof": "광주전남본부",
+        "brof": "보성지사",
+        "shift": "12.0000",
+        "bypsRoad": "학용로->국도2호선(강진)->남성전삼거리->지방도830호선->강진무위사IC",
+        "frwdIc": "강진무위사IC",
+        "bgwdIc": "학산IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "남해선(영암순천)",
+      "direction": "기점",
+      "shiftKm": 47.6,
+      "headquarters": "광주전남본부",
+      "branch": "보성지사",
+      "bypassRoad": "지방도839 → 국도2호선(장흥) → 국도29호선(나주) → 장흥IC",
+      "frontIc": "장흥IC",
+      "backIc": "보성IC",
+      "raw": {
+        "routeNm": "남해선(영암순천)",
+        "mnof": "광주전남본부",
+        "brof": "보성지사",
+        "shift": "47.6000",
+        "bypsRoad": "지방도839 → 국도2호선(장흥) → 국도29호선(나주) → 장흥IC",
+        "frwdIc": "장흥IC",
+        "bgwdIc": "보성IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "남해선(영암순천)",
+      "direction": "종점",
+      "shiftKm": 47.6,
+      "headquarters": "광주전남본부",
+      "branch": "보성지사",
+      "bypassRoad": "지방도839 → 국도2호선(보성) → 국도29호선(광주) → 보성IC",
+      "frontIc": "보성IC",
+      "backIc": "장흥IC",
+      "raw": {
+        "routeNm": "남해선(영암순천)",
+        "mnof": "광주전남본부",
+        "brof": "보성지사",
+        "shift": "47.6000",
+        "bypsRoad": "지방도839 → 국도2호선(보성) → 국도29호선(광주) → 보성IC",
+        "frwdIc": "보성IC",
+        "bgwdIc": "장흥IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "남해선(영암순천)",
+      "direction": "양방향",
+      "shiftKm": 50.8,
+      "headquarters": "광주전남본부",
+      "branch": "보성지사",
+      "bypassRoad": "본선 회차로",
+      "frontIc": "장흥IC",
+      "backIc": "보성IC",
+      "raw": {
+        "routeNm": "남해선(영암순천)",
+        "mnof": "광주전남본부",
+        "brof": "보성지사",
+        "shift": "50.8000",
+        "bypsRoad": "본선 회차로",
+        "frwdIc": "장흥IC",
+        "bgwdIc": "보성IC",
+        "drveDrctNm": "양방향"
+      }
+    },
+    {
+      "route": "남해선(영암순천)",
+      "direction": "양방향",
+      "shiftKm": 53.1,
+      "headquarters": "광주전남본부",
+      "branch": "보성지사",
+      "bypassRoad": "본선 회차로",
+      "frontIc": "보성IC",
+      "backIc": "장흥IC",
+      "raw": {
+        "routeNm": "남해선(영암순천)",
+        "mnof": "광주전남본부",
+        "brof": "보성지사",
+        "shift": "53.1000",
+        "bypsRoad": "본선 회차로",
+        "frwdIc": "보성IC",
+        "bgwdIc": "장흥IC",
+        "drveDrctNm": "양방향"
+      }
+    },
+    {
+      "route": "남해선(영암순천)",
+      "direction": "기점",
+      "shiftKm": 70.1,
+      "headquarters": "광주전남본부",
+      "branch": "보성지사",
+      "bypassRoad": "군도10호선 → 지방도851 → 국도2호선(보성) → 국도29호선(광주) →  보성IC",
+      "frontIc": "보성IC",
+      "backIc": "벌교IC",
+      "raw": {
+        "routeNm": "남해선(영암순천)",
+        "mnof": "광주전남본부",
+        "brof": "보성지사",
+        "shift": "70.1000",
+        "bypsRoad": "군도10호선 → 지방도851 → 국도2호선(보성) → 국도29호선(광주) →  보성IC",
+        "frwdIc": "보성IC",
+        "bgwdIc": "벌교IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "남해선(영암순천)",
+      "direction": "종점",
+      "shiftKm": 70.1,
+      "headquarters": "광주전남본부",
+      "branch": "보성지사",
+      "bypassRoad": "원수남길 → 조성2길 → 국도2호선(순천) → 벌교IC",
+      "frontIc": "벌교IC",
+      "backIc": "보성IC",
+      "raw": {
+        "routeNm": "남해선(영암순천)",
+        "mnof": "광주전남본부",
+        "brof": "보성지사",
+        "shift": "70.1000",
+        "bypsRoad": "원수남길 → 조성2길 → 국도2호선(순천) → 벌교IC",
+        "frwdIc": "벌교IC",
+        "bgwdIc": "보성IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "남해선(영암순천)",
+      "direction": "기점",
+      "shiftKm": 85.94,
+      "headquarters": "광주전남본부",
+      "branch": "보성지사",
+      "bypassRoad": "지방도843 → 국도2호선(보성) → 벌교IC",
+      "frontIc": "벌교IC",
+      "backIc": "순천만IC",
+      "raw": {
+        "routeNm": "남해선(영암순천)",
+        "mnof": "광주전남본부",
+        "brof": "보성지사",
+        "shift": "85.9400",
+        "bypsRoad": "지방도843 → 국도2호선(보성) → 벌교IC",
+        "frwdIc": "벌교IC",
+        "bgwdIc": "순천만IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "남해선(영암순천)",
+      "direction": "종점",
+      "shiftKm": 86.14,
+      "headquarters": "광주전남본부",
+      "branch": "보성지사",
+      "bypassRoad": "지방도843 → 국도2호선(순천) → 순천만IC",
+      "frontIc": "순천만IC",
+      "backIc": "벌교IC",
+      "raw": {
+        "routeNm": "남해선(영암순천)",
+        "mnof": "광주전남본부",
+        "brof": "보성지사",
+        "shift": "86.1400",
+        "bypsRoad": "지방도843 → 국도2호선(순천) → 순천만IC",
+        "frwdIc": "순천만IC",
+        "bgwdIc": "벌교IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "남해선(영암순천)",
+      "direction": "기점",
+      "shiftKm": 92.8,
+      "headquarters": "광주전남본부",
+      "branch": "보성지사",
+      "bypassRoad": "군도2호선 → 국도2호선(순천) → 순천만IC",
+      "frontIc": "벌교IC",
+      "backIc": "순천만IC",
+      "raw": {
+        "routeNm": "남해선(영암순천)",
+        "mnof": "광주전남본부",
+        "brof": "보성지사",
+        "shift": "92.8000",
+        "bypsRoad": "군도2호선 → 국도2호선(순천) → 순천만IC",
+        "frwdIc": "벌교IC",
+        "bgwdIc": "순천만IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "남해선(영암순천)",
+      "direction": "종점",
+      "shiftKm": 92.8,
+      "headquarters": "광주전남본부",
+      "branch": "보성지사",
+      "bypassRoad": "군도2호선 → 국도2호선(보성) → 벌교IC",
+      "frontIc": "순천만IC",
+      "backIc": "벌교IC",
+      "raw": {
+        "routeNm": "남해선(영암순천)",
+        "mnof": "광주전남본부",
+        "brof": "보성지사",
+        "shift": "92.8000",
+        "bypsRoad": "군도2호선 → 국도2호선(보성) → 벌교IC",
+        "frwdIc": "순천만IC",
+        "bgwdIc": "벌교IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "남해선(영암순천)",
+      "direction": "기점",
+      "shiftKm": 97.1,
+      "headquarters": "광주전남본부",
+      "branch": "보성지사",
+      "bypassRoad": "송학길 → 상림삼거리(보성) → 국도2호선(보성) → 벌교IC",
+      "frontIc": "벌교IC",
+      "backIc": "순천만IC",
+      "raw": {
+        "routeNm": "남해선(영암순천)",
+        "mnof": "광주전남본부",
+        "brof": "보성지사",
+        "shift": "97.1000",
+        "bypsRoad": "송학길 → 상림삼거리(보성) → 국도2호선(보성) → 벌교IC",
+        "frwdIc": "벌교IC",
+        "bgwdIc": "순천만IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "남해선(영암순천)",
+      "direction": "종점",
+      "shiftKm": 97.1,
+      "headquarters": "광주전남본부",
+      "branch": "보성지사",
+      "bypassRoad": "송산길 → 인월삼거리(순천) → 국도2호선(순천) → 순천만IC",
+      "frontIc": "순천만IC",
+      "backIc": "벌교IC",
+      "raw": {
+        "routeNm": "남해선(영암순천)",
+        "mnof": "광주전남본부",
+        "brof": "보성지사",
+        "shift": "97.1000",
+        "bypsRoad": "송산길 → 인월삼거리(순천) → 국도2호선(순천) → 순천만IC",
+        "frwdIc": "순천만IC",
+        "bgwdIc": "벌교IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "남해선(영암순천)",
+      "direction": "기점",
+      "shiftKm": 104.9,
+      "headquarters": "광주전남본부",
+      "branch": "보성지사",
+      "bypassRoad": "지방도863 → 국도17호선(순천) → 국도2호선(보성) → 순천만IC",
+      "frontIc": "순천만IC",
+      "backIc": "순천만IC",
+      "raw": {
+        "routeNm": "남해선(영암순천)",
+        "mnof": "광주전남본부",
+        "brof": "보성지사",
+        "shift": "104.9000",
+        "bypsRoad": "지방도863 → 국도17호선(순천) → 국도2호선(보성) → 순천만IC",
+        "frwdIc": "순천만IC",
+        "bgwdIc": "순천만IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "남해선(영암순천)",
+      "direction": "종점",
+      "shiftKm": 104.9,
+      "headquarters": "광주전남본부",
+      "branch": "보성지사",
+      "bypassRoad": "지방도863 → 국도17호선(여수) → 해룡IC",
+      "frontIc": "순천만IC",
+      "backIc": "순천만IC",
+      "raw": {
+        "routeNm": "남해선(영암순천)",
+        "mnof": "광주전남본부",
+        "brof": "보성지사",
+        "shift": "104.9000",
+        "bypsRoad": "지방도863 → 국도17호선(여수) → 해룡IC",
+        "frwdIc": "순천만IC",
+        "bgwdIc": "순천만IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "남해선(순천부산)",
+      "direction": "종점",
+      "shiftKm": 31.18,
+      "headquarters": "광주전남본부",
+      "branch": "순천지사",
+      "bypassRoad": null,
+      "frontIc": "진월IC",
+      "backIc": "진월IC",
+      "raw": {
+        "routeNm": "남해선(순천부산)",
+        "mnof": "광주전남본부",
+        "brof": "순천지사",
+        "shift": "31.1800",
+        "bypsRoad": null,
+        "frwdIc": "진월IC",
+        "bgwdIc": "진월IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "남해선(순천부산)",
+      "direction": "기점",
+      "shiftKm": 53.6,
+      "headquarters": "부산경남본부",
+      "branch": "진주지사",
+      "bypassRoad": "지방도1002호선 접속",
+      "frontIc": "곤양IC",
+      "backIc": "축동IC",
+      "raw": {
+        "routeNm": "남해선(순천부산)",
+        "mnof": "부산경남본부",
+        "brof": "진주지사",
+        "shift": "53.6000",
+        "bypsRoad": "지방도1002호선 접속",
+        "frwdIc": "곤양IC",
+        "bgwdIc": "축동IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "광주대구선",
+      "direction": "종점",
+      "shiftKm": 23,
+      "headquarters": "광주전남본부",
+      "branch": "담양지사",
+      "bypassRoad": "부체도로>국도24호",
+      "frontIc": "순창IC",
+      "backIc": "담양IC",
+      "raw": {
+        "routeNm": "광주대구선",
+        "mnof": "광주전남본부",
+        "brof": "담양지사",
+        "shift": "23.0000",
+        "bypsRoad": "부체도로>국도24호",
+        "frwdIc": "순창IC",
+        "bgwdIc": "담양IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "광주대구선",
+      "direction": "양방향",
+      "shiftKm": 35.07,
+      "headquarters": "광주전남본부",
+      "branch": "구례지사",
+      "bypassRoad": "지방도730",
+      "frontIc": "순창IC",
+      "backIc": "",
+      "raw": {
+        "routeNm": "광주대구선",
+        "mnof": "광주전남본부",
+        "brof": "구례지사",
+        "shift": "35.0700",
+        "bypsRoad": "지방도730",
+        "frwdIc": "순창IC",
+        "bgwdIc": "",
+        "drveDrctNm": "양방향"
+      }
+    },
+    {
+      "route": "광주대구선",
+      "direction": "양방향",
+      "shiftKm": 41.54,
+      "headquarters": "광주전남본부",
+      "branch": "구례지사",
+      "bypassRoad": "국도13",
+      "frontIc": "순창IC",
+      "backIc": "",
+      "raw": {
+        "routeNm": "광주대구선",
+        "mnof": "광주전남본부",
+        "brof": "구례지사",
+        "shift": "41.5400",
+        "bypsRoad": "국도13",
+        "frwdIc": "순창IC",
+        "bgwdIc": "",
+        "drveDrctNm": "양방향"
+      }
+    },
+    {
+      "route": "광주대구선",
+      "direction": "양방향",
+      "shiftKm": 44.5,
+      "headquarters": "광주전남본부",
+      "branch": "구례지사",
+      "bypassRoad": "지방도17",
+      "frontIc": "순창IC",
+      "backIc": "",
+      "raw": {
+        "routeNm": "광주대구선",
+        "mnof": "광주전남본부",
+        "brof": "구례지사",
+        "shift": "44.5000",
+        "bypsRoad": "지방도17",
+        "frwdIc": "순창IC",
+        "bgwdIc": "",
+        "drveDrctNm": "양방향"
+      }
+    },
+    {
+      "route": "광주대구선",
+      "direction": "양방향",
+      "shiftKm": 60.24,
+      "headquarters": "전북본부",
+      "branch": "남원지사",
+      "bypassRoad": "이백내척길,국도24",
+      "frontIc": "남원IC",
+      "backIc": "동남원IC",
+      "raw": {
+        "routeNm": "광주대구선",
+        "mnof": "전북본부",
+        "brof": "남원지사",
+        "shift": "60.2400",
+        "bypsRoad": "이백내척길,국도24",
+        "frwdIc": "남원IC",
+        "bgwdIc": "동남원IC",
+        "drveDrctNm": "양방향"
+      }
+    },
+    {
+      "route": "광주대구선",
+      "direction": "양방향",
+      "shiftKm": 69.14,
+      "headquarters": "전북본부",
+      "branch": "남원지사",
+      "bypassRoad": "농로,구88선,국도19",
+      "frontIc": "동남원IC",
+      "backIc": "지리산IC",
+      "raw": {
+        "routeNm": "광주대구선",
+        "mnof": "전북본부",
+        "brof": "남원지사",
+        "shift": "69.1400",
+        "bypsRoad": "농로,구88선,국도19",
+        "frwdIc": "동남원IC",
+        "bgwdIc": "지리산IC",
+        "drveDrctNm": "양방향"
+      }
+    },
+    {
+      "route": "광주대구선",
+      "direction": "양방향",
+      "shiftKm": 74.12,
+      "headquarters": "전북본부",
+      "branch": "남원지사",
+      "bypassRoad": "지방도743",
+      "frontIc": "동남원IC",
+      "backIc": "지리산IC",
+      "raw": {
+        "routeNm": "광주대구선",
+        "mnof": "전북본부",
+        "brof": "남원지사",
+        "shift": "74.1200",
+        "bypsRoad": "지방도743",
+        "frwdIc": "동남원IC",
+        "bgwdIc": "지리산IC",
+        "drveDrctNm": "양방향"
+      }
+    },
+    {
+      "route": "광주대구선",
+      "direction": "양방향",
+      "shiftKm": 80.57,
+      "headquarters": "전북본부",
+      "branch": "남원지사",
+      "bypassRoad": "지방도37",
+      "frontIc": "지리산IC",
+      "backIc": "지리산IC",
+      "raw": {
+        "routeNm": "광주대구선",
+        "mnof": "전북본부",
+        "brof": "남원지사",
+        "shift": "80.5700",
+        "bypsRoad": "지방도37",
+        "frwdIc": "지리산IC",
+        "bgwdIc": "지리산IC",
+        "drveDrctNm": "양방향"
+      }
+    },
+    {
+      "route": "광주대구선",
+      "direction": "양방향",
+      "shiftKm": 98.091,
+      "headquarters": "대구경북본부",
+      "branch": "고령지사",
+      "bypassRoad": "국도3호선",
+      "frontIc": "함양IC",
+      "backIc": "거창IC",
+      "raw": {
+        "routeNm": "광주대구선",
+        "mnof": "대구경북본부",
+        "brof": "고령지사",
+        "shift": "98.0910",
+        "bypsRoad": "국도3호선",
+        "frwdIc": "함양IC",
+        "bgwdIc": "거창IC",
+        "drveDrctNm": "양방향"
+      }
+    },
+    {
+      "route": "광주대구선",
+      "direction": "양방향",
+      "shiftKm": 114.895,
+      "headquarters": "대구경북본부",
+      "branch": "고령지사",
+      "bypassRoad": "지방도1084",
+      "frontIc": "함양IC",
+      "backIc": "거창IC",
+      "raw": {
+        "routeNm": "광주대구선",
+        "mnof": "대구경북본부",
+        "brof": "고령지사",
+        "shift": "114.8950",
+        "bypsRoad": "지방도1084",
+        "frwdIc": "함양IC",
+        "bgwdIc": "거창IC",
+        "drveDrctNm": "양방향"
+      }
+    },
+    {
+      "route": "광주대구선",
+      "direction": "양방향",
+      "shiftKm": 125.347,
+      "headquarters": "대구경북본부",
+      "branch": "고령지사",
+      "bypassRoad": "지방도1084",
+      "frontIc": "거창IC",
+      "backIc": "가조IC",
+      "raw": {
+        "routeNm": "광주대구선",
+        "mnof": "대구경북본부",
+        "brof": "고령지사",
+        "shift": "125.3470",
+        "bypsRoad": "지방도1084",
+        "frwdIc": "거창IC",
+        "bgwdIc": "가조IC",
+        "drveDrctNm": "양방향"
+      }
+    },
+    {
+      "route": "광주대구선",
+      "direction": "양방향",
+      "shiftKm": 135.037,
+      "headquarters": "대구경북본부",
+      "branch": "고령지사",
+      "bypassRoad": "지방도1084",
+      "frontIc": "가조IC",
+      "backIc": "해인사IC",
+      "raw": {
+        "routeNm": "광주대구선",
+        "mnof": "대구경북본부",
+        "brof": "고령지사",
+        "shift": "135.0370",
+        "bypsRoad": "지방도1084",
+        "frwdIc": "가조IC",
+        "bgwdIc": "해인사IC",
+        "drveDrctNm": "양방향"
+      }
+    },
+    {
+      "route": "서해안선",
+      "direction": "기점",
+      "shiftKm": 34.3,
+      "headquarters": "광주전남본부",
+      "branch": "함평지사",
+      "bypassRoad": "군도",
+      "frontIc": "함평IC",
+      "backIc": "영광IC",
+      "raw": {
+        "routeNm": "서해안선",
+        "mnof": "광주전남본부",
+        "brof": "함평지사",
+        "shift": "34.3000",
+        "bypsRoad": "군도",
+        "frwdIc": "함평IC",
+        "bgwdIc": "영광IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "서해안선",
+      "direction": "종점",
+      "shiftKm": 34.4,
+      "headquarters": "광주전남본부",
+      "branch": "함평지사",
+      "bypassRoad": "군도",
+      "frontIc": "영광IC",
+      "backIc": "함평IC",
+      "raw": {
+        "routeNm": "서해안선",
+        "mnof": "광주전남본부",
+        "brof": "함평지사",
+        "shift": "34.4000",
+        "bypsRoad": "군도",
+        "frwdIc": "영광IC",
+        "bgwdIc": "함평IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "서해안선",
+      "direction": "기점",
+      "shiftKm": 44.94,
+      "headquarters": "광주전남본부",
+      "branch": "함평지사",
+      "bypassRoad": "부체도로",
+      "frontIc": "함평IC",
+      "backIc": "영광IC",
+      "raw": {
+        "routeNm": "서해안선",
+        "mnof": "광주전남본부",
+        "brof": "함평지사",
+        "shift": "44.9400",
+        "bypsRoad": "부체도로",
+        "frwdIc": "함평IC",
+        "bgwdIc": "영광IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "서해안선",
+      "direction": "종점",
+      "shiftKm": 47.26,
+      "headquarters": "광주전남본부",
+      "branch": "함평지사",
+      "bypassRoad": "부체도로",
+      "frontIc": "영광IC",
+      "backIc": "함평IC",
+      "raw": {
+        "routeNm": "서해안선",
+        "mnof": "광주전남본부",
+        "brof": "함평지사",
+        "shift": "47.2600",
+        "bypsRoad": "부체도로",
+        "frwdIc": "영광IC",
+        "bgwdIc": "함평IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "서해안선",
+      "direction": "기점",
+      "shiftKm": 58.5,
+      "headquarters": "광주전남본부",
+      "branch": "함평지사",
+      "bypassRoad": "지방도",
+      "frontIc": "영광IC",
+      "backIc": "영광IC",
+      "raw": {
+        "routeNm": "서해안선",
+        "mnof": "광주전남본부",
+        "brof": "함평지사",
+        "shift": "58.5000",
+        "bypsRoad": "지방도",
+        "frwdIc": "영광IC",
+        "bgwdIc": "영광IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "서해안선",
+      "direction": "종점",
+      "shiftKm": 58.77,
+      "headquarters": "광주전남본부",
+      "branch": "함평지사",
+      "bypassRoad": "부체도로",
+      "frontIc": "영광IC",
+      "backIc": "영광IC",
+      "raw": {
+        "routeNm": "서해안선",
+        "mnof": "광주전남본부",
+        "brof": "함평지사",
+        "shift": "58.7700",
+        "bypsRoad": "부체도로",
+        "frwdIc": "영광IC",
+        "bgwdIc": "영광IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "서해안선",
+      "direction": "기점",
+      "shiftKm": 63.5,
+      "headquarters": "전북본부",
+      "branch": "부안지사",
+      "bypassRoad": "지방도796호, 국도29호",
+      "frontIc": "고창IC",
+      "backIc": "고창IC",
+      "raw": {
+        "routeNm": "서해안선",
+        "mnof": "전북본부",
+        "brof": "부안지사",
+        "shift": "63.5000",
+        "bypsRoad": "지방도796호, 국도29호",
+        "frwdIc": "고창IC",
+        "bgwdIc": "고창IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "서해안선",
+      "direction": "기점",
+      "shiftKm": 68.6,
+      "headquarters": "전북본부",
+      "branch": "부안지사",
+      "bypassRoad": "덕림정동길, 지방도734호, 국도23호",
+      "frontIc": "고창IC",
+      "backIc": "고창IC",
+      "raw": {
+        "routeNm": "서해안선",
+        "mnof": "전북본부",
+        "brof": "부안지사",
+        "shift": "68.6000",
+        "bypsRoad": "덕림정동길, 지방도734호, 국도23호",
+        "frwdIc": "고창IC",
+        "bgwdIc": "고창IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "서해안선",
+      "direction": "종점",
+      "shiftKm": 69,
+      "headquarters": "전북본부",
+      "branch": "부안지사",
+      "bypassRoad": "덕림정동길, 지방도20호, 국도23호",
+      "frontIc": "고창IC",
+      "backIc": "고창IC",
+      "raw": {
+        "routeNm": "서해안선",
+        "mnof": "전북본부",
+        "brof": "부안지사",
+        "shift": "69.0000",
+        "bypsRoad": "덕림정동길, 지방도20호, 국도23호",
+        "frwdIc": "고창IC",
+        "bgwdIc": "고창IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "서해안선",
+      "direction": "종점",
+      "shiftKm": 79.6,
+      "headquarters": "전북본부",
+      "branch": "부안지사",
+      "bypassRoad": "군도13호, 국도22호",
+      "frontIc": "고창IC",
+      "backIc": "선운산IC",
+      "raw": {
+        "routeNm": "서해안선",
+        "mnof": "전북본부",
+        "brof": "부안지사",
+        "shift": "79.6000",
+        "bypsRoad": "군도13호, 국도22호",
+        "frwdIc": "고창IC",
+        "bgwdIc": "선운산IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "서해안선",
+      "direction": "기점",
+      "shiftKm": 80.2,
+      "headquarters": "전북본부",
+      "branch": "부안지사",
+      "bypassRoad": "군도13호, 지방도15호",
+      "frontIc": "선운산IC",
+      "backIc": "고창IC",
+      "raw": {
+        "routeNm": "서해안선",
+        "mnof": "전북본부",
+        "brof": "부안지사",
+        "shift": "80.2000",
+        "bypsRoad": "군도13호, 지방도15호",
+        "frwdIc": "선운산IC",
+        "bgwdIc": "고창IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "서해안선",
+      "direction": "기점",
+      "shiftKm": 104.6,
+      "headquarters": "전북본부",
+      "branch": "부안지사",
+      "bypassRoad": "지방도707호, 국도 23호",
+      "frontIc": "부안IC",
+      "backIc": "줄포IC",
+      "raw": {
+        "routeNm": "서해안선",
+        "mnof": "전북본부",
+        "brof": "부안지사",
+        "shift": "104.6000",
+        "bypsRoad": "지방도707호, 국도 23호",
+        "frwdIc": "부안IC",
+        "bgwdIc": "줄포IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "서해안선",
+      "direction": "종점",
+      "shiftKm": 104.6,
+      "headquarters": "전북본부",
+      "branch": "부안지사",
+      "bypassRoad": "지방도707호, 국도30호",
+      "frontIc": "줄포IC",
+      "backIc": "부안IC",
+      "raw": {
+        "routeNm": "서해안선",
+        "mnof": "전북본부",
+        "brof": "부안지사",
+        "shift": "104.6000",
+        "bypsRoad": "지방도707호, 국도30호",
+        "frwdIc": "줄포IC",
+        "bgwdIc": "부안IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "서해안선",
+      "direction": "기점",
+      "shiftKm": 119.2,
+      "headquarters": "전북본부",
+      "branch": "부안지사",
+      "bypassRoad": "지방도711호, 국도23호",
+      "frontIc": "서김제IC",
+      "backIc": "부안IC",
+      "raw": {
+        "routeNm": "서해안선",
+        "mnof": "전북본부",
+        "brof": "부안지사",
+        "shift": "119.2000",
+        "bypsRoad": "지방도711호, 국도23호",
+        "frwdIc": "서김제IC",
+        "bgwdIc": "부안IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "서해안선",
+      "direction": "기점",
+      "shiftKm": 131.7,
+      "headquarters": "전북본부",
+      "branch": "부안지사",
+      "bypassRoad": "지방도 712호, 국도 29호",
+      "frontIc": "동군산IC",
+      "backIc": "서김제IC",
+      "raw": {
+        "routeNm": "서해안선",
+        "mnof": "전북본부",
+        "brof": "부안지사",
+        "shift": "131.7000",
+        "bypsRoad": "지방도 712호, 국도 29호",
+        "frwdIc": "동군산IC",
+        "bgwdIc": "서김제IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "서해안선",
+      "direction": "종점",
+      "shiftKm": 131.7,
+      "headquarters": "전북본부",
+      "branch": "부안지사",
+      "bypassRoad": "지방도 712호, 국도 29호",
+      "frontIc": "서김제IC",
+      "backIc": "동군산IC",
+      "raw": {
+        "routeNm": "서해안선",
+        "mnof": "전북본부",
+        "brof": "부안지사",
+        "shift": "131.7000",
+        "bypsRoad": "지방도 712호, 국도 29호",
+        "frwdIc": "서김제IC",
+        "bgwdIc": "동군산IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "서해안선",
+      "direction": "기점",
+      "shiftKm": 142.7,
+      "headquarters": "전북본부",
+      "branch": "부안지사",
+      "bypassRoad": "지방도744호선, 국도27호선",
+      "frontIc": "동군산IC",
+      "backIc": "동군산IC",
+      "raw": {
+        "routeNm": "서해안선",
+        "mnof": "전북본부",
+        "brof": "부안지사",
+        "shift": "142.7000",
+        "bypsRoad": "지방도744호선, 국도27호선",
+        "frwdIc": "동군산IC",
+        "bgwdIc": "동군산IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "서해안선",
+      "direction": "종점",
+      "shiftKm": 142.7,
+      "headquarters": "전북본부",
+      "branch": "부안지사",
+      "bypassRoad": "지방도744호선, 국도27호선",
+      "frontIc": "동군산IC",
+      "backIc": "동군산IC",
+      "raw": {
+        "routeNm": "서해안선",
+        "mnof": "전북본부",
+        "brof": "부안지사",
+        "shift": "142.7000",
+        "bypsRoad": "지방도744호선, 국도27호선",
+        "frwdIc": "동군산IC",
+        "bgwdIc": "동군산IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "서해안선",
+      "direction": "기점",
+      "shiftKm": 165.31,
+      "headquarters": "전북본부",
+      "branch": "보령지사",
+      "bypassRoad": "국도21호선",
+      "frontIc": "춘장대IC",
+      "backIc": "서천IC",
+      "raw": {
+        "routeNm": "서해안선",
+        "mnof": "전북본부",
+        "brof": "보령지사",
+        "shift": "165.3100",
+        "bypsRoad": "국도21호선",
+        "frwdIc": "춘장대IC",
+        "bgwdIc": "서천IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "서해안선",
+      "direction": "종점",
+      "shiftKm": 189.7,
+      "headquarters": "전북본부",
+      "branch": "보령지사",
+      "bypassRoad": "국도21호선",
+      "frontIc": "대천IC",
+      "backIc": "무창포IC",
+      "raw": {
+        "routeNm": "서해안선",
+        "mnof": "전북본부",
+        "brof": "보령지사",
+        "shift": "189.7000",
+        "bypsRoad": "국도21호선",
+        "frwdIc": "대천IC",
+        "bgwdIc": "무창포IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "서해안선",
+      "direction": "기점",
+      "shiftKm": 202.2,
+      "headquarters": "전북본부",
+      "branch": "보령지사",
+      "bypassRoad": "국도21호선",
+      "frontIc": "대천IC",
+      "backIc": "광천IC",
+      "raw": {
+        "routeNm": "서해안선",
+        "mnof": "전북본부",
+        "brof": "보령지사",
+        "shift": "202.2000",
+        "bypsRoad": "국도21호선",
+        "frwdIc": "대천IC",
+        "bgwdIc": "광천IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "서해안선",
+      "direction": "종점",
+      "shiftKm": 202.2,
+      "headquarters": "전북본부",
+      "branch": "보령지사",
+      "bypassRoad": "국도21호선",
+      "frontIc": "광천IC",
+      "backIc": "대천IC",
+      "raw": {
+        "routeNm": "서해안선",
+        "mnof": "전북본부",
+        "brof": "보령지사",
+        "shift": "202.2000",
+        "bypsRoad": "국도21호선",
+        "frwdIc": "광천IC",
+        "bgwdIc": "대천IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "서해안선",
+      "direction": "기점",
+      "shiftKm": 235.79,
+      "headquarters": "대전충남본부",
+      "branch": "당진지사",
+      "bypassRoad": "국도 45호선",
+      "frontIc": "홍성IC",
+      "backIc": "해미IC",
+      "raw": {
+        "routeNm": "서해안선",
+        "mnof": "대전충남본부",
+        "brof": "당진지사",
+        "shift": "235.7900",
+        "bypsRoad": "국도 45호선",
+        "frwdIc": "홍성IC",
+        "bgwdIc": "해미IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "서해안선",
+      "direction": "종점",
+      "shiftKm": 235.8,
+      "headquarters": "대전충남본부",
+      "branch": "당진지사",
+      "bypassRoad": "국도 29호선",
+      "frontIc": "해미IC",
+      "backIc": "홍성IC",
+      "raw": {
+        "routeNm": "서해안선",
+        "mnof": "대전충남본부",
+        "brof": "당진지사",
+        "shift": "235.8000",
+        "bypsRoad": "국도 29호선",
+        "frwdIc": "해미IC",
+        "bgwdIc": "홍성IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "서해안선",
+      "direction": "기점",
+      "shiftKm": 282.6,
+      "headquarters": "대전충남본부",
+      "branch": "당진지사",
+      "bypassRoad": "국도 38호선",
+      "frontIc": "송악IC",
+      "backIc": "송악IC",
+      "raw": {
+        "routeNm": "서해안선",
+        "mnof": "대전충남본부",
+        "brof": "당진지사",
+        "shift": "282.6000",
+        "bypsRoad": "국도 38호선",
+        "frwdIc": "송악IC",
+        "bgwdIc": "송악IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "울산선",
+      "direction": "기점",
+      "shiftKm": 12.6,
+      "headquarters": "부산경남본부",
+      "branch": "울산지사",
+      "bypassRoad": "국도24호선",
+      "frontIc": "언양JCT",
+      "backIc": "울산IC",
+      "raw": {
+        "routeNm": "울산선",
+        "mnof": "부산경남본부",
+        "brof": "울산지사",
+        "shift": "12.6000",
+        "bypsRoad": "국도24호선",
+        "frwdIc": "언양JCT",
+        "bgwdIc": "울산IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "완주장수선",
+      "direction": "종점",
+      "shiftKm": 11.38,
+      "headquarters": "전북본부",
+      "branch": "진안지사",
+      "bypassRoad": "부체도로-지방도-국도17호",
+      "frontIc": "소양IC",
+      "backIc": "동완주JCT",
+      "raw": {
+        "routeNm": "완주장수선",
+        "mnof": "전북본부",
+        "brof": "진안지사",
+        "shift": "11.3800",
+        "bypsRoad": "부체도로-지방도-국도17호",
+        "frwdIc": "소양IC",
+        "bgwdIc": "동완주JCT",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "완주장수선",
+      "direction": "기점",
+      "shiftKm": 12.05,
+      "headquarters": "전북본부",
+      "branch": "진안지사",
+      "bypassRoad": "부체도로-지방도-국도17호",
+      "frontIc": "동완주JCT",
+      "backIc": "소양IC",
+      "raw": {
+        "routeNm": "완주장수선",
+        "mnof": "전북본부",
+        "brof": "진안지사",
+        "shift": "12.0500",
+        "bypsRoad": "부체도로-지방도-국도17호",
+        "frwdIc": "동완주JCT",
+        "bgwdIc": "소양IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "완주장수선",
+      "direction": "기점",
+      "shiftKm": 29.52,
+      "headquarters": "전북본부",
+      "branch": "진안지사",
+      "bypassRoad": "부체도로-지방도-국도26호",
+      "frontIc": "소양IC",
+      "backIc": "진안IC",
+      "raw": {
+        "routeNm": "완주장수선",
+        "mnof": "전북본부",
+        "brof": "진안지사",
+        "shift": "29.5200",
+        "bypsRoad": "부체도로-지방도-국도26호",
+        "frwdIc": "소양IC",
+        "bgwdIc": "진안IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "완주장수선",
+      "direction": "종점",
+      "shiftKm": 29.52,
+      "headquarters": "전북본부",
+      "branch": "진안지사",
+      "bypassRoad": "부체도로-지방도-국도26호-국도30호",
+      "frontIc": "진안IC",
+      "backIc": "소양IC",
+      "raw": {
+        "routeNm": "완주장수선",
+        "mnof": "전북본부",
+        "brof": "진안지사",
+        "shift": "29.5200",
+        "bypsRoad": "부체도로-지방도-국도26호-국도30호",
+        "frwdIc": "진안IC",
+        "bgwdIc": "소양IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "완주장수선",
+      "direction": "기점",
+      "shiftKm": 41.78,
+      "headquarters": "전북본부",
+      "branch": "진안지사",
+      "bypassRoad": "부체도로-국도30호-국도26호",
+      "frontIc": "소양IC",
+      "backIc": "진안IC",
+      "raw": {
+        "routeNm": "완주장수선",
+        "mnof": "전북본부",
+        "brof": "진안지사",
+        "shift": "41.7800",
+        "bypsRoad": "부체도로-국도30호-국도26호",
+        "frwdIc": "소양IC",
+        "bgwdIc": "진안IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "완주장수선",
+      "direction": "종점",
+      "shiftKm": 41.78,
+      "headquarters": "전북본부",
+      "branch": "진안지사",
+      "bypassRoad": "부체도로-국도30호",
+      "frontIc": "진안IC",
+      "backIc": "소양IC",
+      "raw": {
+        "routeNm": "완주장수선",
+        "mnof": "전북본부",
+        "brof": "진안지사",
+        "shift": "41.7800",
+        "bypsRoad": "부체도로-국도30호",
+        "frwdIc": "진안IC",
+        "bgwdIc": "소양IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "완주장수선",
+      "direction": "기점",
+      "shiftKm": 51.91,
+      "headquarters": "전북본부",
+      "branch": "진안지사",
+      "bypassRoad": "부체도로-국도26호-국도30호",
+      "frontIc": "진안IC",
+      "backIc": "장수IC",
+      "raw": {
+        "routeNm": "완주장수선",
+        "mnof": "전북본부",
+        "brof": "진안지사",
+        "shift": "51.9100",
+        "bypsRoad": "부체도로-국도26호-국도30호",
+        "frwdIc": "진안IC",
+        "bgwdIc": "장수IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "완주장수선",
+      "direction": "종점",
+      "shiftKm": 51.91,
+      "headquarters": "전북본부",
+      "branch": "진안지사",
+      "bypassRoad": "부체도로-국도26호-국도19호",
+      "frontIc": "장수IC",
+      "backIc": "진안IC",
+      "raw": {
+        "routeNm": "완주장수선",
+        "mnof": "전북본부",
+        "brof": "진안지사",
+        "shift": "51.9100",
+        "bypsRoad": "부체도로-국도26호-국도19호",
+        "frwdIc": "장수IC",
+        "bgwdIc": "진안IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "새만금포항선(대구~포항)",
+      "direction": "기점",
+      "shiftKm": 21.4,
+      "headquarters": "대구경북본부",
+      "branch": "영천지사",
+      "bypassRoad": "지방도909",
+      "frontIc": "청통와촌IC",
+      "backIc": "북영천IC",
+      "raw": {
+        "routeNm": "새만금포항선(대구~포항)",
+        "mnof": "대구경북본부",
+        "brof": "영천지사",
+        "shift": "21.4000",
+        "bypsRoad": "지방도909",
+        "frwdIc": "청통와촌IC",
+        "bgwdIc": "북영천IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "새만금포항선(대구~포항)",
+      "direction": "종점",
+      "shiftKm": 22.1,
+      "headquarters": "대구경북본부",
+      "branch": "영천지사",
+      "bypassRoad": "농도304",
+      "frontIc": "북영천IC",
+      "backIc": "청통와촌IC",
+      "raw": {
+        "routeNm": "새만금포항선(대구~포항)",
+        "mnof": "대구경북본부",
+        "brof": "영천지사",
+        "shift": "22.1000",
+        "bypsRoad": "농도304",
+        "frwdIc": "북영천IC",
+        "bgwdIc": "청통와촌IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "새만금포항선(대구~포항)",
+      "direction": "기점",
+      "shiftKm": 37.4,
+      "headquarters": "대구경북본부",
+      "branch": "영천지사",
+      "bypassRoad": "지방도 69호",
+      "frontIc": "서포항IC",
+      "backIc": "북영천IC",
+      "raw": {
+        "routeNm": "새만금포항선(대구~포항)",
+        "mnof": "대구경북본부",
+        "brof": "영천지사",
+        "shift": "37.4000",
+        "bypsRoad": "지방도 69호",
+        "frwdIc": "서포항IC",
+        "bgwdIc": "북영천IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "새만금포항선(대구~포항)",
+      "direction": "종점",
+      "shiftKm": 37.4,
+      "headquarters": "대구경북본부",
+      "branch": "영천지사",
+      "bypassRoad": "지방도 69호",
+      "frontIc": "북영천IC",
+      "backIc": "서포항IC",
+      "raw": {
+        "routeNm": "새만금포항선(대구~포항)",
+        "mnof": "대구경북본부",
+        "brof": "영천지사",
+        "shift": "37.4000",
+        "bypsRoad": "지방도 69호",
+        "frwdIc": "북영천IC",
+        "bgwdIc": "서포항IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "새만금포항선(대구~포항)",
+      "direction": "양방향",
+      "shiftKm": 51.2,
+      "headquarters": "대구경북본부",
+      "branch": "영천지사",
+      "bypassRoad": "지방도921",
+      "frontIc": "북영천IC",
+      "backIc": "서포항IC",
+      "raw": {
+        "routeNm": "새만금포항선(대구~포항)",
+        "mnof": "대구경북본부",
+        "brof": "영천지사",
+        "shift": "51.2000",
+        "bypsRoad": "지방도921",
+        "frwdIc": "북영천IC",
+        "bgwdIc": "서포항IC",
+        "drveDrctNm": "양방향"
+      }
+    },
+    {
+      "route": "새만금포항선(대구~포항)",
+      "direction": "종점",
+      "shiftKm": 51.2,
+      "headquarters": "대구경북본부",
+      "branch": "영천지사",
+      "bypassRoad": "지방도 921",
+      "frontIc": "서포항IC",
+      "backIc": "북영천IC",
+      "raw": {
+        "routeNm": "새만금포항선(대구~포항)",
+        "mnof": "대구경북본부",
+        "brof": "영천지사",
+        "shift": "51.2000",
+        "bypsRoad": "지방도 921",
+        "frwdIc": "서포항IC",
+        "bgwdIc": "북영천IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "논산천안선,호남선",
+      "direction": "종점",
+      "shiftKm": 16.4,
+      "headquarters": "광주전남본부",
+      "branch": "순천지사",
+      "bypassRoad": "국도 22호선",
+      "frontIc": "주암IC",
+      "backIc": "승주IC",
+      "raw": {
+        "routeNm": "논산천안선,호남선",
+        "mnof": "광주전남본부",
+        "brof": "순천지사",
+        "shift": "16.4000",
+        "bypsRoad": "국도 22호선",
+        "frwdIc": "주암IC",
+        "bgwdIc": "승주IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "논산천안선,호남선",
+      "direction": "기점",
+      "shiftKm": 18.64,
+      "headquarters": "광주전남본부",
+      "branch": "순천지사",
+      "bypassRoad": "부체도로 (국도22호선)",
+      "frontIc": "승주IC",
+      "backIc": "주암IC",
+      "raw": {
+        "routeNm": "논산천안선,호남선",
+        "mnof": "광주전남본부",
+        "brof": "순천지사",
+        "shift": "18.6400",
+        "bypsRoad": "부체도로 (국도22호선)",
+        "frwdIc": "승주IC",
+        "bgwdIc": "주암IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "논산천안선,호남선",
+      "direction": "양방향",
+      "shiftKm": 71.95,
+      "headquarters": "광주전남본부",
+      "branch": "광주지사",
+      "bypassRoad": "국도29호",
+      "frontIc": "고서JCT",
+      "backIc": "고서JCT",
+      "raw": {
+        "routeNm": "논산천안선,호남선",
+        "mnof": "광주전남본부",
+        "brof": "광주지사",
+        "shift": "71.9500",
+        "bypsRoad": "국도29호",
+        "frwdIc": "고서JCT",
+        "bgwdIc": "고서JCT",
+        "drveDrctNm": "양방향"
+      }
+    },
+    {
+      "route": "논산천안선,호남선",
+      "direction": "양방향",
+      "shiftKm": 101.7,
+      "headquarters": "광주전남본부",
+      "branch": "광주지사",
+      "bypassRoad": "지방도708호",
+      "frontIc": "백양사IC",
+      "backIc": "장성JCT",
+      "raw": {
+        "routeNm": "논산천안선,호남선",
+        "mnof": "광주전남본부",
+        "brof": "광주지사",
+        "shift": "101.7000",
+        "bypsRoad": "지방도708호",
+        "frwdIc": "백양사IC",
+        "bgwdIc": "장성JCT",
+        "drveDrctNm": "양방향"
+      }
+    },
+    {
+      "route": "논산천안선,호남선",
+      "direction": "종점",
+      "shiftKm": 106.6,
+      "headquarters": "광주전남본부",
+      "branch": "광주지사",
+      "bypassRoad": "부체도로>지방도734호>국도1호",
+      "frontIc": "백양사IC",
+      "backIc": "장성JCT",
+      "raw": {
+        "routeNm": "논산천안선,호남선",
+        "mnof": "광주전남본부",
+        "brof": "광주지사",
+        "shift": "106.6000",
+        "bypsRoad": "부체도로>지방도734호>국도1호",
+        "frwdIc": "백양사IC",
+        "bgwdIc": "장성JCT",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "논산천안선,호남선",
+      "direction": "양방향",
+      "shiftKm": 110.8,
+      "headquarters": "광주전남본부",
+      "branch": "광주지사",
+      "bypassRoad": "부체도로>지방도15호>국도1호",
+      "frontIc": "백양사IC",
+      "backIc": "백양사IC",
+      "raw": {
+        "routeNm": "논산천안선,호남선",
+        "mnof": "광주전남본부",
+        "brof": "광주지사",
+        "shift": "110.8000",
+        "bypsRoad": "부체도로>지방도15호>국도1호",
+        "frwdIc": "백양사IC",
+        "bgwdIc": "백양사IC",
+        "drveDrctNm": "양방향"
+      }
+    },
+    {
+      "route": "논산천안선,호남선",
+      "direction": "기점",
+      "shiftKm": 123.1,
+      "headquarters": "전북본부",
+      "branch": "전주지사",
+      "bypassRoad": "부체도로-국도1호",
+      "frontIc": "",
+      "backIc": "정읍IC",
+      "raw": {
+        "routeNm": "논산천안선,호남선",
+        "mnof": "전북본부",
+        "brof": "전주지사",
+        "shift": "123.1000",
+        "bypsRoad": "부체도로-국도1호",
+        "frwdIc": "",
+        "bgwdIc": "정읍IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "논산천안선,호남선",
+      "direction": "종점",
+      "shiftKm": 123.3,
+      "headquarters": "전북본부",
+      "branch": "전주지사",
+      "bypassRoad": "부체도로-국도1호",
+      "frontIc": "정읍IC",
+      "backIc": "",
+      "raw": {
+        "routeNm": "논산천안선,호남선",
+        "mnof": "전북본부",
+        "brof": "전주지사",
+        "shift": "123.3000",
+        "bypsRoad": "부체도로-국도1호",
+        "frwdIc": "정읍IC",
+        "bgwdIc": "",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "논산천안선,호남선",
+      "direction": "종점",
+      "shiftKm": 132.6,
+      "headquarters": "전북본부",
+      "branch": "전주지사",
+      "bypassRoad": "부체도로-지방도 701호",
+      "frontIc": "정읍IC",
+      "backIc": "태인IC",
+      "raw": {
+        "routeNm": "논산천안선,호남선",
+        "mnof": "전북본부",
+        "brof": "전주지사",
+        "shift": "132.6000",
+        "bypsRoad": "부체도로-지방도 701호",
+        "frwdIc": "정읍IC",
+        "bgwdIc": "태인IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "논산천안선,호남선",
+      "direction": "기점",
+      "shiftKm": 136.2,
+      "headquarters": "전북본부",
+      "branch": "전주지사",
+      "bypassRoad": "부체도로-지방도701호",
+      "frontIc": "정읍IC",
+      "backIc": "태인IC",
+      "raw": {
+        "routeNm": "논산천안선,호남선",
+        "mnof": "전북본부",
+        "brof": "전주지사",
+        "shift": "136.2000",
+        "bypsRoad": "부체도로-지방도701호",
+        "frwdIc": "정읍IC",
+        "bgwdIc": "태인IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "논산천안선,호남선",
+      "direction": "종점",
+      "shiftKm": 136.2,
+      "headquarters": "전북본부",
+      "branch": "전주지사",
+      "bypassRoad": "부체도로-국도1호선",
+      "frontIc": "태인IC",
+      "backIc": "정읍IC",
+      "raw": {
+        "routeNm": "논산천안선,호남선",
+        "mnof": "전북본부",
+        "brof": "전주지사",
+        "shift": "136.2000",
+        "bypsRoad": "부체도로-국도1호선",
+        "frwdIc": "태인IC",
+        "bgwdIc": "정읍IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "논산천안선,호남선",
+      "direction": "기점",
+      "shiftKm": 147.2,
+      "headquarters": "전북본부",
+      "branch": "전주지사",
+      "bypassRoad": "부체도로-국도30호",
+      "frontIc": "금산사IC",
+      "backIc": "태인IC",
+      "raw": {
+        "routeNm": "논산천안선,호남선",
+        "mnof": "전북본부",
+        "brof": "전주지사",
+        "shift": "147.2000",
+        "bypsRoad": "부체도로-국도30호",
+        "frwdIc": "금산사IC",
+        "bgwdIc": "태인IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "논산천안선,호남선",
+      "direction": "기점",
+      "shiftKm": 177.6,
+      "headquarters": "전북본부",
+      "branch": "논산지사",
+      "bypassRoad": "농로",
+      "frontIc": "익산IC",
+      "backIc": "익산JCT",
+      "raw": {
+        "routeNm": "논산천안선,호남선",
+        "mnof": "전북본부",
+        "brof": "논산지사",
+        "shift": "177.6000",
+        "bypsRoad": "농로",
+        "frwdIc": "익산IC",
+        "bgwdIc": "익산JCT",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "논산천안선,호남선",
+      "direction": "종점",
+      "shiftKm": 177.8,
+      "headquarters": "전북본부",
+      "branch": "논산지사",
+      "bypassRoad": "농로",
+      "frontIc": "익산JCT",
+      "backIc": "익산IC",
+      "raw": {
+        "routeNm": "논산천안선,호남선",
+        "mnof": "전북본부",
+        "brof": "논산지사",
+        "shift": "177.8000",
+        "bypsRoad": "농로",
+        "frwdIc": "익산JCT",
+        "bgwdIc": "익산IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "순천완주선",
+      "direction": "종점",
+      "shiftKm": 46.6,
+      "headquarters": "광주전남본부",
+      "branch": "구례지사",
+      "bypassRoad": "군도 60호",
+      "frontIc": "서남원IC",
+      "backIc": "구례화엄사IC",
+      "raw": {
+        "routeNm": "순천완주선",
+        "mnof": "광주전남본부",
+        "brof": "구례지사",
+        "shift": "46.6000",
+        "bypsRoad": "군도 60호",
+        "frwdIc": "서남원IC",
+        "bgwdIc": "구례화엄사IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "순천완주선",
+      "direction": "종점",
+      "shiftKm": 65.5,
+      "headquarters": "전북본부",
+      "branch": "남원지사",
+      "bypassRoad": "지방도 745",
+      "frontIc": "오수IC",
+      "backIc": "북남원IC",
+      "raw": {
+        "routeNm": "순천완주선",
+        "mnof": "전북본부",
+        "brof": "남원지사",
+        "shift": "65.5000",
+        "bypsRoad": "지방도 745",
+        "frwdIc": "오수IC",
+        "bgwdIc": "북남원IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "순천완주선",
+      "direction": "기점",
+      "shiftKm": 110,
+      "headquarters": "전북본부",
+      "branch": "진안지사",
+      "bypassRoad": "부체도로-국도17호",
+      "frontIc": "상관IC",
+      "backIc": "동전주IC",
+      "raw": {
+        "routeNm": "순천완주선",
+        "mnof": "전북본부",
+        "brof": "진안지사",
+        "shift": "110.0000",
+        "bypsRoad": "부체도로-국도17호",
+        "frwdIc": "상관IC",
+        "bgwdIc": "동전주IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "순천완주선",
+      "direction": "종점",
+      "shiftKm": 110,
+      "headquarters": "전북본부",
+      "branch": "진안지사",
+      "bypassRoad": "부체도로-국도17호-국도26호",
+      "frontIc": "동전주IC",
+      "backIc": "상관IC",
+      "raw": {
+        "routeNm": "순천완주선",
+        "mnof": "전북본부",
+        "brof": "진안지사",
+        "shift": "110.0000",
+        "bypsRoad": "부체도로-국도17호-국도26호",
+        "frwdIc": "동전주IC",
+        "bgwdIc": "상관IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "서산영덕선(상주영덕선)",
+      "direction": "종점",
+      "shiftKm": 93.87,
+      "headquarters": "대구경북본부",
+      "branch": "청송지사",
+      "bypassRoad": "지방도923호",
+      "frontIc": "서의성IC",
+      "backIc": "동상주IC",
+      "raw": {
+        "routeNm": "서산영덕선(상주영덕선)",
+        "mnof": "대구경북본부",
+        "brof": "청송지사",
+        "shift": "93.8700",
+        "bypsRoad": "지방도923호",
+        "frwdIc": "서의성IC",
+        "bgwdIc": "동상주IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "서산영덕선(상주영덕선)",
+      "direction": "기점",
+      "shiftKm": 98.87,
+      "headquarters": "대구경북본부",
+      "branch": "청송지사",
+      "bypassRoad": "지방도923호",
+      "frontIc": "동상주IC",
+      "backIc": "서의성IC",
+      "raw": {
+        "routeNm": "서산영덕선(상주영덕선)",
+        "mnof": "대구경북본부",
+        "brof": "청송지사",
+        "shift": "98.8700",
+        "bypsRoad": "지방도923호",
+        "frwdIc": "동상주IC",
+        "bgwdIc": "서의성IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "서산영덕선(상주영덕선)",
+      "direction": "기점",
+      "shiftKm": 130.4,
+      "headquarters": "대구경북본부",
+      "branch": "청송지사",
+      "bypassRoad": "지방도79호",
+      "frontIc": "북의성IC",
+      "backIc": "동안동IC",
+      "raw": {
+        "routeNm": "서산영덕선(상주영덕선)",
+        "mnof": "대구경북본부",
+        "brof": "청송지사",
+        "shift": "130.4000",
+        "bypsRoad": "지방도79호",
+        "frwdIc": "북의성IC",
+        "bgwdIc": "동안동IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "서산영덕선(상주영덕선)",
+      "direction": "종점",
+      "shiftKm": 130.8,
+      "headquarters": "대구경북본부",
+      "branch": "청송지사",
+      "bypassRoad": "지방도79호",
+      "frontIc": "동안동IC",
+      "backIc": "북의성IC",
+      "raw": {
+        "routeNm": "서산영덕선(상주영덕선)",
+        "mnof": "대구경북본부",
+        "brof": "청송지사",
+        "shift": "130.8000",
+        "bypsRoad": "지방도79호",
+        "frwdIc": "동안동IC",
+        "bgwdIc": "북의성IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "서산영덕선(청주상주선)",
+      "direction": "기점",
+      "shiftKm": 24.42,
+      "headquarters": "충북본부",
+      "branch": "보은지사",
+      "bypassRoad": "국도25호",
+      "frontIc": "회인IC",
+      "backIc": "보은IC",
+      "raw": {
+        "routeNm": "서산영덕선(청주상주선)",
+        "mnof": "충북본부",
+        "brof": "보은지사",
+        "shift": "24.4200",
+        "bypsRoad": "국도25호",
+        "frwdIc": "회인IC",
+        "bgwdIc": "보은IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "서산영덕선(청주상주선)",
+      "direction": "종점",
+      "shiftKm": 42.82,
+      "headquarters": "충북본부",
+      "branch": "보은지사",
+      "bypassRoad": "국도25호",
+      "frontIc": "화서IC",
+      "backIc": "속리산IC",
+      "raw": {
+        "routeNm": "서산영덕선(청주상주선)",
+        "mnof": "충북본부",
+        "brof": "보은지사",
+        "shift": "42.8200",
+        "bypsRoad": "국도25호",
+        "frwdIc": "화서IC",
+        "bgwdIc": "속리산IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "서산영덕선(청주상주선)",
+      "direction": "종점",
+      "shiftKm": 57.61,
+      "headquarters": "충북본부",
+      "branch": "보은지사",
+      "bypassRoad": "국도25호",
+      "frontIc": "남상주IC",
+      "backIc": "화서IC",
+      "raw": {
+        "routeNm": "서산영덕선(청주상주선)",
+        "mnof": "충북본부",
+        "brof": "보은지사",
+        "shift": "57.6100",
+        "bypsRoad": "국도25호",
+        "frwdIc": "남상주IC",
+        "bgwdIc": "화서IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "서산영덕선(청주상주선)",
+      "direction": "기점",
+      "shiftKm": 58.11,
+      "headquarters": "충북본부",
+      "branch": "보은지사",
+      "bypassRoad": "국도25호",
+      "frontIc": "화서IC",
+      "backIc": "남상주IC",
+      "raw": {
+        "routeNm": "서산영덕선(청주상주선)",
+        "mnof": "충북본부",
+        "brof": "보은지사",
+        "shift": "58.1100",
+        "bypsRoad": "국도25호",
+        "frwdIc": "화서IC",
+        "bgwdIc": "남상주IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "서산영덕선(청주상주선)",
+      "direction": "종점",
+      "shiftKm": 68.06,
+      "headquarters": "충북본부",
+      "branch": "보은지사",
+      "bypassRoad": "국도3호",
+      "frontIc": "남상주IC",
+      "backIc": "화서IC",
+      "raw": {
+        "routeNm": "서산영덕선(청주상주선)",
+        "mnof": "충북본부",
+        "brof": "보은지사",
+        "shift": "68.0600",
+        "bypsRoad": "국도3호",
+        "frwdIc": "남상주IC",
+        "bgwdIc": "화서IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "서산영덕선(당진대전선)",
+      "direction": "기점",
+      "shiftKm": 0.55,
+      "headquarters": "대전충남본부",
+      "branch": "당진지사",
+      "bypassRoad": "지방도 70호",
+      "frontIc": "당진JCJCT",
+      "backIc": "면천IC",
+      "raw": {
+        "routeNm": "서산영덕선(당진대전선)",
+        "mnof": "대전충남본부",
+        "brof": "당진지사",
+        "shift": "0.5500",
+        "bypsRoad": "지방도 70호",
+        "frwdIc": "당진JCJCT",
+        "bgwdIc": "면천IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "서산영덕선(당진대전선)",
+      "direction": "종점",
+      "shiftKm": 0.65,
+      "headquarters": "대전충남본부",
+      "branch": "당진지사",
+      "bypassRoad": "지방도 70호",
+      "frontIc": "면천IC",
+      "backIc": "당진JCJCT",
+      "raw": {
+        "routeNm": "서산영덕선(당진대전선)",
+        "mnof": "대전충남본부",
+        "brof": "당진지사",
+        "shift": "0.6500",
+        "bypsRoad": "지방도 70호",
+        "frwdIc": "면천IC",
+        "bgwdIc": "당진JCJCT",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "서산영덕선(당진대전선)",
+      "direction": "기점",
+      "shiftKm": 7.4,
+      "headquarters": "대전충남본부",
+      "branch": "당진지사",
+      "bypassRoad": "지방도 619호",
+      "frontIc": "면천IC",
+      "backIc": "고덕IC",
+      "raw": {
+        "routeNm": "서산영덕선(당진대전선)",
+        "mnof": "대전충남본부",
+        "brof": "당진지사",
+        "shift": "7.4000",
+        "bypsRoad": "지방도 619호",
+        "frwdIc": "면천IC",
+        "bgwdIc": "고덕IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "서산영덕선(당진대전선)",
+      "direction": "종점",
+      "shiftKm": 7.6,
+      "headquarters": "대전충남본부",
+      "branch": "당진지사",
+      "bypassRoad": "지방도 619호",
+      "frontIc": "고덕IC",
+      "backIc": "면천IC",
+      "raw": {
+        "routeNm": "서산영덕선(당진대전선)",
+        "mnof": "대전충남본부",
+        "brof": "당진지사",
+        "shift": "7.6000",
+        "bypsRoad": "지방도 619호",
+        "frwdIc": "고덕IC",
+        "bgwdIc": "면천IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "서산영덕선(당진대전선)",
+      "direction": "종점",
+      "shiftKm": 19.762,
+      "headquarters": "대전충남본부",
+      "branch": "공주지사",
+      "bypassRoad": "지방도618→국도21호",
+      "frontIc": "예산수덕사IC",
+      "backIc": "",
+      "raw": {
+        "routeNm": "서산영덕선(당진대전선)",
+        "mnof": "대전충남본부",
+        "brof": "공주지사",
+        "shift": "19.7620",
+        "bypsRoad": "지방도618→국도21호",
+        "frwdIc": "예산수덕사IC",
+        "bgwdIc": "",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "서산영덕선(당진대전선)",
+      "direction": "기점",
+      "shiftKm": 19.832,
+      "headquarters": "대전충남본부",
+      "branch": "공주지사",
+      "bypassRoad": "지방도618→지방도622",
+      "frontIc": "",
+      "backIc": "예산수덕사IC",
+      "raw": {
+        "routeNm": "서산영덕선(당진대전선)",
+        "mnof": "대전충남본부",
+        "brof": "공주지사",
+        "shift": "19.8320",
+        "bypsRoad": "지방도618→지방도622",
+        "frwdIc": "",
+        "bgwdIc": "예산수덕사IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "통영대전선,중부선",
+      "direction": "기점",
+      "shiftKm": 25.8,
+      "headquarters": "부산경남본부",
+      "branch": "고성지사",
+      "bypassRoad": "지방도 1009호선",
+      "frontIc": "고성IC",
+      "backIc": "연화산IC",
+      "raw": {
+        "routeNm": "통영대전선,중부선",
+        "mnof": "부산경남본부",
+        "brof": "고성지사",
+        "shift": "25.8000",
+        "bypsRoad": "지방도 1009호선",
+        "frwdIc": "고성IC",
+        "bgwdIc": "연화산IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "통영대전선,중부선",
+      "direction": "종점",
+      "shiftKm": 28.2,
+      "headquarters": "부산경남본부",
+      "branch": "고성지사",
+      "bypassRoad": "지방도 1009호선",
+      "frontIc": "연화산IC",
+      "backIc": "고성IC",
+      "raw": {
+        "routeNm": "통영대전선,중부선",
+        "mnof": "부산경남본부",
+        "brof": "고성지사",
+        "shift": "28.2000",
+        "bypsRoad": "지방도 1009호선",
+        "frwdIc": "연화산IC",
+        "bgwdIc": "고성IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "통영대전선,중부선",
+      "direction": "종점",
+      "shiftKm": 39.6,
+      "headquarters": "부산경남본부",
+      "branch": "고성지사",
+      "bypassRoad": "지방도 1002호선",
+      "frontIc": "연화산IC",
+      "backIc": "연화산IC",
+      "raw": {
+        "routeNm": "통영대전선,중부선",
+        "mnof": "부산경남본부",
+        "brof": "고성지사",
+        "shift": "39.6000",
+        "bypsRoad": "지방도 1002호선",
+        "frwdIc": "연화산IC",
+        "bgwdIc": "연화산IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "통영대전선,중부선",
+      "direction": "기점",
+      "shiftKm": 45.4,
+      "headquarters": "부산경남본부",
+      "branch": "고성지사",
+      "bypassRoad": "지방도 1002호선",
+      "frontIc": "고성IC",
+      "backIc": "연화산IC",
+      "raw": {
+        "routeNm": "통영대전선,중부선",
+        "mnof": "부산경남본부",
+        "brof": "고성지사",
+        "shift": "45.4000",
+        "bypsRoad": "지방도 1002호선",
+        "frwdIc": "고성IC",
+        "bgwdIc": "연화산IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "통영대전선,중부선",
+      "direction": "종점",
+      "shiftKm": 45.5,
+      "headquarters": "부산경남본부",
+      "branch": "고성지사",
+      "bypassRoad": "지방도 1002호선",
+      "frontIc": "연화산IC",
+      "backIc": "고성IC",
+      "raw": {
+        "routeNm": "통영대전선,중부선",
+        "mnof": "부산경남본부",
+        "brof": "고성지사",
+        "shift": "45.5000",
+        "bypsRoad": "지방도 1002호선",
+        "frwdIc": "연화산IC",
+        "bgwdIc": "고성IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "통영대전선,중부선",
+      "direction": "기점",
+      "shiftKm": 75.8,
+      "headquarters": "부산경남본부",
+      "branch": "산청지사",
+      "bypassRoad": "국도3호선",
+      "frontIc": "단성IC",
+      "backIc": "산청IC",
+      "raw": {
+        "routeNm": "통영대전선,중부선",
+        "mnof": "부산경남본부",
+        "brof": "산청지사",
+        "shift": "75.8000",
+        "bypsRoad": "국도3호선",
+        "frwdIc": "단성IC",
+        "bgwdIc": "산청IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "통영대전선,중부선",
+      "direction": "종점",
+      "shiftKm": 75.9,
+      "headquarters": "부산경남본부",
+      "branch": "산청지사",
+      "bypassRoad": "국도3호선",
+      "frontIc": "산청IC",
+      "backIc": "단성IC",
+      "raw": {
+        "routeNm": "통영대전선,중부선",
+        "mnof": "부산경남본부",
+        "brof": "산청지사",
+        "shift": "75.9000",
+        "bypsRoad": "국도3호선",
+        "frwdIc": "산청IC",
+        "bgwdIc": "단성IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "통영대전선,중부선",
+      "direction": "기점",
+      "shiftKm": 113.58,
+      "headquarters": "부산경남본부",
+      "branch": "산청지사",
+      "bypassRoad": "국도24호선",
+      "frontIc": "지곡IC",
+      "backIc": "서상IC",
+      "raw": {
+        "routeNm": "통영대전선,중부선",
+        "mnof": "부산경남본부",
+        "brof": "산청지사",
+        "shift": "113.5800",
+        "bypsRoad": "국도24호선",
+        "frwdIc": "지곡IC",
+        "bgwdIc": "서상IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "통영대전선,중부선",
+      "direction": "종점",
+      "shiftKm": 144.6,
+      "headquarters": "전북본부",
+      "branch": "무주지사",
+      "bypassRoad": "부체도로 → 국도19호",
+      "frontIc": "덕유산IC",
+      "backIc": "장수JCT",
+      "raw": {
+        "routeNm": "통영대전선,중부선",
+        "mnof": "전북본부",
+        "brof": "무주지사",
+        "shift": "144.6000",
+        "bypsRoad": "부체도로 → 국도19호",
+        "frwdIc": "덕유산IC",
+        "bgwdIc": "장수JCT",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "통영대전선,중부선",
+      "direction": "기점",
+      "shiftKm": 144.9,
+      "headquarters": "전북본부",
+      "branch": "무주지사",
+      "bypassRoad": "부체도로 → 국도 19호",
+      "frontIc": "장수JCT",
+      "backIc": "덕유산IC",
+      "raw": {
+        "routeNm": "통영대전선,중부선",
+        "mnof": "전북본부",
+        "brof": "무주지사",
+        "shift": "144.9000",
+        "bypsRoad": "부체도로 → 국도 19호",
+        "frwdIc": "장수JCT",
+        "bgwdIc": "덕유산IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "통영대전선,중부선",
+      "direction": "기점",
+      "shiftKm": 155.3,
+      "headquarters": "전북본부",
+      "branch": "무주지사",
+      "bypassRoad": "군도9호 → 국도30호 → 국도19호",
+      "frontIc": "덕유산IC",
+      "backIc": "무주IC",
+      "raw": {
+        "routeNm": "통영대전선,중부선",
+        "mnof": "전북본부",
+        "brof": "무주지사",
+        "shift": "155.3000",
+        "bypsRoad": "군도9호 → 국도30호 → 국도19호",
+        "frwdIc": "덕유산IC",
+        "bgwdIc": "무주IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "통영대전선,중부선",
+      "direction": "종점",
+      "shiftKm": 172.8,
+      "headquarters": "전북본부",
+      "branch": "무주지사",
+      "bypassRoad": "국도37호→지방도 68호",
+      "frontIc": "금산IC",
+      "backIc": "무주IC",
+      "raw": {
+        "routeNm": "통영대전선,중부선",
+        "mnof": "전북본부",
+        "brof": "무주지사",
+        "shift": "172.8000",
+        "bypsRoad": "국도37호→지방도 68호",
+        "frwdIc": "금산IC",
+        "bgwdIc": "무주IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "통영대전선,중부선",
+      "direction": "기점",
+      "shiftKm": 179.1,
+      "headquarters": "전북본부",
+      "branch": "무주지사",
+      "bypassRoad": "부체도로→국도37호",
+      "frontIc": "무주IC",
+      "backIc": "금산IC",
+      "raw": {
+        "routeNm": "통영대전선,중부선",
+        "mnof": "전북본부",
+        "brof": "무주지사",
+        "shift": "179.1000",
+        "bypsRoad": "부체도로→국도37호",
+        "frwdIc": "무주IC",
+        "bgwdIc": "금산IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "통영대전선,중부선",
+      "direction": "기점",
+      "shiftKm": 277.6,
+      "headquarters": "충북본부",
+      "branch": "진천지사",
+      "bypassRoad": null,
+      "frontIc": "진천IC",
+      "backIc": "증평IC",
+      "raw": {
+        "routeNm": "통영대전선,중부선",
+        "mnof": "충북본부",
+        "brof": "진천지사",
+        "shift": "277.6000",
+        "bypsRoad": null,
+        "frwdIc": "진천IC",
+        "bgwdIc": "증평IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "통영대전선,중부선",
+      "direction": "종점",
+      "shiftKm": 306,
+      "headquarters": "충북본부",
+      "branch": "진천지사",
+      "bypassRoad": "17번국도",
+      "frontIc": "일죽IC",
+      "backIc": "대소IC",
+      "raw": {
+        "routeNm": "통영대전선,중부선",
+        "mnof": "충북본부",
+        "brof": "진천지사",
+        "shift": "306.0000",
+        "bypsRoad": "17번국도",
+        "frwdIc": "일죽IC",
+        "bgwdIc": "대소IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "통영대전선,중부선",
+      "direction": "종점",
+      "shiftKm": 332.4,
+      "headquarters": "서울경기본부",
+      "branch": "경기광주지사",
+      "bypassRoad": "리도-지방도98호-국도3호",
+      "frontIc": "서이천IC",
+      "backIc": "곤지암IC",
+      "raw": {
+        "routeNm": "통영대전선,중부선",
+        "mnof": "서울경기본부",
+        "brof": "경기광주지사",
+        "shift": "332.4000",
+        "bypsRoad": "리도-지방도98호-국도3호",
+        "frwdIc": "서이천IC",
+        "bgwdIc": "곤지암IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "통영대전선,중부선",
+      "direction": "기점",
+      "shiftKm": 334.5,
+      "headquarters": "서울경기본부",
+      "branch": "경기광주지사",
+      "bypassRoad": "리도-지방도98호-국도3호",
+      "frontIc": "서이천IC",
+      "backIc": "곤지암IC",
+      "raw": {
+        "routeNm": "통영대전선,중부선",
+        "mnof": "서울경기본부",
+        "brof": "경기광주지사",
+        "shift": "334.5000",
+        "bypsRoad": "리도-지방도98호-국도3호",
+        "frwdIc": "서이천IC",
+        "bgwdIc": "곤지암IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "통영대전선,중부선",
+      "direction": "종점",
+      "shiftKm": 337.4,
+      "headquarters": "서울경기본부",
+      "branch": "경기광주지사",
+      "bypassRoad": "중부(하)->2중부(통), 2중부(통)->중부(하)",
+      "frontIc": "서이천IC",
+      "backIc": "곤지암IC",
+      "raw": {
+        "routeNm": "통영대전선,중부선",
+        "mnof": "서울경기본부",
+        "brof": "경기광주지사",
+        "shift": "337.4000",
+        "bypsRoad": "중부(하)->2중부(통), 2중부(통)->중부(하)",
+        "frwdIc": "서이천IC",
+        "bgwdIc": "곤지암IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "통영대전선,중부선",
+      "direction": "종점",
+      "shiftKm": 341.4,
+      "headquarters": "서울경기본부",
+      "branch": "경기광주지사",
+      "bypassRoad": "중부(하)->2중부(통), 2중부(통)->중부(하)",
+      "frontIc": "곤지암IC",
+      "backIc": "경기광주IC",
+      "raw": {
+        "routeNm": "통영대전선,중부선",
+        "mnof": "서울경기본부",
+        "brof": "경기광주지사",
+        "shift": "341.4000",
+        "bypsRoad": "중부(하)->2중부(통), 2중부(통)->중부(하)",
+        "frwdIc": "곤지암IC",
+        "bgwdIc": "경기광주IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "통영대전선,중부선",
+      "direction": "기점",
+      "shiftKm": 344.7,
+      "headquarters": "서울경기본부",
+      "branch": "경기광주지사",
+      "bypassRoad": "부체도로-지방도338호-국도3호",
+      "frontIc": "곤지암IC",
+      "backIc": "경기광주IC",
+      "raw": {
+        "routeNm": "통영대전선,중부선",
+        "mnof": "서울경기본부",
+        "brof": "경기광주지사",
+        "shift": "344.7000",
+        "bypsRoad": "부체도로-지방도338호-국도3호",
+        "frwdIc": "곤지암IC",
+        "bgwdIc": "경기광주IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "통영대전선,중부선",
+      "direction": "종점",
+      "shiftKm": 351,
+      "headquarters": "서울경기본부",
+      "branch": "경기광주지사",
+      "bypassRoad": "중부(양)<---->2중부(양)",
+      "frontIc": "곤지암IC",
+      "backIc": "산곡JCT",
+      "raw": {
+        "routeNm": "통영대전선,중부선",
+        "mnof": "서울경기본부",
+        "brof": "경기광주지사",
+        "shift": "351.0000",
+        "bypsRoad": "중부(양)<---->2중부(양)",
+        "frwdIc": "곤지암IC",
+        "bgwdIc": "산곡JCT",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "제2중부선",
+      "direction": "종점",
+      "shiftKm": 333.2,
+      "headquarters": "서울경기본부",
+      "branch": "경기광주지사",
+      "bypassRoad": "지방도337-국도3호",
+      "frontIc": "마장JCT",
+      "backIc": "산곡JCT",
+      "raw": {
+        "routeNm": "제2중부선",
+        "mnof": "서울경기본부",
+        "brof": "경기광주지사",
+        "shift": "333.2000",
+        "bypsRoad": "지방도337-국도3호",
+        "frwdIc": "마장JCT",
+        "bgwdIc": "산곡JCT",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "제2중부선",
+      "direction": "종점",
+      "shiftKm": 339.1,
+      "headquarters": "서울경기본부",
+      "branch": "경기광주지사",
+      "bypassRoad": "2중부(하)->중부(하)",
+      "frontIc": "경기광주JCT",
+      "backIc": "마장JCT",
+      "raw": {
+        "routeNm": "제2중부선",
+        "mnof": "서울경기본부",
+        "brof": "경기광주지사",
+        "shift": "339.1000",
+        "bypsRoad": "2중부(하)->중부(하)",
+        "frwdIc": "경기광주JCT",
+        "bgwdIc": "마장JCT",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "평택제천선",
+      "direction": "기점",
+      "shiftKm": 9.2,
+      "headquarters": "수도권본부",
+      "branch": "화성지사",
+      "bypassRoad": "오성북로",
+      "frontIc": "송탄IC",
+      "backIc": "청북IC",
+      "raw": {
+        "routeNm": "평택제천선",
+        "mnof": "수도권본부",
+        "brof": "화성지사",
+        "shift": "9.2000",
+        "bypsRoad": "오성북로",
+        "frwdIc": "송탄IC",
+        "bgwdIc": "청북IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "평택제천선",
+      "direction": "양방향",
+      "shiftKm": 38.9,
+      "headquarters": "충북본부",
+      "branch": "엄정지사",
+      "bypassRoad": "국도38호선, 안성맞춤휴게소",
+      "frontIc": "남안성IC",
+      "backIc": "북진천IC",
+      "raw": {
+        "routeNm": "평택제천선",
+        "mnof": "충북본부",
+        "brof": "엄정지사",
+        "shift": "38.9000",
+        "bypsRoad": "국도38호선, 안성맞춤휴게소",
+        "frwdIc": "남안성IC",
+        "bgwdIc": "북진천IC",
+        "drveDrctNm": "양방향"
+      }
+    },
+    {
+      "route": "평택제천선",
+      "direction": "종점",
+      "shiftKm": 61.8,
+      "headquarters": "충북본부",
+      "branch": "엄정지사",
+      "bypassRoad": "지방도533호선",
+      "frontIc": "금왕꽃동네IC",
+      "backIc": "대소JCT",
+      "raw": {
+        "routeNm": "평택제천선",
+        "mnof": "충북본부",
+        "brof": "엄정지사",
+        "shift": "61.8000",
+        "bypsRoad": "지방도533호선",
+        "frwdIc": "금왕꽃동네IC",
+        "bgwdIc": "대소JCT",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "평택제천선",
+      "direction": "기점",
+      "shiftKm": 61.9,
+      "headquarters": "충북본부",
+      "branch": "엄정지사",
+      "bypassRoad": "지방도533호선",
+      "frontIc": "금왕꽃동네IC",
+      "backIc": "대소JCT",
+      "raw": {
+        "routeNm": "평택제천선",
+        "mnof": "충북본부",
+        "brof": "엄정지사",
+        "shift": "61.9000",
+        "bypsRoad": "지방도533호선",
+        "frwdIc": "금왕꽃동네IC",
+        "bgwdIc": "대소JCT",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "평택제천선",
+      "direction": "기점",
+      "shiftKm": 62.4,
+      "headquarters": "충북본부",
+      "branch": "엄정지사",
+      "bypassRoad": "지방도533호선",
+      "frontIc": "금왕꽃동네IC",
+      "backIc": "대소JCT",
+      "raw": {
+        "routeNm": "평택제천선",
+        "mnof": "충북본부",
+        "brof": "엄정지사",
+        "shift": "62.4000",
+        "bypsRoad": "지방도533호선",
+        "frwdIc": "금왕꽃동네IC",
+        "bgwdIc": "대소JCT",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "평택제천선",
+      "direction": "종점",
+      "shiftKm": 62.6,
+      "headquarters": "충북본부",
+      "branch": "엄정지사",
+      "bypassRoad": "지방도533호선",
+      "frontIc": "금왕꽃동네IC",
+      "backIc": "대소JCT",
+      "raw": {
+        "routeNm": "평택제천선",
+        "mnof": "충북본부",
+        "brof": "엄정지사",
+        "shift": "62.6000",
+        "bypsRoad": "지방도533호선",
+        "frwdIc": "금왕꽃동네IC",
+        "bgwdIc": "대소JCT",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "평택제천선",
+      "direction": "기점",
+      "shiftKm": 81.5,
+      "headquarters": "충북본부",
+      "branch": "엄정지사",
+      "bypassRoad": "시도, 국도3호선",
+      "frontIc": "충주JCT",
+      "backIc": "서충주IC",
+      "raw": {
+        "routeNm": "평택제천선",
+        "mnof": "충북본부",
+        "brof": "엄정지사",
+        "shift": "81.5000",
+        "bypsRoad": "시도, 국도3호선",
+        "frwdIc": "충주JCT",
+        "bgwdIc": "서충주IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "평택제천선",
+      "direction": "종점",
+      "shiftKm": 81.6,
+      "headquarters": "충북본부",
+      "branch": "엄정지사",
+      "bypassRoad": "시도, 국도3호선",
+      "frontIc": "동충주IC",
+      "backIc": "충주JCT",
+      "raw": {
+        "routeNm": "평택제천선",
+        "mnof": "충북본부",
+        "brof": "엄정지사",
+        "shift": "81.6000",
+        "bypsRoad": "시도, 국도3호선",
+        "frwdIc": "동충주IC",
+        "bgwdIc": "충주JCT",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "평택제천선",
+      "direction": "기점",
+      "shiftKm": 90.4,
+      "headquarters": "충북본부",
+      "branch": "엄정지사",
+      "bypassRoad": "북충주IC",
+      "frontIc": "서충주IC",
+      "backIc": "동충주IC",
+      "raw": {
+        "routeNm": "평택제천선",
+        "mnof": "충북본부",
+        "brof": "엄정지사",
+        "shift": "90.4000",
+        "bypsRoad": "북충주IC",
+        "frwdIc": "서충주IC",
+        "bgwdIc": "동충주IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "평택제천선",
+      "direction": "기점",
+      "shiftKm": 112.2,
+      "headquarters": "충북본부",
+      "branch": "엄정지사",
+      "bypassRoad": "천등산3터널",
+      "frontIc": "동충주IC",
+      "backIc": "제천JCT",
+      "raw": {
+        "routeNm": "평택제천선",
+        "mnof": "충북본부",
+        "brof": "엄정지사",
+        "shift": "112.2000",
+        "bypsRoad": "천등산3터널",
+        "frwdIc": "동충주IC",
+        "bgwdIc": "제천JCT",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "평택제천선",
+      "direction": "종점",
+      "shiftKm": 115.8,
+      "headquarters": "충북본부",
+      "branch": "엄정지사",
+      "bypassRoad": "산척3터널, 시도, 국도38호선",
+      "frontIc": "제천JCT",
+      "backIc": "동충주IC",
+      "raw": {
+        "routeNm": "평택제천선",
+        "mnof": "충북본부",
+        "brof": "엄정지사",
+        "shift": "115.8000",
+        "bypsRoad": "산척3터널, 시도, 국도38호선",
+        "frwdIc": "제천JCT",
+        "bgwdIc": "동충주IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "평택제천선",
+      "direction": "양방향",
+      "shiftKm": 119,
+      "headquarters": "충북본부",
+      "branch": "엄정지사",
+      "bypassRoad": "금성터널, 시도, 국도38호선",
+      "frontIc": "동충주IC",
+      "backIc": "제천JCT",
+      "raw": {
+        "routeNm": "평택제천선",
+        "mnof": "충북본부",
+        "brof": "엄정지사",
+        "shift": "119.0000",
+        "bypsRoad": "금성터널, 시도, 국도38호선",
+        "frwdIc": "동충주IC",
+        "bgwdIc": "제천JCT",
+        "drveDrctNm": "양방향"
+      }
+    },
+    {
+      "route": "평택제천선",
+      "direction": "양방향",
+      "shiftKm": 123.6,
+      "headquarters": "충북본부",
+      "branch": "엄정지사",
+      "bypassRoad": "금성터널, 시도, 국도38호선",
+      "frontIc": "동충주IC",
+      "backIc": "제천JCT",
+      "raw": {
+        "routeNm": "평택제천선",
+        "mnof": "충북본부",
+        "brof": "엄정지사",
+        "shift": "123.6000",
+        "bypsRoad": "금성터널, 시도, 국도38호선",
+        "frwdIc": "동충주IC",
+        "bgwdIc": "제천JCT",
+        "drveDrctNm": "양방향"
+      }
+    },
+    {
+      "route": "중부내륙선",
+      "direction": "기점",
+      "shiftKm": 47.5,
+      "headquarters": "부산경남본부",
+      "branch": "창녕지사",
+      "bypassRoad": "국도5호선",
+      "frontIc": "창녕IC",
+      "backIc": "영산IC",
+      "raw": {
+        "routeNm": "중부내륙선",
+        "mnof": "부산경남본부",
+        "brof": "창녕지사",
+        "shift": "47.5000",
+        "bypsRoad": "국도5호선",
+        "frwdIc": "창녕IC",
+        "bgwdIc": "영산IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "중부내륙선",
+      "direction": "기점",
+      "shiftKm": 94.6,
+      "headquarters": "대구경북본부",
+      "branch": "성주지사",
+      "bypassRoad": "지방도905호선",
+      "frontIc": "성주IC",
+      "backIc": "남김천IC",
+      "raw": {
+        "routeNm": "중부내륙선",
+        "mnof": "대구경북본부",
+        "brof": "성주지사",
+        "shift": "94.6000",
+        "bypsRoad": "지방도905호선",
+        "frwdIc": "성주IC",
+        "bgwdIc": "남김천IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "중부내륙선",
+      "direction": "종점",
+      "shiftKm": 94.6,
+      "headquarters": "대구경북본부",
+      "branch": "성주지사",
+      "bypassRoad": "지방도905호선",
+      "frontIc": "남김천IC",
+      "backIc": "성주IC",
+      "raw": {
+        "routeNm": "중부내륙선",
+        "mnof": "대구경북본부",
+        "brof": "성주지사",
+        "shift": "94.6000",
+        "bypsRoad": "지방도905호선",
+        "frwdIc": "남김천IC",
+        "bgwdIc": "성주IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "중부내륙선",
+      "direction": "종점",
+      "shiftKm": 112.2,
+      "headquarters": "대구경북본부",
+      "branch": "성주지사",
+      "bypassRoad": "지방도514호선",
+      "frontIc": "김천JCT",
+      "backIc": "남김천IC",
+      "raw": {
+        "routeNm": "중부내륙선",
+        "mnof": "대구경북본부",
+        "brof": "성주지사",
+        "shift": "112.2000",
+        "bypsRoad": "지방도514호선",
+        "frwdIc": "김천JCT",
+        "bgwdIc": "남김천IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "중부내륙선",
+      "direction": "종점",
+      "shiftKm": 147.3,
+      "headquarters": "충북본부",
+      "branch": "상주지사",
+      "bypassRoad": "군도3호선",
+      "frontIc": "북상주IC",
+      "backIc": "상주IC",
+      "raw": {
+        "routeNm": "중부내륙선",
+        "mnof": "충북본부",
+        "brof": "상주지사",
+        "shift": "147.3000",
+        "bypsRoad": "군도3호선",
+        "frwdIc": "북상주IC",
+        "bgwdIc": "상주IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "중부내륙선",
+      "direction": "기점",
+      "shiftKm": 154.5,
+      "headquarters": "충북본부",
+      "branch": "상주지사",
+      "bypassRoad": "군도 3호선",
+      "frontIc": "상주IC",
+      "backIc": "북상주IC",
+      "raw": {
+        "routeNm": "중부내륙선",
+        "mnof": "충북본부",
+        "brof": "상주지사",
+        "shift": "154.5000",
+        "bypsRoad": "군도 3호선",
+        "frwdIc": "상주IC",
+        "bgwdIc": "북상주IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "중부내륙선",
+      "direction": "기점",
+      "shiftKm": 239,
+      "headquarters": "충북본부",
+      "branch": "충주지사",
+      "bypassRoad": "충주분기점(지방도49호)",
+      "frontIc": "북충주IC",
+      "backIc": "감곡IC",
+      "raw": {
+        "routeNm": "중부내륙선",
+        "mnof": "충북본부",
+        "brof": "충주지사",
+        "shift": "239.0000",
+        "bypsRoad": "충주분기점(지방도49호)",
+        "frwdIc": "북충주IC",
+        "bgwdIc": "감곡IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "중부내륙선",
+      "direction": "종점",
+      "shiftKm": 239,
+      "headquarters": "충북본부",
+      "branch": "충주지사",
+      "bypassRoad": "충주분기점(지방도49호)",
+      "frontIc": "감곡IC",
+      "backIc": "북충주IC",
+      "raw": {
+        "routeNm": "중부내륙선",
+        "mnof": "충북본부",
+        "brof": "충주지사",
+        "shift": "239.0000",
+        "bypsRoad": "충주분기점(지방도49호)",
+        "frwdIc": "감곡IC",
+        "bgwdIc": "북충주IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "중부내륙선",
+      "direction": "양방향",
+      "shiftKm": 239,
+      "headquarters": "충북본부",
+      "branch": "충주지사",
+      "bypassRoad": "충주분기점(지방도49호)",
+      "frontIc": "감곡IC",
+      "backIc": "북충주IC",
+      "raw": {
+        "routeNm": "중부내륙선",
+        "mnof": "충북본부",
+        "brof": "충주지사",
+        "shift": "239.0000",
+        "bypsRoad": "충주분기점(지방도49호)",
+        "frwdIc": "감곡IC",
+        "bgwdIc": "북충주IC",
+        "drveDrctNm": "양방향"
+      }
+    },
+    {
+      "route": "중부내륙선",
+      "direction": "종점",
+      "shiftKm": 241.6,
+      "headquarters": "충북본부",
+      "branch": "충주지사",
+      "bypassRoad": "앙성(지방도520호)",
+      "frontIc": "북충주IC",
+      "backIc": "감곡IC",
+      "raw": {
+        "routeNm": "중부내륙선",
+        "mnof": "충북본부",
+        "brof": "충주지사",
+        "shift": "241.6000",
+        "bypsRoad": "앙성(지방도520호)",
+        "frwdIc": "북충주IC",
+        "bgwdIc": "감곡IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "중부내륙선",
+      "direction": "기점",
+      "shiftKm": 262.7,
+      "headquarters": "충북본부",
+      "branch": "충주지사",
+      "bypassRoad": "시험도로(국도37호 우회로)",
+      "frontIc": "감곡IC",
+      "backIc": "여주JCT",
+      "raw": {
+        "routeNm": "중부내륙선",
+        "mnof": "충북본부",
+        "brof": "충주지사",
+        "shift": "262.7000",
+        "bypsRoad": "시험도로(국도37호 우회로)",
+        "frwdIc": "감곡IC",
+        "bgwdIc": "여주JCT",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "중부내륙선",
+      "direction": "종점",
+      "shiftKm": 262.7,
+      "headquarters": "충북본부",
+      "branch": "충주지사",
+      "bypassRoad": "시험도로(국도37호 우회로)",
+      "frontIc": "여주JCT",
+      "backIc": "감곡IC",
+      "raw": {
+        "routeNm": "중부내륙선",
+        "mnof": "충북본부",
+        "brof": "충주지사",
+        "shift": "262.7000",
+        "bypsRoad": "시험도로(국도37호 우회로)",
+        "frwdIc": "여주JCT",
+        "bgwdIc": "감곡IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "중부내륙선",
+      "direction": "양방향",
+      "shiftKm": 294.55,
+      "headquarters": "서울경기본부",
+      "branch": "이천지사",
+      "bypassRoad": "지방도98호",
+      "frontIc": "북여주IC",
+      "backIc": "양평IC",
+      "raw": {
+        "routeNm": "중부내륙선",
+        "mnof": "서울경기본부",
+        "brof": "이천지사",
+        "shift": "294.5500",
+        "bypsRoad": "지방도98호",
+        "frwdIc": "북여주IC",
+        "bgwdIc": "양평IC",
+        "drveDrctNm": "양방향"
+      }
+    },
+    {
+      "route": "영동선",
+      "direction": "기점",
+      "shiftKm": 36.43,
+      "headquarters": "수도권본부",
+      "branch": "군포지사",
+      "bypassRoad": "대학로-국도43-국도1",
+      "frontIc": "북수원IC",
+      "backIc": "동수원IC",
+      "raw": {
+        "routeNm": "영동선",
+        "mnof": "수도권본부",
+        "brof": "군포지사",
+        "shift": "36.4300",
+        "bypsRoad": "대학로-국도43-국도1",
+        "frwdIc": "북수원IC",
+        "bgwdIc": "동수원IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "영동선",
+      "direction": "기점",
+      "shiftKm": 36.46,
+      "headquarters": "수도권본부",
+      "branch": "군포지사",
+      "bypassRoad": "대학로-국도43-국도1",
+      "frontIc": "북수원IC",
+      "backIc": "동수원IC",
+      "raw": {
+        "routeNm": "영동선",
+        "mnof": "수도권본부",
+        "brof": "군포지사",
+        "shift": "36.4600",
+        "bypsRoad": "대학로-국도43-국도1",
+        "frwdIc": "북수원IC",
+        "bgwdIc": "동수원IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "영동선",
+      "direction": "종점",
+      "shiftKm": 39.19,
+      "headquarters": "수도권본부",
+      "branch": "군포지사",
+      "bypassRoad": "법조로-광교중앙로-신수로-수원.신갈IC",
+      "frontIc": "신갈JCT",
+      "backIc": "동수원IC",
+      "raw": {
+        "routeNm": "영동선",
+        "mnof": "수도권본부",
+        "brof": "군포지사",
+        "shift": "39.1900",
+        "bypsRoad": "법조로-광교중앙로-신수로-수원.신갈IC",
+        "frwdIc": "신갈JCT",
+        "bgwdIc": "동수원IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "영동선",
+      "direction": "기점",
+      "shiftKm": 39.33,
+      "headquarters": "수도권본부",
+      "branch": "군포지사",
+      "bypassRoad": "광교호수로-국도43",
+      "frontIc": "동수원IC",
+      "backIc": "신갈JCT",
+      "raw": {
+        "routeNm": "영동선",
+        "mnof": "수도권본부",
+        "brof": "군포지사",
+        "shift": "39.3300",
+        "bypsRoad": "광교호수로-국도43",
+        "frwdIc": "동수원IC",
+        "bgwdIc": "신갈JCT",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "영동선",
+      "direction": "기점",
+      "shiftKm": 39.73,
+      "headquarters": "수도권본부",
+      "branch": "군포지사",
+      "bypassRoad": "광교호수로-국도43",
+      "frontIc": "동수원IC",
+      "backIc": "신갈JCT",
+      "raw": {
+        "routeNm": "영동선",
+        "mnof": "수도권본부",
+        "brof": "군포지사",
+        "shift": "39.7300",
+        "bypsRoad": "광교호수로-국도43",
+        "frwdIc": "동수원IC",
+        "bgwdIc": "신갈JCT",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "영동선",
+      "direction": "종점",
+      "shiftKm": 39.8,
+      "headquarters": "수도권본부",
+      "branch": "군포지사",
+      "bypassRoad": "광교호수로-신수로-수원.신갈IC",
+      "frontIc": "신갈JCT",
+      "backIc": "동수원IC",
+      "raw": {
+        "routeNm": "영동선",
+        "mnof": "수도권본부",
+        "brof": "군포지사",
+        "shift": "39.8000",
+        "bypsRoad": "광교호수로-신수로-수원.신갈IC",
+        "frwdIc": "신갈JCT",
+        "bgwdIc": "동수원IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "영동선",
+      "direction": "기점",
+      "shiftKm": 40.18,
+      "headquarters": "수도권본부",
+      "branch": "군포지사",
+      "bypassRoad": "광교호수로-국도43",
+      "frontIc": "동수원IC",
+      "backIc": "신갈JCT",
+      "raw": {
+        "routeNm": "영동선",
+        "mnof": "수도권본부",
+        "brof": "군포지사",
+        "shift": "40.1800",
+        "bypsRoad": "광교호수로-국도43",
+        "frwdIc": "동수원IC",
+        "bgwdIc": "신갈JCT",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "영동선",
+      "direction": "종점",
+      "shiftKm": 47.98,
+      "headquarters": "수도권본부",
+      "branch": "군포지사",
+      "bypassRoad": "부체도로-동백8로131번길-동백8로-동백죽전대로-국도42호",
+      "frontIc": "마성IC",
+      "backIc": "신갈JCT",
+      "raw": {
+        "routeNm": "영동선",
+        "mnof": "수도권본부",
+        "brof": "군포지사",
+        "shift": "47.9800",
+        "bypsRoad": "부체도로-동백8로131번길-동백8로-동백죽전대로-국도42호",
+        "frwdIc": "마성IC",
+        "bgwdIc": "신갈JCT",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "영동선",
+      "direction": "기점",
+      "shiftKm": 48.15,
+      "headquarters": "수도권본부",
+      "branch": "군포지사",
+      "bypassRoad": "동백8로131번길-동백8로-동백죽전대로-국도42호",
+      "frontIc": "신갈JCT",
+      "backIc": "마성IC",
+      "raw": {
+        "routeNm": "영동선",
+        "mnof": "수도권본부",
+        "brof": "군포지사",
+        "shift": "48.1500",
+        "bypsRoad": "동백8로131번길-동백8로-동백죽전대로-국도42호",
+        "frwdIc": "신갈JCT",
+        "bgwdIc": "마성IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "영동선",
+      "direction": "기점",
+      "shiftKm": 50.3,
+      "headquarters": "수도권본부",
+      "branch": "군포지사",
+      "bypassRoad": "성산로341번길-지방도321호-국도42호",
+      "frontIc": "마성IC",
+      "backIc": "",
+      "raw": {
+        "routeNm": "영동선",
+        "mnof": "수도권본부",
+        "brof": "군포지사",
+        "shift": "50.3000",
+        "bypsRoad": "성산로341번길-지방도321호-국도42호",
+        "frwdIc": "마성IC",
+        "bgwdIc": "",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "영동선",
+      "direction": "종점",
+      "shiftKm": 50.47,
+      "headquarters": "수도권본부",
+      "branch": "군포지사",
+      "bypassRoad": "부체도로-지방도321호-국도42호",
+      "frontIc": "",
+      "backIc": "마성IC",
+      "raw": {
+        "routeNm": "영동선",
+        "mnof": "수도권본부",
+        "brof": "군포지사",
+        "shift": "50.4700",
+        "bypsRoad": "부체도로-지방도321호-국도42호",
+        "frwdIc": "",
+        "bgwdIc": "마성IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "영동선",
+      "direction": "기점",
+      "shiftKm": 58.02,
+      "headquarters": "서울경기본부",
+      "branch": "이천지사",
+      "bypassRoad": "주북로-지방도98호-국도45호",
+      "frontIc": "양지IC",
+      "backIc": "용인IC",
+      "raw": {
+        "routeNm": "영동선",
+        "mnof": "서울경기본부",
+        "brof": "이천지사",
+        "shift": "58.0200",
+        "bypsRoad": "주북로-지방도98호-국도45호",
+        "frwdIc": "양지IC",
+        "bgwdIc": "용인IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "영동선",
+      "direction": "종점",
+      "shiftKm": 86.79,
+      "headquarters": "서울경기본부",
+      "branch": "이천지사",
+      "bypassRoad": "여주남로-지방도333호-국도37호",
+      "frontIc": "이천IC",
+      "backIc": "여주JCT",
+      "raw": {
+        "routeNm": "영동선",
+        "mnof": "서울경기본부",
+        "brof": "이천지사",
+        "shift": "86.7900",
+        "bypsRoad": "여주남로-지방도333호-국도37호",
+        "frwdIc": "이천IC",
+        "bgwdIc": "여주JCT",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "영동선",
+      "direction": "기점",
+      "shiftKm": 91.3,
+      "headquarters": "강원본부",
+      "branch": "원주지사",
+      "bypassRoad": "명품로",
+      "frontIc": "여주IC",
+      "backIc": "여주IC",
+      "raw": {
+        "routeNm": "영동선",
+        "mnof": "강원본부",
+        "brof": "원주지사",
+        "shift": "91.3000",
+        "bypsRoad": "명품로",
+        "frwdIc": "여주IC",
+        "bgwdIc": "여주IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "영동선",
+      "direction": "기점",
+      "shiftKm": 92.6,
+      "headquarters": "강원본부",
+      "branch": "원주지사",
+      "bypassRoad": "명품로",
+      "frontIc": "여주IC",
+      "backIc": "여주IC",
+      "raw": {
+        "routeNm": "영동선",
+        "mnof": "강원본부",
+        "brof": "원주지사",
+        "shift": "92.6000",
+        "bypsRoad": "명품로",
+        "frwdIc": "여주IC",
+        "bgwdIc": "여주IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "영동선",
+      "direction": "종점",
+      "shiftKm": 98.8,
+      "headquarters": "강원본부",
+      "branch": "원주지사",
+      "bypassRoad": "지방도7호",
+      "frontIc": "문막IC",
+      "backIc": "여주IC",
+      "raw": {
+        "routeNm": "영동선",
+        "mnof": "강원본부",
+        "brof": "원주지사",
+        "shift": "98.8000",
+        "bypsRoad": "지방도7호",
+        "frwdIc": "문막IC",
+        "bgwdIc": "여주IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "영동선",
+      "direction": "종점",
+      "shiftKm": 101.7,
+      "headquarters": "강원본부",
+      "branch": "원주지사",
+      "bypassRoad": "지방도49호",
+      "frontIc": "문막IC",
+      "backIc": "여주IC",
+      "raw": {
+        "routeNm": "영동선",
+        "mnof": "강원본부",
+        "brof": "원주지사",
+        "shift": "101.7000",
+        "bypsRoad": "지방도49호",
+        "frwdIc": "문막IC",
+        "bgwdIc": "여주IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "영동선",
+      "direction": "기점",
+      "shiftKm": 104.2,
+      "headquarters": "강원본부",
+      "branch": "원주지사",
+      "bypassRoad": "지방도49호",
+      "frontIc": "여주IC",
+      "backIc": "문막IC",
+      "raw": {
+        "routeNm": "영동선",
+        "mnof": "강원본부",
+        "brof": "원주지사",
+        "shift": "104.2000",
+        "bypsRoad": "지방도49호",
+        "frwdIc": "여주IC",
+        "bgwdIc": "문막IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "영동선",
+      "direction": "기점",
+      "shiftKm": 109.4,
+      "headquarters": "강원본부",
+      "branch": "원주지사",
+      "bypassRoad": "지방도49호",
+      "frontIc": "여주IC",
+      "backIc": "문막IC",
+      "raw": {
+        "routeNm": "영동선",
+        "mnof": "강원본부",
+        "brof": "원주지사",
+        "shift": "109.4000",
+        "bypsRoad": "지방도49호",
+        "frwdIc": "여주IC",
+        "bgwdIc": "문막IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "영동선",
+      "direction": "기점",
+      "shiftKm": 113,
+      "headquarters": "강원본부",
+      "branch": "원주지사",
+      "bypassRoad": "국도42호",
+      "frontIc": "여주IC",
+      "backIc": "문막IC",
+      "raw": {
+        "routeNm": "영동선",
+        "mnof": "강원본부",
+        "brof": "원주지사",
+        "shift": "113.0000",
+        "bypsRoad": "국도42호",
+        "frwdIc": "여주IC",
+        "bgwdIc": "문막IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "영동선",
+      "direction": "종점",
+      "shiftKm": 117.8,
+      "headquarters": "강원본부",
+      "branch": "원주지사",
+      "bypassRoad": "국도42호",
+      "frontIc": "원주IC",
+      "backIc": "문막IC",
+      "raw": {
+        "routeNm": "영동선",
+        "mnof": "강원본부",
+        "brof": "원주지사",
+        "shift": "117.8000",
+        "bypsRoad": "국도42호",
+        "frwdIc": "원주IC",
+        "bgwdIc": "문막IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "영동선",
+      "direction": "종점",
+      "shiftKm": 121.1,
+      "headquarters": "강원본부",
+      "branch": "원주지사",
+      "bypassRoad": "부체도로",
+      "frontIc": "원주IC",
+      "backIc": "문막IC",
+      "raw": {
+        "routeNm": "영동선",
+        "mnof": "강원본부",
+        "brof": "원주지사",
+        "shift": "121.1000",
+        "bypsRoad": "부체도로",
+        "frwdIc": "원주IC",
+        "bgwdIc": "문막IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "영동선",
+      "direction": "기점",
+      "shiftKm": 135.5,
+      "headquarters": "강원본부",
+      "branch": "원주지사",
+      "bypassRoad": "국도42호",
+      "frontIc": "원주IC",
+      "backIc": "새말IC",
+      "raw": {
+        "routeNm": "영동선",
+        "mnof": "강원본부",
+        "brof": "원주지사",
+        "shift": "135.5000",
+        "bypsRoad": "국도42호",
+        "frwdIc": "원주IC",
+        "bgwdIc": "새말IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "영동선",
+      "direction": "종점",
+      "shiftKm": 136.5,
+      "headquarters": "강원본부",
+      "branch": "원주지사",
+      "bypassRoad": "국도42호",
+      "frontIc": "새말IC",
+      "backIc": "원주IC",
+      "raw": {
+        "routeNm": "영동선",
+        "mnof": "강원본부",
+        "brof": "원주지사",
+        "shift": "136.5000",
+        "bypsRoad": "국도42호",
+        "frwdIc": "새말IC",
+        "bgwdIc": "원주IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "영동선",
+      "direction": "종점",
+      "shiftKm": 149.8,
+      "headquarters": "강원본부",
+      "branch": "원주지사",
+      "bypassRoad": "군도19호",
+      "frontIc": "둔내IC",
+      "backIc": "새말IC",
+      "raw": {
+        "routeNm": "영동선",
+        "mnof": "강원본부",
+        "brof": "원주지사",
+        "shift": "149.8000",
+        "bypsRoad": "군도19호",
+        "frwdIc": "둔내IC",
+        "bgwdIc": "새말IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "영동선",
+      "direction": "기점",
+      "shiftKm": 153,
+      "headquarters": "강원본부",
+      "branch": "원주지사",
+      "bypassRoad": "군도19호",
+      "frontIc": "새말IC",
+      "backIc": "둔내IC",
+      "raw": {
+        "routeNm": "영동선",
+        "mnof": "강원본부",
+        "brof": "원주지사",
+        "shift": "153.0000",
+        "bypsRoad": "군도19호",
+        "frwdIc": "새말IC",
+        "bgwdIc": "둔내IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "영동선",
+      "direction": "종점",
+      "shiftKm": 153,
+      "headquarters": "강원본부",
+      "branch": "원주지사",
+      "bypassRoad": "군도19호",
+      "frontIc": "둔내IC",
+      "backIc": "새말IC",
+      "raw": {
+        "routeNm": "영동선",
+        "mnof": "강원본부",
+        "brof": "원주지사",
+        "shift": "153.0000",
+        "bypsRoad": "군도19호",
+        "frwdIc": "둔내IC",
+        "bgwdIc": "새말IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "영동선",
+      "direction": "기점",
+      "shiftKm": 173.4,
+      "headquarters": "강원본부",
+      "branch": "대관령지사",
+      "bypassRoad": "군도18호",
+      "frontIc": "면온IC",
+      "backIc": "평창IC",
+      "raw": {
+        "routeNm": "영동선",
+        "mnof": "강원본부",
+        "brof": "대관령지사",
+        "shift": "173.4000",
+        "bypsRoad": "군도18호",
+        "frwdIc": "면온IC",
+        "bgwdIc": "평창IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "영동선",
+      "direction": "기점",
+      "shiftKm": 181.1,
+      "headquarters": "강원본부",
+      "branch": "대관령지사",
+      "bypassRoad": "군도21호",
+      "frontIc": "면온IC",
+      "backIc": "평창IC",
+      "raw": {
+        "routeNm": "영동선",
+        "mnof": "강원본부",
+        "brof": "대관령지사",
+        "shift": "181.1000",
+        "bypsRoad": "군도21호",
+        "frwdIc": "면온IC",
+        "bgwdIc": "평창IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "영동선",
+      "direction": "종점",
+      "shiftKm": 192.6,
+      "headquarters": "강원본부",
+      "branch": "대관령지사",
+      "bypassRoad": "국도6호",
+      "frontIc": "속사IC",
+      "backIc": "진부IC",
+      "raw": {
+        "routeNm": "영동선",
+        "mnof": "강원본부",
+        "brof": "대관령지사",
+        "shift": "192.6000",
+        "bypsRoad": "국도6호",
+        "frwdIc": "속사IC",
+        "bgwdIc": "진부IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "영동선",
+      "direction": "종점",
+      "shiftKm": 197.9,
+      "headquarters": "강원본부",
+      "branch": "대관령지사",
+      "bypassRoad": "국도6호",
+      "frontIc": "속사IC",
+      "backIc": "진부IC",
+      "raw": {
+        "routeNm": "영동선",
+        "mnof": "강원본부",
+        "brof": "대관령지사",
+        "shift": "197.9000",
+        "bypsRoad": "국도6호",
+        "frwdIc": "속사IC",
+        "bgwdIc": "진부IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "영동선",
+      "direction": "종점",
+      "shiftKm": 206.1,
+      "headquarters": "강원본부",
+      "branch": "대관령지사",
+      "bypassRoad": "지방도456호",
+      "frontIc": "진부IC",
+      "backIc": "대관령IC",
+      "raw": {
+        "routeNm": "영동선",
+        "mnof": "강원본부",
+        "brof": "대관령지사",
+        "shift": "206.1000",
+        "bypsRoad": "지방도456호",
+        "frwdIc": "진부IC",
+        "bgwdIc": "대관령IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "영동선",
+      "direction": "종점",
+      "shiftKm": 212.3,
+      "headquarters": "강원본부",
+      "branch": "대관령지사",
+      "bypassRoad": "지방도456호",
+      "frontIc": "대관령IC",
+      "backIc": "대관령IC",
+      "raw": {
+        "routeNm": "영동선",
+        "mnof": "강원본부",
+        "brof": "대관령지사",
+        "shift": "212.3000",
+        "bypsRoad": "지방도456호",
+        "frwdIc": "대관령IC",
+        "bgwdIc": "대관령IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "영동선",
+      "direction": "기점",
+      "shiftKm": 215,
+      "headquarters": "강원본부",
+      "branch": "대관령지사",
+      "bypassRoad": "지방도456호",
+      "frontIc": "대관령IC",
+      "backIc": "대관령IC",
+      "raw": {
+        "routeNm": "영동선",
+        "mnof": "강원본부",
+        "brof": "대관령지사",
+        "shift": "215.0000",
+        "bypsRoad": "지방도456호",
+        "frwdIc": "대관령IC",
+        "bgwdIc": "대관령IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "영동선",
+      "direction": "기점",
+      "shiftKm": 224.1,
+      "headquarters": "강원본부",
+      "branch": "대관령지사",
+      "bypassRoad": "지방도415호",
+      "frontIc": "대관령IC",
+      "backIc": "대관령IC",
+      "raw": {
+        "routeNm": "영동선",
+        "mnof": "강원본부",
+        "brof": "대관령지사",
+        "shift": "224.1000",
+        "bypsRoad": "지방도415호",
+        "frwdIc": "대관령IC",
+        "bgwdIc": "대관령IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "영동선",
+      "direction": "종점",
+      "shiftKm": 230.9,
+      "headquarters": "강원본부",
+      "branch": "대관령지사",
+      "bypassRoad": "지방도415호",
+      "frontIc": "대관령IC",
+      "backIc": "대관령IC",
+      "raw": {
+        "routeNm": "영동선",
+        "mnof": "강원본부",
+        "brof": "대관령지사",
+        "shift": "230.9000",
+        "bypsRoad": "지방도415호",
+        "frwdIc": "대관령IC",
+        "bgwdIc": "대관령IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "중앙선",
+      "direction": "기점",
+      "shiftKm": 171.8,
+      "headquarters": "대구경북본부",
+      "branch": "군위지사",
+      "bypassRoad": "지방도 930호선",
+      "frontIc": "의성IC",
+      "backIc": "의성IC",
+      "raw": {
+        "routeNm": "중앙선",
+        "mnof": "대구경북본부",
+        "brof": "군위지사",
+        "shift": "171.8000",
+        "bypsRoad": "지방도 930호선",
+        "frwdIc": "의성IC",
+        "bgwdIc": "의성IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "중앙선",
+      "direction": "종점",
+      "shiftKm": 171.8,
+      "headquarters": "대구경북본부",
+      "branch": "군위지사",
+      "bypassRoad": "지방도 930호선",
+      "frontIc": "의성IC",
+      "backIc": "의성IC",
+      "raw": {
+        "routeNm": "중앙선",
+        "mnof": "대구경북본부",
+        "brof": "군위지사",
+        "shift": "171.8000",
+        "bypsRoad": "지방도 930호선",
+        "frwdIc": "의성IC",
+        "bgwdIc": "의성IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "중앙선",
+      "direction": "기점",
+      "shiftKm": 189.8,
+      "headquarters": "대구경북본부",
+      "branch": "영주지사",
+      "bypassRoad": "지방도 924호선",
+      "frontIc": "남안동IC",
+      "backIc": "서안동IC",
+      "raw": {
+        "routeNm": "중앙선",
+        "mnof": "대구경북본부",
+        "brof": "영주지사",
+        "shift": "189.8000",
+        "bypsRoad": "지방도 924호선",
+        "frwdIc": "남안동IC",
+        "bgwdIc": "서안동IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "중앙선",
+      "direction": "종점",
+      "shiftKm": 189.8,
+      "headquarters": "대구경북본부",
+      "branch": "영주지사",
+      "bypassRoad": "지방도 924호선",
+      "frontIc": "서안동IC",
+      "backIc": "남안동IC",
+      "raw": {
+        "routeNm": "중앙선",
+        "mnof": "대구경북본부",
+        "brof": "영주지사",
+        "shift": "189.8000",
+        "bypsRoad": "지방도 924호선",
+        "frwdIc": "서안동IC",
+        "bgwdIc": "남안동IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "중앙선",
+      "direction": "기점",
+      "shiftKm": 243,
+      "headquarters": "대구경북본부",
+      "branch": "영주지사",
+      "bypassRoad": "국도 5호선",
+      "frontIc": "풍기IC",
+      "backIc": "풍기IC",
+      "raw": {
+        "routeNm": "중앙선",
+        "mnof": "대구경북본부",
+        "brof": "영주지사",
+        "shift": "243.0000",
+        "bypsRoad": "국도 5호선",
+        "frwdIc": "풍기IC",
+        "bgwdIc": "풍기IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "중앙선",
+      "direction": "종점",
+      "shiftKm": 243,
+      "headquarters": "대구경북본부",
+      "branch": "영주지사",
+      "bypassRoad": "국도 5호선",
+      "frontIc": "풍기IC",
+      "backIc": "풍기IC",
+      "raw": {
+        "routeNm": "중앙선",
+        "mnof": "대구경북본부",
+        "brof": "영주지사",
+        "shift": "243.0000",
+        "bypsRoad": "국도 5호선",
+        "frwdIc": "풍기IC",
+        "bgwdIc": "풍기IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "중앙선",
+      "direction": "기점",
+      "shiftKm": 250.8,
+      "headquarters": "충북본부",
+      "branch": "제천지사",
+      "bypassRoad": "국도36호+국도5호선",
+      "frontIc": "단양IC",
+      "backIc": "북단양IC",
+      "raw": {
+        "routeNm": "중앙선",
+        "mnof": "충북본부",
+        "brof": "제천지사",
+        "shift": "250.8000",
+        "bypsRoad": "국도36호+국도5호선",
+        "frwdIc": "단양IC",
+        "bgwdIc": "북단양IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "중앙선",
+      "direction": "기점",
+      "shiftKm": 268,
+      "headquarters": "충북본부",
+      "branch": "제천지사",
+      "bypassRoad": "부체도로 + 지방도 532호 + 지방도82",
+      "frontIc": "북단양IC",
+      "backIc": "남제천IC",
+      "raw": {
+        "routeNm": "중앙선",
+        "mnof": "충북본부",
+        "brof": "제천지사",
+        "shift": "268.0000",
+        "bypsRoad": "부체도로 + 지방도 532호 + 지방도82",
+        "frwdIc": "북단양IC",
+        "bgwdIc": "남제천IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "중앙선",
+      "direction": "종점",
+      "shiftKm": 269.6,
+      "headquarters": "충북본부",
+      "branch": "제천지사",
+      "bypassRoad": "중포길 + 지방도82",
+      "frontIc": "북단양IC",
+      "backIc": "남제천IC",
+      "raw": {
+        "routeNm": "중앙선",
+        "mnof": "충북본부",
+        "brof": "제천지사",
+        "shift": "269.6000",
+        "bypsRoad": "중포길 + 지방도82",
+        "frwdIc": "북단양IC",
+        "bgwdIc": "남제천IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "중앙선",
+      "direction": "기점",
+      "shiftKm": 284,
+      "headquarters": "충북본부",
+      "branch": "제천지사",
+      "bypassRoad": "부체도로-용두대로-국도5호",
+      "frontIc": "제천IC",
+      "backIc": "신림IC",
+      "raw": {
+        "routeNm": "중앙선",
+        "mnof": "충북본부",
+        "brof": "제천지사",
+        "shift": "284.0000",
+        "bypsRoad": "부체도로-용두대로-국도5호",
+        "frwdIc": "제천IC",
+        "bgwdIc": "신림IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "중앙선",
+      "direction": "종점",
+      "shiftKm": 284,
+      "headquarters": "충북본부",
+      "branch": "제천지사",
+      "bypassRoad": "부체도로-용두대로-국도5호",
+      "frontIc": "제천IC",
+      "backIc": "신림IC",
+      "raw": {
+        "routeNm": "중앙선",
+        "mnof": "충북본부",
+        "brof": "제천지사",
+        "shift": "284.0000",
+        "bypsRoad": "부체도로-용두대로-국도5호",
+        "frwdIc": "제천IC",
+        "bgwdIc": "신림IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "중앙선",
+      "direction": "기점",
+      "shiftKm": 290.2,
+      "headquarters": "충북본부",
+      "branch": "제천지사",
+      "bypassRoad": "군도 10호",
+      "frontIc": "제천IC",
+      "backIc": "신림IC",
+      "raw": {
+        "routeNm": "중앙선",
+        "mnof": "충북본부",
+        "brof": "제천지사",
+        "shift": "290.2000",
+        "bypsRoad": "군도 10호",
+        "frwdIc": "제천IC",
+        "bgwdIc": "신림IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "중앙선",
+      "direction": "종점",
+      "shiftKm": 299,
+      "headquarters": "충북본부",
+      "branch": "제천지사",
+      "bypassRoad": "부체도로-국도5호",
+      "frontIc": "남원주IC",
+      "backIc": "신림IC",
+      "raw": {
+        "routeNm": "중앙선",
+        "mnof": "충북본부",
+        "brof": "제천지사",
+        "shift": "299.0000",
+        "bypsRoad": "부체도로-국도5호",
+        "frwdIc": "남원주IC",
+        "bgwdIc": "신림IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "중앙선",
+      "direction": "양방향",
+      "shiftKm": 381.5,
+      "headquarters": "강원본부",
+      "branch": "홍천지사",
+      "bypassRoad": "국도 5호선",
+      "frontIc": "홍천IC",
+      "backIc": "춘천JCT",
+      "raw": {
+        "routeNm": "중앙선",
+        "mnof": "강원본부",
+        "brof": "홍천지사",
+        "shift": "381.5000",
+        "bypsRoad": "국도 5호선",
+        "frwdIc": "홍천IC",
+        "bgwdIc": "춘천JCT",
+        "drveDrctNm": "양방향"
+      }
+    },
+    {
+      "route": "서울양양선",
+      "direction": "양방향",
+      "shiftKm": 65.1,
+      "headquarters": "강원본부",
+      "branch": "춘천지사",
+      "bypassRoad": "국도5호선",
+      "frontIc": "동홍천IC",
+      "backIc": "남춘천IC",
+      "raw": {
+        "routeNm": "서울양양선",
+        "mnof": "강원본부",
+        "brof": "춘천지사",
+        "shift": "65.1000",
+        "bypsRoad": "국도5호선",
+        "frwdIc": "동홍천IC",
+        "bgwdIc": "남춘천IC",
+        "drveDrctNm": "양방향"
+      }
+    },
+    {
+      "route": "서울양양선",
+      "direction": "양방향",
+      "shiftKm": 70.2,
+      "headquarters": "강원본부",
+      "branch": "춘천지사",
+      "bypassRoad": "국도5호선",
+      "frontIc": "동홍천IC",
+      "backIc": "남춘천IC",
+      "raw": {
+        "routeNm": "서울양양선",
+        "mnof": "강원본부",
+        "brof": "춘천지사",
+        "shift": "70.2000",
+        "bypsRoad": "국도5호선",
+        "frwdIc": "동홍천IC",
+        "bgwdIc": "남춘천IC",
+        "drveDrctNm": "양방향"
+      }
+    },
+    {
+      "route": "서울양양선",
+      "direction": "양방향",
+      "shiftKm": 85.2,
+      "headquarters": "강원본부",
+      "branch": "춘천지사",
+      "bypassRoad": "국도56호선",
+      "frontIc": "동홍천IC",
+      "backIc": "내촌IC",
+      "raw": {
+        "routeNm": "서울양양선",
+        "mnof": "강원본부",
+        "brof": "춘천지사",
+        "shift": "85.2000",
+        "bypsRoad": "국도56호선",
+        "frwdIc": "동홍천IC",
+        "bgwdIc": "내촌IC",
+        "drveDrctNm": "양방향"
+      }
+    },
+    {
+      "route": "동해선",
+      "direction": "기점",
+      "shiftKm": 6.4,
+      "headquarters": "강원본부",
+      "branch": "강릉지사",
+      "bypassRoad": "농로",
+      "frontIc": "",
+      "backIc": "",
+      "raw": {
+        "routeNm": "동해선",
+        "mnof": "강원본부",
+        "brof": "강릉지사",
+        "shift": "6.4000",
+        "bypsRoad": "농로",
+        "frwdIc": "",
+        "bgwdIc": "",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "동해선",
+      "direction": "종점",
+      "shiftKm": 6.4,
+      "headquarters": "강원본부",
+      "branch": "강릉지사",
+      "bypassRoad": "농로",
+      "frontIc": "",
+      "backIc": "",
+      "raw": {
+        "routeNm": "동해선",
+        "mnof": "강원본부",
+        "brof": "강릉지사",
+        "shift": "6.4000",
+        "bypsRoad": "농로",
+        "frwdIc": "",
+        "bgwdIc": "",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "동해선",
+      "direction": "기점",
+      "shiftKm": 12.4,
+      "headquarters": "강원본부",
+      "branch": "강릉지사",
+      "bypassRoad": "농로",
+      "frontIc": "",
+      "backIc": "남양양IC",
+      "raw": {
+        "routeNm": "동해선",
+        "mnof": "강원본부",
+        "brof": "강릉지사",
+        "shift": "12.4000",
+        "bypsRoad": "농로",
+        "frwdIc": "",
+        "bgwdIc": "남양양IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "동해선",
+      "direction": "종점",
+      "shiftKm": 12.4,
+      "headquarters": "강원본부",
+      "branch": "강릉지사",
+      "bypassRoad": "농로",
+      "frontIc": "남양양IC",
+      "backIc": "",
+      "raw": {
+        "routeNm": "동해선",
+        "mnof": "강원본부",
+        "brof": "강릉지사",
+        "shift": "12.4000",
+        "bypsRoad": "농로",
+        "frwdIc": "남양양IC",
+        "bgwdIc": "",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "동해선",
+      "direction": "종점",
+      "shiftKm": 71.22,
+      "headquarters": "강원본부",
+      "branch": "강릉지사",
+      "bypassRoad": "국도6,7호",
+      "frontIc": "강릉IC",
+      "backIc": "",
+      "raw": {
+        "routeNm": "동해선",
+        "mnof": "강원본부",
+        "brof": "강릉지사",
+        "shift": "71.2200",
+        "bypsRoad": "국도6,7호",
+        "frwdIc": "강릉IC",
+        "bgwdIc": "",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "동해선",
+      "direction": "기점",
+      "shiftKm": 127.12,
+      "headquarters": "강원본부",
+      "branch": "양양지사",
+      "bypassRoad": "군도1호",
+      "frontIc": "",
+      "backIc": "",
+      "raw": {
+        "routeNm": "동해선",
+        "mnof": "강원본부",
+        "brof": "양양지사",
+        "shift": "127.1200",
+        "bypsRoad": "군도1호",
+        "frwdIc": "",
+        "bgwdIc": "",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "동해선",
+      "direction": "종점",
+      "shiftKm": 127.52,
+      "headquarters": "강원본부",
+      "branch": "양양지사",
+      "bypassRoad": "군도1호",
+      "frontIc": "",
+      "backIc": "",
+      "raw": {
+        "routeNm": "동해선",
+        "mnof": "강원본부",
+        "brof": "양양지사",
+        "shift": "127.5200",
+        "bypsRoad": "군도1호",
+        "frwdIc": "",
+        "bgwdIc": "",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "동해선",
+      "direction": "양방향",
+      "shiftKm": 133.52,
+      "headquarters": "강원본부",
+      "branch": "양양지사",
+      "bypassRoad": "떡밭재로",
+      "frontIc": "",
+      "backIc": "",
+      "raw": {
+        "routeNm": "동해선",
+        "mnof": "강원본부",
+        "brof": "양양지사",
+        "shift": "133.5200",
+        "bypsRoad": "떡밭재로",
+        "frwdIc": "",
+        "bgwdIc": "",
+        "drveDrctNm": "양방향"
+      }
+    },
+    {
+      "route": "남해제2지선",
+      "direction": "기점",
+      "shiftKm": 10,
+      "headquarters": "부산경남본부",
+      "branch": "창원지사",
+      "bypassRoad": "장유IC~가락IC 우회도로",
+      "frontIc": "",
+      "backIc": "",
+      "raw": {
+        "routeNm": "남해제2지선",
+        "mnof": "부산경남본부",
+        "brof": "창원지사",
+        "shift": "10.0000",
+        "bypsRoad": "장유IC~가락IC 우회도로",
+        "frwdIc": "",
+        "bgwdIc": "",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "경인선",
+      "direction": "기점",
+      "shiftKm": 16.5,
+      "headquarters": "수도권본부",
+      "branch": "인천지사",
+      "bypassRoad": "국도6호선",
+      "frontIc": "부평IC",
+      "backIc": "서운JCT",
+      "raw": {
+        "routeNm": "경인선",
+        "mnof": "수도권본부",
+        "brof": "인천지사",
+        "shift": "16.5000",
+        "bypsRoad": "국도6호선",
+        "frwdIc": "부평IC",
+        "bgwdIc": "서운JCT",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "경인선",
+      "direction": "종점",
+      "shiftKm": 16.5,
+      "headquarters": "수도권본부",
+      "branch": "인천지사",
+      "bypassRoad": "평천로",
+      "frontIc": "서운JCT",
+      "backIc": "부평IC",
+      "raw": {
+        "routeNm": "경인선",
+        "mnof": "수도권본부",
+        "brof": "인천지사",
+        "shift": "16.5000",
+        "bypsRoad": "평천로",
+        "frwdIc": "서운JCT",
+        "bgwdIc": "부평IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "서천공주선",
+      "direction": "기점",
+      "shiftKm": 10.75,
+      "headquarters": "대전충남본부",
+      "branch": "부여지사",
+      "bypassRoad": "국도4호",
+      "frontIc": "동서천JCTJCT",
+      "backIc": "서부여IC",
+      "raw": {
+        "routeNm": "서천공주선",
+        "mnof": "대전충남본부",
+        "brof": "부여지사",
+        "shift": "10.7500",
+        "bypsRoad": "국도4호",
+        "frwdIc": "동서천JCTJCT",
+        "bgwdIc": "서부여IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "서천공주선",
+      "direction": "종점",
+      "shiftKm": 10.75,
+      "headquarters": "대전충남본부",
+      "branch": "부여지사",
+      "bypassRoad": "국도 4호",
+      "frontIc": "서부여IC",
+      "backIc": "동서천JCTJCT",
+      "raw": {
+        "routeNm": "서천공주선",
+        "mnof": "대전충남본부",
+        "brof": "부여지사",
+        "shift": "10.7500",
+        "bypsRoad": "국도 4호",
+        "frwdIc": "서부여IC",
+        "bgwdIc": "동서천JCTJCT",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "서천공주선",
+      "direction": "기점",
+      "shiftKm": 38.2,
+      "headquarters": "대전충남본부",
+      "branch": "부여지사",
+      "bypassRoad": "국도 39호",
+      "frontIc": "부여IC",
+      "backIc": "칠갑산IC",
+      "raw": {
+        "routeNm": "서천공주선",
+        "mnof": "대전충남본부",
+        "brof": "부여지사",
+        "shift": "38.2000",
+        "bypsRoad": "국도 39호",
+        "frwdIc": "부여IC",
+        "bgwdIc": "칠갑산IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "서천공주선",
+      "direction": "종점",
+      "shiftKm": 38.2,
+      "headquarters": "대전충남본부",
+      "branch": "부여지사",
+      "bypassRoad": "국도 39호",
+      "frontIc": "칠갑산IC",
+      "backIc": "부여IC",
+      "raw": {
+        "routeNm": "서천공주선",
+        "mnof": "대전충남본부",
+        "brof": "부여지사",
+        "shift": "38.2000",
+        "bypsRoad": "국도 39호",
+        "frwdIc": "칠갑산IC",
+        "bgwdIc": "부여IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "서천공주선",
+      "direction": "기점",
+      "shiftKm": 50.4,
+      "headquarters": "대전충남본부",
+      "branch": "부여지사",
+      "bypassRoad": "국도36호",
+      "frontIc": "칠갑산IC",
+      "backIc": "서공주ICIC",
+      "raw": {
+        "routeNm": "서천공주선",
+        "mnof": "대전충남본부",
+        "brof": "부여지사",
+        "shift": "50.4000",
+        "bypsRoad": "국도36호",
+        "frwdIc": "칠갑산IC",
+        "bgwdIc": "서공주ICIC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "서천공주선",
+      "direction": "종점",
+      "shiftKm": 50.4,
+      "headquarters": "대전충남본부",
+      "branch": "부여지사",
+      "bypassRoad": "국도 36호",
+      "frontIc": "서공주ICIC",
+      "backIc": "칠갑산IC",
+      "raw": {
+        "routeNm": "서천공주선",
+        "mnof": "대전충남본부",
+        "brof": "부여지사",
+        "shift": "50.4000",
+        "bypsRoad": "국도 36호",
+        "frwdIc": "서공주ICIC",
+        "bgwdIc": "칠갑산IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "호남선의 지선",
+      "direction": "종점",
+      "shiftKm": 12.37,
+      "headquarters": "전북본부",
+      "branch": "논산지사",
+      "bypassRoad": "지방도68호",
+      "frontIc": "논산IC",
+      "backIc": "양촌IC",
+      "raw": {
+        "routeNm": "호남선의 지선",
+        "mnof": "전북본부",
+        "brof": "논산지사",
+        "shift": "12.3700",
+        "bypsRoad": "지방도68호",
+        "frwdIc": "논산IC",
+        "bgwdIc": "양촌IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "호남선의 지선",
+      "direction": "종점",
+      "shiftKm": 12.37,
+      "headquarters": "전북본부",
+      "branch": "논산지사",
+      "bypassRoad": "지방도68호",
+      "frontIc": "논산IC",
+      "backIc": "양촌IC",
+      "raw": {
+        "routeNm": "호남선의 지선",
+        "mnof": "전북본부",
+        "brof": "논산지사",
+        "shift": "12.3700",
+        "bypsRoad": "지방도68호",
+        "frwdIc": "논산IC",
+        "bgwdIc": "양촌IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "호남선의 지선",
+      "direction": "기점",
+      "shiftKm": 25.9,
+      "headquarters": "전북본부",
+      "branch": "논산지사",
+      "bypassRoad": "시도21호 국도1호 지방도68호",
+      "frontIc": "계룡IC",
+      "backIc": "논산IC",
+      "raw": {
+        "routeNm": "호남선의 지선",
+        "mnof": "전북본부",
+        "brof": "논산지사",
+        "shift": "25.9000",
+        "bypsRoad": "시도21호 국도1호 지방도68호",
+        "frwdIc": "계룡IC",
+        "bgwdIc": "논산IC",
+        "drveDrctNm": "기점"
+      }
+    },
+    {
+      "route": "호남선의 지선",
+      "direction": "종점",
+      "shiftKm": 32.6,
+      "headquarters": "전북본부",
+      "branch": "논산지사",
+      "bypassRoad": "세점길, 국도4호",
+      "frontIc": "계룡IC",
+      "backIc": "계룡IC",
+      "raw": {
+        "routeNm": "호남선의 지선",
+        "mnof": "전북본부",
+        "brof": "논산지사",
+        "shift": "32.6000",
+        "bypsRoad": "세점길, 국도4호",
+        "frwdIc": "계룡IC",
+        "bgwdIc": "계룡IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "고창담양선",
+      "direction": "종점",
+      "shiftKm": 6.9,
+      "headquarters": "광주전남본부",
+      "branch": "담양지사",
+      "bypassRoad": "문수산 터널관리동",
+      "frontIc": "남고창IC",
+      "backIc": "장성물류IC",
+      "raw": {
+        "routeNm": "고창담양선",
+        "mnof": "광주전남본부",
+        "brof": "담양지사",
+        "shift": "6.9000",
+        "bypsRoad": "문수산 터널관리동",
+        "frwdIc": "남고창IC",
+        "bgwdIc": "장성물류IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "고창담양선",
+      "direction": "양방향",
+      "shiftKm": 23.8,
+      "headquarters": "광주전남본부",
+      "branch": "담양지사",
+      "bypassRoad": "장성2.3터널관리동",
+      "frontIc": "북광주IC",
+      "backIc": "북광주IC",
+      "raw": {
+        "routeNm": "고창담양선",
+        "mnof": "광주전남본부",
+        "brof": "담양지사",
+        "shift": "23.8000",
+        "bypsRoad": "장성2.3터널관리동",
+        "frwdIc": "북광주IC",
+        "bgwdIc": "북광주IC",
+        "drveDrctNm": "양방향"
+      }
+    },
+    {
+      "route": "고창담양선",
+      "direction": "양방향",
+      "shiftKm": 36.3,
+      "headquarters": "광주전남본부",
+      "branch": "담양지사",
+      "bypassRoad": "담양JCT 램프D",
+      "frontIc": "북광주IC",
+      "backIc": "대덕JCT",
+      "raw": {
+        "routeNm": "고창담양선",
+        "mnof": "광주전남본부",
+        "brof": "담양지사",
+        "shift": "36.3000",
+        "bypsRoad": "담양JCT 램프D",
+        "frwdIc": "북광주IC",
+        "bgwdIc": "대덕JCT",
+        "drveDrctNm": "양방향"
+      }
+    },
+    {
+      "route": "고창담양선",
+      "direction": "양방향",
+      "shiftKm": 36.3,
+      "headquarters": "광주전남본부",
+      "branch": "담양지사",
+      "bypassRoad": "담양JCT 램프A",
+      "frontIc": "북광주IC",
+      "backIc": "대덕JCT",
+      "raw": {
+        "routeNm": "고창담양선",
+        "mnof": "광주전남본부",
+        "brof": "담양지사",
+        "shift": "36.3000",
+        "bypsRoad": "담양JCT 램프A",
+        "frwdIc": "북광주IC",
+        "bgwdIc": "대덕JCT",
+        "drveDrctNm": "양방향"
+      }
+    },
+    {
+      "route": "고창담양선",
+      "direction": "양방향",
+      "shiftKm": 39.6,
+      "headquarters": "광주전남본부",
+      "branch": "담양지사",
+      "bypassRoad": "39.6k 간이 진출입로",
+      "frontIc": "담양JCT",
+      "backIc": "대덕JCT",
+      "raw": {
+        "routeNm": "고창담양선",
+        "mnof": "광주전남본부",
+        "brof": "담양지사",
+        "shift": "39.6000",
+        "bypsRoad": "39.6k 간이 진출입로",
+        "frwdIc": "담양JCT",
+        "bgwdIc": "대덕JCT",
+        "drveDrctNm": "양방향"
+      }
+    },
+    {
+      "route": "중부내륙선의 지선",
+      "direction": "종점",
+      "shiftKm": 3.2,
+      "headquarters": "부산경남본부",
+      "branch": "창녕지사",
+      "bypassRoad": "국도 5호선",
+      "frontIc": "현풍IC",
+      "backIc": "달성IC",
+      "raw": {
+        "routeNm": "중부내륙선의 지선",
+        "mnof": "부산경남본부",
+        "brof": "창녕지사",
+        "shift": "3.2000",
+        "bypsRoad": "국도 5호선",
+        "frwdIc": "현풍IC",
+        "bgwdIc": "달성IC",
+        "drveDrctNm": "종점"
+      }
+    },
+    {
+      "route": "중부내륙선의 지선",
+      "direction": "기점",
+      "shiftKm": 9.8,
+      "headquarters": "부산경남본부",
+      "branch": "창녕지사",
+      "bypassRoad": "논공로",
+      "frontIc": "현풍IC",
+      "backIc": "달성IC",
+      "raw": {
+        "routeNm": "중부내륙선의 지선",
+        "mnof": "부산경남본부",
+        "brof": "창녕지사",
+        "shift": "9.8000",
+        "bypsRoad": "논공로",
+        "frwdIc": "현풍IC",
+        "bgwdIc": "달성IC",
+        "drveDrctNm": "기점"
+      }
+    }
+  ]
+}

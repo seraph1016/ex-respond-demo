@@ -1,0 +1,6 @@
+{
+  "name": "ex-respond-demo",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "22.x" }
+}

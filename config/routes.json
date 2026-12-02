@@ -1,0 +1,42 @@
+{
+  "경부선": {
+    "routeCode": "0010",
+    "directions": { "서울방향": "end", "부산방향": "start" },
+    "vmsDirection": { "end": "E", "start": "S" },
+    "rampDirection": { "end": "종점", "start": "기점" },
+    "branchYear": 2012
+  },
+  "서해안선": {
+    "routeCode": "0150",
+    "directions": { "서울방향": "end", "목포방향": "start" },
+    "vmsDirection": { "end": "E", "start": "S" },
+    "rampDirection": { "end": "종점", "start": "기점" },
+    "branchYear": 2012
+  },
+  "중부선": {
+    "routeCode": "0352",
+    "directions": { "하남방향": "end", "남이방향": "start" },
+    "vmsDirection": { "end": "E", "start": "S" },
+    "rampDirection": { "end": "종점", "start": "기점" },
+    "branchYear": 2012,
+    "kmRange": [247.36, 364.59],
+    "names": {
+      "openings": "통영대전선,중부선",
+      "ramps": "통영대전선,중부선",
+      "rescue": "통영대전선,중부선",
+      "bypass": "통영대전선,중부선",
+      "vms": "중부선",
+      "entry": "중부선-대전통영선A",
+      "ic": "통영대전선,중부선",
+      "branches": "중부선/통영대전선"
+    },
+    "lanesFromEnd": true
+  },
+  "영동선": {
+    "routeCode": "0500",
+    "directions": { "강릉방향": "end", "인천방향": "start" },
+    "vmsDirection": { "end": "E", "start": "S" },
+    "rampDirection": { "end": "종점", "start": "기점" },
+    "branchYear": 2012
+  }
+}

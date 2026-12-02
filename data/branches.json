@@ -1,0 +1,6393 @@
+{
+  "source": "branches",
+  "dataset": "한국도로공사 노선관리 현황 (지사별), 공공데이터포털 15045533",
+  "file": "ETC_유지_지사별관리현황_1년_1년_2018.zip",
+  "collectedAt": "2026-11-30T04:52:04.575Z",
+  "count": 798,
+  "items": [
+    {
+      "year": 2017,
+      "route": "남해선(영암순천)",
+      "branch": "보성지사",
+      "section": "~",
+      "startKm": 57.53,
+      "endKm": 105.43
+    },
+    {
+      "year": 2017,
+      "route": "광주대구선",
+      "branch": "광주지사",
+      "section": "~",
+      "startKm": 0,
+      "endKm": 27.18
+    },
+    {
+      "year": 2017,
+      "route": "광주대구선",
+      "branch": "남원지사",
+      "section": "~",
+      "startKm": 28.66,
+      "endKm": 94.38
+    },
+    {
+      "year": 2017,
+      "route": "광주대구선",
+      "branch": "산청지사",
+      "section": "~",
+      "startKm": 98.04,
+      "endKm": 98.28
+    },
+    {
+      "year": 2017,
+      "route": "광주대구선",
+      "branch": "고령지사",
+      "section": "~광주대구선 종점",
+      "startKm": 94.35,
+      "endKm": 176.21
+    },
+    {
+      "year": 2017,
+      "route": "서해안선",
+      "branch": "부안지사",
+      "section": "~",
+      "startKm": 138.15,
+      "endKm": 144.68
+    },
+    {
+      "year": 2017,
+      "route": "서해안선",
+      "branch": "보령지사",
+      "section": "~",
+      "startKm": 152.01,
+      "endKm": 144.78
+    },
+    {
+      "year": 2017,
+      "route": "서해안선",
+      "branch": "당진지사",
+      "section": "~",
+      "startKm": 224.12,
+      "endKm": 284.7
+    },
+    {
+      "year": 2017,
+      "route": "평택화성선",
+      "branch": "화성지사",
+      "section": "평택화성선~평택화성선",
+      "startKm": 2.58,
+      "endKm": 2.58
+    },
+    {
+      "year": 2017,
+      "route": "세종포천선",
+      "branch": "동서울지사",
+      "section": "~",
+      "startKm": 0,
+      "endKm": 44.6
+    },
+    {
+      "year": 2017,
+      "route": "상주영덕선",
+      "branch": "청송지사",
+      "section": "상주영덕간~",
+      "startKm": 78.22,
+      "endKm": 190.78
+    },
+    {
+      "year": 2017,
+      "route": "통영대전선",
+      "branch": "대전지사",
+      "section": "~대전지사",
+      "startKm": 214.61,
+      "endKm": 214.61
+    },
+    {
+      "year": 2017,
+      "route": "평택제천선",
+      "branch": "진천지사",
+      "section": "대소JCT 램프 C~대소JCT 램프 C",
+      "startKm": 54.11,
+      "endKm": 57
+    },
+    {
+      "year": 2017,
+      "route": "평택제천선",
+      "branch": "엄정지사",
+      "section": "지사경계~남안성-제천",
+      "startKm": 34.29,
+      "endKm": 126.91
+    },
+    {
+      "year": 2017,
+      "route": "중부내륙선",
+      "branch": "성주지사",
+      "section": "~",
+      "startKm": 66.4,
+      "endKm": 123.49
+    },
+    {
+      "year": 2017,
+      "route": "중부내륙선",
+      "branch": "상주지사",
+      "section": "~",
+      "startKm": 123.49,
+      "endKm": 125.11
+    },
+    {
+      "year": 2017,
+      "route": "영동선",
+      "branch": "진천지사",
+      "section": "호법JCT 램프 C~호법JCT 램프 D",
+      "startKm": 62,
+      "endKm": 73
+    },
+    {
+      "year": 2017,
+      "route": "영동선",
+      "branch": "원주지사",
+      "section": "~",
+      "startKm": 265.4,
+      "endKm": 265.62
+    },
+    {
+      "year": 2017,
+      "route": "서울양양",
+      "branch": "양양지사",
+      "section": "~",
+      "startKm": 94.74,
+      "endKm": 150.19
+    },
+    {
+      "year": 2017,
+      "route": "동해선",
+      "branch": "강릉지사",
+      "section": "강릉지사~",
+      "startKm": 0,
+      "endKm": 93.22
+    },
+    {
+      "year": 2017,
+      "route": "동해선",
+      "branch": "양양지사",
+      "section": "~",
+      "startKm": 93.22,
+      "endKm": 121.8
+    },
+    {
+      "year": 2017,
+      "route": "부산포항선",
+      "branch": "경주지사",
+      "section": "~",
+      "startKm": 47.2,
+      "endKm": 100.83
+    },
+    {
+      "year": 2017,
+      "route": "서울외곽순환선",
+      "branch": "인천지사",
+      "section": "~",
+      "startKm": 94.12,
+      "endKm": 94.62
+    },
+    {
+      "year": 2017,
+      "route": "서울외곽순환선",
+      "branch": "동서울지사",
+      "section": "~",
+      "startKm": 114.52,
+      "endKm": 114.8
+    },
+    {
+      "year": 2017,
+      "route": "제2경인선",
+      "branch": "군포지사",
+      "section": "군포지사~군포지사",
+      "startKm": 9.6,
+      "endKm": 9.8
+    },
+    {
+      "year": 2017,
+      "route": "경인선",
+      "branch": "인천지사",
+      "section": "~",
+      "startKm": 0,
+      "endKm": 23.89
+    },
+    {
+      "year": 2017,
+      "route": "호남선의지선",
+      "branch": "대전지사",
+      "section": "대전지사~",
+      "startKm": 34.11,
+      "endKm": 36.58
+    },
+    {
+      "year": 2017,
+      "route": "수도권 제2순환선",
+      "branch": "동서울지사",
+      "section": "~",
+      "startKm": 0,
+      "endKm": 4.25
+    },
+    {
+      "year": 2017,
+      "route": "중부내륙지선",
+      "branch": "고령지사",
+      "section": "중부내륙지선 시점~",
+      "startKm": 14.92,
+      "endKm": 16.9
+    },
+    {
+      "year": 2017,
+      "route": "(조회용)88올림픽선",
+      "branch": "남원지사",
+      "section": "~",
+      "startKm": 85.88,
+      "endKm": 86.16
+    },
+    {
+      "year": 2017,
+      "route": "남해선(영암순천)",
+      "branch": "보성지사",
+      "section": "~",
+      "startKm": 57.53,
+      "endKm": 105.43
+    },
+    {
+      "year": 2017,
+      "route": "광주대구선",
+      "branch": "광주지사",
+      "section": "~",
+      "startKm": 0,
+      "endKm": 27.18
+    },
+    {
+      "year": 2017,
+      "route": "광주대구선",
+      "branch": "남원지사",
+      "section": "~",
+      "startKm": 28.66,
+      "endKm": 94.38
+    },
+    {
+      "year": 2017,
+      "route": "광주대구선",
+      "branch": "산청지사",
+      "section": "~",
+      "startKm": 98.04,
+      "endKm": 98.28
+    },
+    {
+      "year": 2017,
+      "route": "광주대구선",
+      "branch": "고령지사",
+      "section": "~광주대구선 종점",
+      "startKm": 94.35,
+      "endKm": 176.21
+    },
+    {
+      "year": 2017,
+      "route": "서해안선",
+      "branch": "부안지사",
+      "section": "~",
+      "startKm": 138.15,
+      "endKm": 144.68
+    },
+    {
+      "year": 2017,
+      "route": "서해안선",
+      "branch": "보령지사",
+      "section": "~",
+      "startKm": 152.01,
+      "endKm": 144.78
+    },
+    {
+      "year": 2017,
+      "route": "서해안선",
+      "branch": "당진지사",
+      "section": "~",
+      "startKm": 224.12,
+      "endKm": 284.7
+    },
+    {
+      "year": 2017,
+      "route": "평택화성선",
+      "branch": "화성지사",
+      "section": "평택화성선~평택화성선",
+      "startKm": 2.58,
+      "endKm": 2.58
+    },
+    {
+      "year": 2017,
+      "route": "세종포천선",
+      "branch": "동서울지사",
+      "section": "~",
+      "startKm": 0,
+      "endKm": 44.6
+    },
+    {
+      "year": 2017,
+      "route": "상주영덕선",
+      "branch": "청송지사",
+      "section": "상주영덕간~",
+      "startKm": 78.22,
+      "endKm": 190.78
+    },
+    {
+      "year": 2017,
+      "route": "통영대전선",
+      "branch": "대전지사",
+      "section": "~대전지사",
+      "startKm": 214.61,
+      "endKm": 214.61
+    },
+    {
+      "year": 2017,
+      "route": "평택제천선",
+      "branch": "진천지사",
+      "section": "대소JCT 램프 C~대소JCT 램프 C",
+      "startKm": 54.11,
+      "endKm": 57
+    },
+    {
+      "year": 2017,
+      "route": "평택제천선",
+      "branch": "엄정지사",
+      "section": "지사경계~남안성-제천",
+      "startKm": 34.29,
+      "endKm": 126.91
+    },
+    {
+      "year": 2017,
+      "route": "중부내륙선",
+      "branch": "성주지사",
+      "section": "~",
+      "startKm": 66.4,
+      "endKm": 123.49
+    },
+    {
+      "year": 2017,
+      "route": "중부내륙선",
+      "branch": "상주지사",
+      "section": "~",
+      "startKm": 123.49,
+      "endKm": 125.11
+    },
+    {
+      "year": 2017,
+      "route": "영동선",
+      "branch": "진천지사",
+      "section": "호법JCT 램프 C~호법JCT 램프 D",
+      "startKm": 62,
+      "endKm": 73
+    },
+    {
+      "year": 2017,
+      "route": "영동선",
+      "branch": "원주지사",
+      "section": "~",
+      "startKm": 265.4,
+      "endKm": 265.62
+    },
+    {
+      "year": 2017,
+      "route": "서울양양",
+      "branch": "양양지사",
+      "section": "~",
+      "startKm": 94.74,
+      "endKm": 150.19
+    },
+    {
+      "year": 2017,
+      "route": "동해선",
+      "branch": "강릉지사",
+      "section": "강릉지사~",
+      "startKm": 0,
+      "endKm": 93.22
+    },
+    {
+      "year": 2017,
+      "route": "동해선",
+      "branch": "양양지사",
+      "section": "~",
+      "startKm": 93.22,
+      "endKm": 121.8
+    },
+    {
+      "year": 2017,
+      "route": "부산포항선",
+      "branch": "경주지사",
+      "section": "~",
+      "startKm": 47.2,
+      "endKm": 100.83
+    },
+    {
+      "year": 2017,
+      "route": "서울외곽순환선",
+      "branch": "인천지사",
+      "section": "~",
+      "startKm": 94.12,
+      "endKm": 94.62
+    },
+    {
+      "year": 2017,
+      "route": "서울외곽순환선",
+      "branch": "동서울지사",
+      "section": "~",
+      "startKm": 114.52,
+      "endKm": 114.8
+    },
+    {
+      "year": 2017,
+      "route": "제2경인선",
+      "branch": "군포지사",
+      "section": "군포지사~군포지사",
+      "startKm": 9.6,
+      "endKm": 9.8
+    },
+    {
+      "year": 2017,
+      "route": "경인선",
+      "branch": "인천지사",
+      "section": "~",
+      "startKm": 0,
+      "endKm": 23.89
+    },
+    {
+      "year": 2017,
+      "route": "호남선의지선",
+      "branch": "대전지사",
+      "section": "대전지사~",
+      "startKm": 34.11,
+      "endKm": 36.58
+    },
+    {
+      "year": 2017,
+      "route": "수도권 제2순환선",
+      "branch": "동서울지사",
+      "section": "~",
+      "startKm": 0,
+      "endKm": 4.25
+    },
+    {
+      "year": 2017,
+      "route": "중부내륙지선",
+      "branch": "고령지사",
+      "section": "중부내륙지선 시점~",
+      "startKm": 14.92,
+      "endKm": 16.9
+    },
+    {
+      "year": 2017,
+      "route": "(조회용)88올림픽선",
+      "branch": "남원지사",
+      "section": "~",
+      "startKm": 85.88,
+      "endKm": 86.16
+    },
+    {
+      "year": 2015,
+      "route": "남해선(영암순천)",
+      "branch": "보성지사",
+      "section": "~",
+      "startKm": 57.53,
+      "endKm": 105.43
+    },
+    {
+      "year": 2015,
+      "route": "88올림픽선",
+      "branch": "산청지사",
+      "section": "~",
+      "startKm": 98.04,
+      "endKm": 98.28
+    },
+    {
+      "year": 2015,
+      "route": "88올림픽선",
+      "branch": "고령지사",
+      "section": "~",
+      "startKm": 97.54,
+      "endKm": 98.34
+    },
+    {
+      "year": 2015,
+      "route": "평택화성선",
+      "branch": "화성지사",
+      "section": "평택화성선~평택화성선",
+      "startKm": 2.58,
+      "endKm": 2.58
+    },
+    {
+      "year": 2015,
+      "route": "중부선/통영대전선",
+      "branch": "대전지사",
+      "section": "~대전지사",
+      "startKm": 214.61,
+      "endKm": 214.61
+    },
+    {
+      "year": 2015,
+      "route": "평택제천선",
+      "branch": "진천지사",
+      "section": "대소JCT 램프 C~대소JCT 램프 C",
+      "startKm": 54.11,
+      "endKm": 57
+    },
+    {
+      "year": 2015,
+      "route": "평택제천선",
+      "branch": "엄정지사",
+      "section": "~",
+      "startKm": 85.49,
+      "endKm": 103.5
+    },
+    {
+      "year": 2015,
+      "route": "영동선",
+      "branch": "진천지사",
+      "section": "호법JCT 램프 C~호법JCT 램프 D",
+      "startKm": 62,
+      "endKm": 73
+    },
+    {
+      "year": 2015,
+      "route": "호남선의지선",
+      "branch": "대전지사",
+      "section": "대전지사~",
+      "startKm": 34.11,
+      "endKm": 36.58
+    },
+    {
+      "year": 2014,
+      "route": "88올림픽선",
+      "branch": "산청지사",
+      "section": "~",
+      "startKm": 98.04,
+      "endKm": 98.28
+    },
+    {
+      "year": 2014,
+      "route": "88올림픽선",
+      "branch": "고령지사",
+      "section": "~",
+      "startKm": 97.54,
+      "endKm": 98.34
+    },
+    {
+      "year": 2014,
+      "route": "평택화성선",
+      "branch": "화성지사",
+      "section": "평택화성선~평택화성선",
+      "startKm": 2.58,
+      "endKm": 2.58
+    },
+    {
+      "year": 2014,
+      "route": "평택제천선",
+      "branch": "진천지사",
+      "section": "대소JCT 램프 C~대소JCT 램프 C",
+      "startKm": 54.11,
+      "endKm": 57
+    },
+    {
+      "year": 2014,
+      "route": "평택제천선",
+      "branch": "엄정지사",
+      "section": "~",
+      "startKm": 85.49,
+      "endKm": 103.5
+    },
+    {
+      "year": 2014,
+      "route": "영동선",
+      "branch": "진천지사",
+      "section": "호법JCT 램프 C~호법JCT 램프 D",
+      "startKm": 62,
+      "endKm": 73
+    },
+    {
+      "year": 2013,
+      "route": "88올림픽선",
+      "branch": "광주지사",
+      "section": "~",
+      "startKm": 6.7,
+      "endKm": 16.33
+    },
+    {
+      "year": 2013,
+      "route": "당진대전선",
+      "branch": "공주지사",
+      "section": "~",
+      "startKm": 66.77,
+      "endKm": 78.76
+    },
+    {
+      "year": 2013,
+      "route": "중부선/통영대전선",
+      "branch": "대전지사",
+      "section": "비룡~비룡",
+      "startKm": 214.61,
+      "endKm": 215.3
+    },
+    {
+      "year": 2013,
+      "route": "평택제천선",
+      "branch": "진천지사",
+      "section": "북진천IC~북진천IC",
+      "startKm": 54.09,
+      "endKm": 57.5
+    },
+    {
+      "year": 2013,
+      "route": "영동선",
+      "branch": "진천지사",
+      "section": "이천IC~일죽IC",
+      "startKm": 72.71,
+      "endKm": 72.64
+    },
+    {
+      "year": 2012,
+      "route": "경부선",
+      "branch": "양산지사",
+      "section": "부산~서울산IC",
+      "startKm": 0,
+      "endKm": 38.5
+    },
+    {
+      "year": 2012,
+      "route": "경부선",
+      "branch": "울산지사",
+      "section": "서울산IC~경주IC",
+      "startKm": 38.48,
+      "endKm": 67.85
+    },
+    {
+      "year": 2012,
+      "route": "경부선",
+      "branch": "대구지사",
+      "section": "울산/대구지사 경계~중앙선 금호JCT",
+      "startKm": 66.77,
+      "endKm": 140.1
+    },
+    {
+      "year": 2012,
+      "route": "경부선",
+      "branch": "구미지사",
+      "section": "금호JCT~추풍령IC",
+      "startKm": 140.1,
+      "endKm": 213.01
+    },
+    {
+      "year": 2012,
+      "route": "경부선",
+      "branch": "영동지사",
+      "section": "추풍령IC~비룡JCT",
+      "startKm": 213.01,
+      "endKm": 267.8
+    },
+    {
+      "year": 2012,
+      "route": "경부선",
+      "branch": "대전지사",
+      "section": "비룡JCT~",
+      "startKm": 267.8,
+      "endKm": 304.94
+    },
+    {
+      "year": 2012,
+      "route": "경부선",
+      "branch": "천안지사",
+      "section": "청주IC~안성IC",
+      "startKm": 304.94,
+      "endKm": 360.44
+    },
+    {
+      "year": 2012,
+      "route": "경부선",
+      "branch": "수원지사",
+      "section": "안성IC~양재IC",
+      "startKm": 360.44,
+      "endKm": 416.05
+    },
+    {
+      "year": 2012,
+      "route": "남해선(순천부산)",
+      "branch": "순천지사",
+      "section": "서순천IC~심진강교",
+      "startKm": 0,
+      "endKm": 32.02
+    },
+    {
+      "year": 2012,
+      "route": "남해선(순천부산)",
+      "branch": "진주지사",
+      "section": "섬진강교~진주지사",
+      "startKm": 30.94,
+      "endKm": 104.52
+    },
+    {
+      "year": 2012,
+      "route": "남해선(순천부산)",
+      "branch": "창원지사",
+      "section": "진주/창원~냉정JCT",
+      "startKm": 104.52,
+      "endKm": 147.17
+    },
+    {
+      "year": 2012,
+      "route": "남해선(순천부산)",
+      "branch": "양산지사",
+      "section": "냉정JCT~부산",
+      "startKm": 147.17,
+      "endKm": 166.33
+    },
+    {
+      "year": 2012,
+      "route": "남해선(영암순천)",
+      "branch": "보성지사",
+      "section": "영암~순천",
+      "startKm": 0,
+      "endKm": 106.84
+    },
+    {
+      "year": 2012,
+      "route": "88올림픽선",
+      "branch": "광주지사",
+      "section": "고서JCT~순창IC",
+      "startKm": 0,
+      "endKm": 27.18
+    },
+    {
+      "year": 2012,
+      "route": "88올림픽선",
+      "branch": "남원도로관리소",
+      "section": "~함양IC",
+      "startKm": 27.18,
+      "endKm": 94.53
+    },
+    {
+      "year": 2012,
+      "route": "88올림픽선",
+      "branch": "고령지사",
+      "section": "~옥포JCT",
+      "startKm": 95.73,
+      "endKm": 183.03
+    },
+    {
+      "year": 2012,
+      "route": "무안광주선",
+      "branch": "함평지사",
+      "section": "무안공항IC~운수IC",
+      "startKm": 0,
+      "endKm": 41.35
+    },
+    {
+      "year": 2012,
+      "route": "고창담양선",
+      "branch": "담양지사",
+      "section": "고장JCT~대덕JCT",
+      "startKm": 0,
+      "endKm": 42.5
+    },
+    {
+      "year": 2012,
+      "route": "서해안선",
+      "branch": "함평지사",
+      "section": "죽림IC~영광IC",
+      "startKm": 4.16,
+      "endKm": 58.48
+    },
+    {
+      "year": 2012,
+      "route": "서해안선",
+      "branch": "부안지사",
+      "section": "영광IC~동군산IC",
+      "startKm": 58.48,
+      "endKm": 138.15
+    },
+    {
+      "year": 2012,
+      "route": "서해안선",
+      "branch": "부여지사",
+      "section": "동군산IC~동서천JCT",
+      "startKm": 138.15,
+      "endKm": 152.01
+    },
+    {
+      "year": 2012,
+      "route": "서해안선",
+      "branch": "보령도로관리소",
+      "section": "동서천JCT~홍성IC",
+      "startKm": 151.34,
+      "endKm": 224.12
+    },
+    {
+      "year": 2012,
+      "route": "서해안선",
+      "branch": "당진지사",
+      "section": "홍성IC~서평택IC",
+      "startKm": 224.12,
+      "endKm": 284.7
+    },
+    {
+      "year": 2012,
+      "route": "서해안선",
+      "branch": "화성지사",
+      "section": "~안산JCT",
+      "startKm": 284.7,
+      "endKm": 326.2
+    },
+    {
+      "year": 2012,
+      "route": "서해안선",
+      "branch": "시흥지사",
+      "section": "~종점",
+      "startKm": 326.2,
+      "endKm": 340.81
+    },
+    {
+      "year": 2012,
+      "route": "울산선",
+      "branch": "울산지사",
+      "section": "언양JCT~울산",
+      "startKm": 0,
+      "endKm": 14.3
+    },
+    {
+      "year": 2012,
+      "route": "평택화성선",
+      "branch": "화성지사",
+      "section": "평택화성선~평택화성선",
+      "startKm": 2.58,
+      "endKm": 2.58
+    },
+    {
+      "year": 2012,
+      "route": "익산장수선",
+      "branch": "논산지사",
+      "section": "~논산지사",
+      "startKm": 0,
+      "endKm": 10.46
+    },
+    {
+      "year": 2012,
+      "route": "익산장수선",
+      "branch": "진안지사",
+      "section": "~무주지사",
+      "startKm": 10.46,
+      "endKm": 58.93
+    },
+    {
+      "year": 2012,
+      "route": "익산장수선",
+      "branch": "무주지사",
+      "section": "장수IC~장수JCT",
+      "startKm": 58.93,
+      "endKm": 60.98
+    },
+    {
+      "year": 2012,
+      "route": "대구포항선",
+      "branch": "영천지사",
+      "section": "팔공산IC~포항IC",
+      "startKm": 0,
+      "endKm": 69.37
+    },
+    {
+      "year": 2012,
+      "route": "논산천안선/호남선",
+      "branch": "순천지사",
+      "section": "서순천IC~곡성IC",
+      "startKm": 0,
+      "endKm": 41.14
+    },
+    {
+      "year": 2012,
+      "route": "논산천안선/호남선",
+      "branch": "담양지사",
+      "section": "곡성IC~창평IC",
+      "startKm": 41.14,
+      "endKm": 63.73
+    },
+    {
+      "year": 2012,
+      "route": "논산천안선/호남선",
+      "branch": "광주지사",
+      "section": "~백양사IC",
+      "startKm": 63.73,
+      "endKm": 111.42
+    },
+    {
+      "year": 2012,
+      "route": "논산천안선/호남선",
+      "branch": "전주지사",
+      "section": "백양사IC~내장산IC~삼례IC~익산JCT",
+      "startKm": 111.42,
+      "endKm": 177.77
+    },
+    {
+      "year": 2012,
+      "route": "논산천안선/호남선",
+      "branch": "논산지사",
+      "section": "익산JCT~",
+      "startKm": 177.77,
+      "endKm": 194.22
+    },
+    {
+      "year": 2012,
+      "route": "순천완주선",
+      "branch": "구례지사",
+      "section": "동순천I/C~임실",
+      "startKm": 0,
+      "endKm": 85.83
+    },
+    {
+      "year": 2012,
+      "route": "순천완주선",
+      "branch": "진안지사",
+      "section": "구례지사~",
+      "startKm": 85.83,
+      "endKm": 117.78
+    },
+    {
+      "year": 2012,
+      "route": "청주상주선",
+      "branch": "당진지사",
+      "section": "~고덕IC",
+      "startKm": 0,
+      "endKm": 12.98
+    },
+    {
+      "year": 2012,
+      "route": "청주상주선",
+      "branch": "보은지사",
+      "section": "청주JCT~낙동JCT",
+      "startKm": 0,
+      "endKm": 79.42
+    },
+    {
+      "year": 2012,
+      "route": "당진대전선",
+      "branch": "공주지사",
+      "section": "고덕IC~유성JCT",
+      "startKm": 12.98,
+      "endKm": 91.58
+    },
+    {
+      "year": 2012,
+      "route": "중부선/통영대전선",
+      "branch": "고성도로관리소",
+      "section": "통영~진주JCT",
+      "startKm": 0,
+      "endKm": 47.2
+    },
+    {
+      "year": 2012,
+      "route": "중부선/통영대전선",
+      "branch": "산청지사",
+      "section": "진주JCT~서상IC",
+      "startKm": 47.2,
+      "endKm": 125.8
+    },
+    {
+      "year": 2012,
+      "route": "중부선/통영대전선",
+      "branch": "무주지사",
+      "section": "서상IC~산내JCT",
+      "startKm": 125.8,
+      "endKm": 207.73
+    },
+    {
+      "year": 2012,
+      "route": "중부선/통영대전선",
+      "branch": "영동지사",
+      "section": "산내JCT~비룡JCT",
+      "startKm": 207.72,
+      "endKm": 214.61
+    },
+    {
+      "year": 2012,
+      "route": "중부선/통영대전선",
+      "branch": "대전지사",
+      "section": "비룡~비룡",
+      "startKm": 214.61,
+      "endKm": 215.3
+    },
+    {
+      "year": 2012,
+      "route": "중부선/통영대전선",
+      "branch": "진천지사",
+      "section": "남이JCT~일죽IC",
+      "startKm": 247.36,
+      "endKm": 306.38
+    },
+    {
+      "year": 2012,
+      "route": "중부선/통영대전선",
+      "branch": "이천지사",
+      "section": "일죽IC~호법JCT",
+      "startKm": 306.38,
+      "endKm": 323.97
+    },
+    {
+      "year": 2012,
+      "route": "중부선/통영대전선",
+      "branch": "경안지사",
+      "section": "호법JCT~하남JCT",
+      "startKm": 323.97,
+      "endKm": 364.59
+    },
+    {
+      "year": 2012,
+      "route": "제2중부선",
+      "branch": "경안지사",
+      "section": "마장JCT~산곡JCT",
+      "startKm": 325.89,
+      "endKm": 356.97
+    },
+    {
+      "year": 2012,
+      "route": "평택제천선",
+      "branch": "화성지사",
+      "section": "평택JCT~남안성IC",
+      "startKm": 0,
+      "endKm": 35.89
+    },
+    {
+      "year": 2012,
+      "route": "평택제천선",
+      "branch": "진천지사",
+      "section": "남안성IC~",
+      "startKm": 35.89,
+      "endKm": 57.89
+    },
+    {
+      "year": 2012,
+      "route": "중부내륙선",
+      "branch": "창녕도로관리소",
+      "section": "~",
+      "startKm": 37.63,
+      "endKm": 35.98
+    },
+    {
+      "year": 2012,
+      "route": "중부내륙선",
+      "branch": "성주도로관리소",
+      "section": "현풍IC~김천JCT",
+      "startKm": 52.38,
+      "endKm": 114.3
+    },
+    {
+      "year": 2012,
+      "route": "중부내륙선",
+      "branch": "상주지사",
+      "section": "김천JCT~연풍IC",
+      "startKm": 114.37,
+      "endKm": 194.7
+    },
+    {
+      "year": 2012,
+      "route": "중부내륙선",
+      "branch": "충주지사",
+      "section": "연풍IC~양평IC",
+      "startKm": 194.72,
+      "endKm": 301.71
+    },
+    {
+      "year": 2012,
+      "route": "영동선",
+      "branch": "화성지사",
+      "section": "~",
+      "startKm": 22.7,
+      "endKm": 22.7
+    },
+    {
+      "year": 2012,
+      "route": "영동선",
+      "branch": "군포지사",
+      "section": "서창JCT~신갈JCT",
+      "startKm": 0,
+      "endKm": 41.79
+    },
+    {
+      "year": 2012,
+      "route": "영동선",
+      "branch": "이천지사",
+      "section": "신갈JCT~여주JCT",
+      "startKm": 41.79,
+      "endKm": 88.1
+    },
+    {
+      "year": 2012,
+      "route": "영동선",
+      "branch": "원주지사",
+      "section": "원주~둔내IC",
+      "startKm": 88.1,
+      "endKm": 160.01
+    },
+    {
+      "year": 2012,
+      "route": "영동선",
+      "branch": "대관령지사",
+      "section": "둔내IC~강릉JCT",
+      "startKm": 160.01,
+      "endKm": 234.4
+    },
+    {
+      "year": 2012,
+      "route": "중앙선",
+      "branch": "양산지사",
+      "section": "부산~대동JCT",
+      "startKm": 0,
+      "endKm": 10.12
+    },
+    {
+      "year": 2012,
+      "route": "중앙선",
+      "branch": "군위지사",
+      "section": "~남안동IC",
+      "startKm": 108.58,
+      "endKm": 179.18
+    },
+    {
+      "year": 2012,
+      "route": "중앙선",
+      "branch": "영주도로관리소",
+      "section": "남안동IC~단양IC",
+      "startKm": 179.18,
+      "endKm": 246.9
+    },
+    {
+      "year": 2012,
+      "route": "중앙선",
+      "branch": "제천도로관리소",
+      "section": "단양IC~남원주IC",
+      "startKm": 246.9,
+      "endKm": 313.48
+    },
+    {
+      "year": 2012,
+      "route": "중앙선",
+      "branch": "홍천지사",
+      "section": "남원주IC~춘천IC",
+      "startKm": 313.48,
+      "endKm": 387.17
+    },
+    {
+      "year": 2012,
+      "route": "서울양양",
+      "branch": "춘천지사",
+      "section": "시점~종점",
+      "startKm": 0,
+      "endKm": 78.5
+    },
+    {
+      "year": 2012,
+      "route": "동해선",
+      "branch": "강릉지사",
+      "section": "동해IC~양양IC",
+      "startKm": 0,
+      "endKm": 85.08
+    },
+    {
+      "year": 2012,
+      "route": "부산울산선",
+      "branch": "울산지사",
+      "section": "기장IC~울산",
+      "startKm": 0,
+      "endKm": 47.2
+    },
+    {
+      "year": 2012,
+      "route": "서울외곽순환선",
+      "branch": "인천지사",
+      "section": "일산IC~시흥IC",
+      "startKm": 69.82,
+      "endKm": 94.62
+    },
+    {
+      "year": 2012,
+      "route": "서울외곽순환선",
+      "branch": "시흥지사",
+      "section": "시흥IC~평촌IC",
+      "startKm": 94.62,
+      "endKm": 114.52
+    },
+    {
+      "year": 2012,
+      "route": "서울외곽순환선",
+      "branch": "동서울지사",
+      "section": "판교JCT~판교JCT",
+      "startKm": 0,
+      "endKm": 128.02
+    },
+    {
+      "year": 2012,
+      "route": "서울외곽순환선(판교퇴계원)",
+      "branch": "인천지사",
+      "section": "~",
+      "startKm": 20.49,
+      "endKm": 21.09
+    },
+    {
+      "year": 2012,
+      "route": "남해제1지선",
+      "branch": "창원지사",
+      "section": "산인JCT~창원",
+      "startKm": 0,
+      "endKm": 17.88
+    },
+    {
+      "year": 2012,
+      "route": "남해제2지선",
+      "branch": "창원지사",
+      "section": "냉정JCT~서부산",
+      "startKm": 0,
+      "endKm": 20.6
+    },
+    {
+      "year": 2012,
+      "route": "제2경인선",
+      "branch": "군포지사",
+      "section": "인천~서창JCT",
+      "startKm": 0,
+      "endKm": 9.83
+    },
+    {
+      "year": 2012,
+      "route": "제2경인선",
+      "branch": "시흥지사",
+      "section": "서창JCT~안양",
+      "startKm": 9.83,
+      "endKm": 26.68
+    },
+    {
+      "year": 2012,
+      "route": "경인선",
+      "branch": "인천지사",
+      "section": "인천~서울",
+      "startKm": 0,
+      "endKm": 23.89
+    },
+    {
+      "year": 2012,
+      "route": "서천공주선",
+      "branch": "부여지사",
+      "section": "~",
+      "startKm": 0,
+      "endKm": 61.36
+    },
+    {
+      "year": 2012,
+      "route": "화성오산선",
+      "branch": "수원지사",
+      "section": "~",
+      "startKm": 0,
+      "endKm": 2.55
+    },
+    {
+      "year": 2012,
+      "route": "호남선의지선",
+      "branch": "논산지사",
+      "section": "논산JCT~논산JCT",
+      "startKm": 0,
+      "endKm": 34.38
+    },
+    {
+      "year": 2012,
+      "route": "호남선의지선",
+      "branch": "대전지사",
+      "section": "~회덕JCT",
+      "startKm": 34.38,
+      "endKm": 53.97
+    },
+    {
+      "year": 2012,
+      "route": "대전남부순환선",
+      "branch": "대전지사",
+      "section": "서대전JCT~서대전IC",
+      "startKm": 0,
+      "endKm": 1.1
+    },
+    {
+      "year": 2012,
+      "route": "봉담동탄선",
+      "branch": "수원지사",
+      "section": "~",
+      "startKm": 0,
+      "endKm": 13.54
+    },
+    {
+      "year": 2012,
+      "route": "중부내륙지선",
+      "branch": "창녕도로관리소",
+      "section": "~옥포jct",
+      "startKm": 0,
+      "endKm": 15.56
+    },
+    {
+      "year": 2012,
+      "route": "중부내륙지선",
+      "branch": "고령지사",
+      "section": "~",
+      "startKm": 15.56,
+      "endKm": 16.9
+    },
+    {
+      "year": 2012,
+      "route": "중부내륙지선",
+      "branch": "군위지사",
+      "section": "화원옥포IC 회차로~",
+      "startKm": 16.86,
+      "endKm": 30
+    },
+    {
+      "year": 2012,
+      "route": "중앙선의 지선",
+      "branch": "양산지사",
+      "section": "대동JCT~양산JCT",
+      "startKm": 0,
+      "endKm": 8.2
+    },
+    {
+      "year": 2011,
+      "route": "경부선",
+      "branch": "양산지사",
+      "section": "부산~서울산IC",
+      "startKm": 0,
+      "endKm": 38.5
+    },
+    {
+      "year": 2011,
+      "route": "경부선",
+      "branch": "울산지사",
+      "section": "서울산IC~경주IC",
+      "startKm": 38.48,
+      "endKm": 67.85
+    },
+    {
+      "year": 2011,
+      "route": "경부선",
+      "branch": "대구지사",
+      "section": "경주IC~금호JCT",
+      "startKm": 67.85,
+      "endKm": 140.1
+    },
+    {
+      "year": 2011,
+      "route": "경부선",
+      "branch": "구미지사",
+      "section": "금호JCT~추풍령IC",
+      "startKm": 140.1,
+      "endKm": 213.01
+    },
+    {
+      "year": 2011,
+      "route": "경부선",
+      "branch": "영동지사",
+      "section": "추풍령IC~비룡JCT",
+      "startKm": 213.01,
+      "endKm": 267.8
+    },
+    {
+      "year": 2011,
+      "route": "경부선",
+      "branch": "대전지사",
+      "section": "비룡JCT~청주IC",
+      "startKm": 267.8,
+      "endKm": 304.94
+    },
+    {
+      "year": 2011,
+      "route": "경부선",
+      "branch": "천안지사",
+      "section": "청주IC~안성IC",
+      "startKm": 304.94,
+      "endKm": 360.44
+    },
+    {
+      "year": 2011,
+      "route": "경부선",
+      "branch": "수원지사",
+      "section": "안성IC~양재IC",
+      "startKm": 360.44,
+      "endKm": 416.05
+    },
+    {
+      "year": 2011,
+      "route": "남해선(순천부산)",
+      "branch": "순천지사",
+      "section": "서순천IC~섬진강교",
+      "startKm": 0,
+      "endKm": 32.02
+    },
+    {
+      "year": 2011,
+      "route": "남해선(순천부산)",
+      "branch": "진주지사",
+      "section": "섬진강교~진주지사",
+      "startKm": 27.64,
+      "endKm": 104.52
+    },
+    {
+      "year": 2011,
+      "route": "남해선(순천부산)",
+      "branch": "창원지사",
+      "section": "함안IC~냉정JCT",
+      "startKm": 104.52,
+      "endKm": 147.17
+    },
+    {
+      "year": 2011,
+      "route": "남해선(순천부산)",
+      "branch": "양산지사",
+      "section": "냉정JCT~부산",
+      "startKm": 147.26,
+      "endKm": 167.52
+    },
+    {
+      "year": 2011,
+      "route": "88올림픽선",
+      "branch": "광주지사",
+      "section": "고서JCT~담양IC",
+      "startKm": 0,
+      "endKm": 6.1
+    },
+    {
+      "year": 2011,
+      "route": "88올림픽선",
+      "branch": "남원도로관리소",
+      "section": "담양IC~함양IC",
+      "startKm": 6.1,
+      "endKm": 94.53
+    },
+    {
+      "year": 2011,
+      "route": "무안광주선",
+      "branch": "함평지사",
+      "section": "무안공항IC~문평IC",
+      "startKm": 0,
+      "endKm": 21.11
+    },
+    {
+      "year": 2011,
+      "route": "무안광주선",
+      "branch": "광주지사",
+      "section": "문평IC~운수IC",
+      "startKm": 21.11,
+      "endKm": 41.35
+    },
+    {
+      "year": 2011,
+      "route": "고창담양선",
+      "branch": "담양지사",
+      "section": "고장JCT~대덕JCT",
+      "startKm": 0,
+      "endKm": 42.5
+    },
+    {
+      "year": 2011,
+      "route": "서해안선",
+      "branch": "함평지사",
+      "section": "목포IC~영광IC",
+      "startKm": 0,
+      "endKm": 58.48
+    },
+    {
+      "year": 2011,
+      "route": "서해안선",
+      "branch": "부안지사",
+      "section": "영광IC~동군산IC",
+      "startKm": 58.48,
+      "endKm": 138.15
+    },
+    {
+      "year": 2011,
+      "route": "서해안선",
+      "branch": "부여지사",
+      "section": "동군산IC~동서천JCT",
+      "startKm": 138.15,
+      "endKm": 152.01
+    },
+    {
+      "year": 2011,
+      "route": "서해안선",
+      "branch": "보령도로관리소",
+      "section": "동서천JCT~홍성IC",
+      "startKm": 152.01,
+      "endKm": 224.12
+    },
+    {
+      "year": 2011,
+      "route": "서해안선",
+      "branch": "당진지사",
+      "section": "홍성IC~서평택IC",
+      "startKm": 224.12,
+      "endKm": 284.7
+    },
+    {
+      "year": 2011,
+      "route": "서해안선",
+      "branch": "화성지사",
+      "section": "~안산JCT",
+      "startKm": 284.7,
+      "endKm": 326.2
+    },
+    {
+      "year": 2011,
+      "route": "서해안선",
+      "branch": "시흥지사",
+      "section": "안산JCT~서울",
+      "startKm": 326.2,
+      "endKm": 340.81
+    },
+    {
+      "year": 2011,
+      "route": "울산선",
+      "branch": "울산지사",
+      "section": "언양JCT~울산",
+      "startKm": 0,
+      "endKm": 14.3
+    },
+    {
+      "year": 2011,
+      "route": "평택화성선",
+      "branch": "화성지사",
+      "section": "평택화성선~평택화성선",
+      "startKm": 2.58,
+      "endKm": 2.58
+    },
+    {
+      "year": 2011,
+      "route": "익산장수선",
+      "branch": "진안지사",
+      "section": "익산JCT~장수IC",
+      "startKm": 0,
+      "endKm": 58.93
+    },
+    {
+      "year": 2011,
+      "route": "익산장수선",
+      "branch": "무주지사",
+      "section": "장수IC~장수JCT",
+      "startKm": 58.93,
+      "endKm": 60.98
+    },
+    {
+      "year": 2011,
+      "route": "대구포항선",
+      "branch": "영천지사",
+      "section": "팔공산IC~포항IC",
+      "startKm": 0,
+      "endKm": 69.37
+    },
+    {
+      "year": 2011,
+      "route": "논산천안선/호남선",
+      "branch": "순천지사",
+      "section": "서순천IC~곡성IC",
+      "startKm": 0,
+      "endKm": 41.14
+    },
+    {
+      "year": 2011,
+      "route": "논산천안선/호남선",
+      "branch": "담양지사",
+      "section": "곡성IC~창평IC",
+      "startKm": 41.14,
+      "endKm": 63.73
+    },
+    {
+      "year": 2011,
+      "route": "논산천안선/호남선",
+      "branch": "광주지사",
+      "section": "창평IC~백양사IC",
+      "startKm": 63.73,
+      "endKm": 111.4
+    },
+    {
+      "year": 2011,
+      "route": "논산천안선/호남선",
+      "branch": "전주지사",
+      "section": "~익산IC",
+      "startKm": 106.17,
+      "endKm": 183.94
+    },
+    {
+      "year": 2011,
+      "route": "논산천안선/호남선",
+      "branch": "논산지사",
+      "section": "익산IC~논산JCT",
+      "startKm": 183.94,
+      "endKm": 194.22
+    },
+    {
+      "year": 2011,
+      "route": "순천완주선",
+      "branch": "구례지사",
+      "section": "동순천~임실",
+      "startKm": 0,
+      "endKm": 85.83
+    },
+    {
+      "year": 2011,
+      "route": "순천완주선",
+      "branch": "진안지사",
+      "section": "임실~",
+      "startKm": 85.28,
+      "endKm": 118.33
+    },
+    {
+      "year": 2011,
+      "route": "청주상주선",
+      "branch": "보은지사",
+      "section": "청주JCT~낙동JCT",
+      "startKm": 0,
+      "endKm": 79.42
+    },
+    {
+      "year": 2011,
+      "route": "당진대전선",
+      "branch": "당진지사",
+      "section": "~고덕IC",
+      "startKm": 0,
+      "endKm": 12.98
+    },
+    {
+      "year": 2011,
+      "route": "당진대전선",
+      "branch": "공주지사",
+      "section": "고덕IC~유성JCT",
+      "startKm": 12.98,
+      "endKm": 91.58
+    },
+    {
+      "year": 2011,
+      "route": "중부선/통영대전선",
+      "branch": "고성도로관리소",
+      "section": "통영~진주JCT",
+      "startKm": 0,
+      "endKm": 47.2
+    },
+    {
+      "year": 2011,
+      "route": "중부선/통영대전선",
+      "branch": "산청지사",
+      "section": "진주JCT~서상IC",
+      "startKm": 47.2,
+      "endKm": 125.8
+    },
+    {
+      "year": 2011,
+      "route": "중부선/통영대전선",
+      "branch": "무주지사",
+      "section": "서상IC~산내JCT",
+      "startKm": 125.8,
+      "endKm": 207.73
+    },
+    {
+      "year": 2011,
+      "route": "중부선/통영대전선",
+      "branch": "대전지사",
+      "section": "비룡JCT~비룡JCT",
+      "startKm": 215.25,
+      "endKm": 215.25
+    },
+    {
+      "year": 2011,
+      "route": "중부선/통영대전선",
+      "branch": "진천지사",
+      "section": "남이JCT~일죽IC",
+      "startKm": 247.36,
+      "endKm": 306.38
+    },
+    {
+      "year": 2011,
+      "route": "중부선/통영대전선",
+      "branch": "이천지사",
+      "section": "일죽IC~호법JCT",
+      "startKm": 306.38,
+      "endKm": 323.97
+    },
+    {
+      "year": 2011,
+      "route": "중부선/통영대전선",
+      "branch": "경안지사",
+      "section": "호법JCT~하남JCT",
+      "startKm": 323.97,
+      "endKm": 364.59
+    },
+    {
+      "year": 2011,
+      "route": "제2중부선",
+      "branch": "경안지사",
+      "section": "마장JCT~산곡JCT",
+      "startKm": 325.89,
+      "endKm": 356.97
+    },
+    {
+      "year": 2011,
+      "route": "평택제천선",
+      "branch": "화성지사",
+      "section": "평택JCT~남안성IC",
+      "startKm": 0,
+      "endKm": 35.89
+    },
+    {
+      "year": 2011,
+      "route": "평택제천선",
+      "branch": "진천지사",
+      "section": "남안성IC~음성8공구",
+      "startKm": 35.89,
+      "endKm": 57.89
+    },
+    {
+      "year": 2011,
+      "route": "중부내륙선",
+      "branch": "성주도로관리소",
+      "section": "현풍IC~김천JCT",
+      "startKm": 52.38,
+      "endKm": 114.37
+    },
+    {
+      "year": 2011,
+      "route": "중부내륙선",
+      "branch": "상주지사",
+      "section": "김천JCT~연풍IC",
+      "startKm": 114.37,
+      "endKm": 194.7
+    },
+    {
+      "year": 2011,
+      "route": "중부내륙선",
+      "branch": "충주지사",
+      "section": "연풍IC~북여주IC",
+      "startKm": 194.72,
+      "endKm": 283.2
+    },
+    {
+      "year": 2011,
+      "route": "영동선",
+      "branch": "화성지사",
+      "section": "~",
+      "startKm": 22.7,
+      "endKm": 22.7
+    },
+    {
+      "year": 2011,
+      "route": "영동선",
+      "branch": "군포지사",
+      "section": "서창JCT~신갈JCT",
+      "startKm": 0,
+      "endKm": 41.79
+    },
+    {
+      "year": 2011,
+      "route": "영동선",
+      "branch": "이천지사",
+      "section": "신갈JCT~여주JCT",
+      "startKm": 41.79,
+      "endKm": 88.1
+    },
+    {
+      "year": 2011,
+      "route": "영동선",
+      "branch": "원주지사",
+      "section": "원주~둔내IC",
+      "startKm": 88.1,
+      "endKm": 162.27
+    },
+    {
+      "year": 2011,
+      "route": "영동선",
+      "branch": "대관령지사",
+      "section": "둔내IC~강릉JCT",
+      "startKm": 162.27,
+      "endKm": 234.4
+    },
+    {
+      "year": 2011,
+      "route": "중앙선",
+      "branch": "양산지사",
+      "section": "부산~대동JCT",
+      "startKm": 0,
+      "endKm": 10.12
+    },
+    {
+      "year": 2011,
+      "route": "중앙선",
+      "branch": "군위지사",
+      "section": "~남안동IC",
+      "startKm": 166.41,
+      "endKm": 179.18
+    },
+    {
+      "year": 2011,
+      "route": "중앙선",
+      "branch": "영주도로관리소",
+      "section": "남안동IC~단양IC",
+      "startKm": 179.18,
+      "endKm": 246.9
+    },
+    {
+      "year": 2011,
+      "route": "중앙선",
+      "branch": "제천도로관리소",
+      "section": "단양IC~남원주IC",
+      "startKm": 246.9,
+      "endKm": 313.48
+    },
+    {
+      "year": 2011,
+      "route": "중앙선",
+      "branch": "홍천지사",
+      "section": "남원주IC~춘천IC",
+      "startKm": 311.58,
+      "endKm": 387.17
+    },
+    {
+      "year": 2011,
+      "route": "서울양양",
+      "branch": "춘천지사",
+      "section": "시점~종점",
+      "startKm": 0,
+      "endKm": 78.5
+    },
+    {
+      "year": 2011,
+      "route": "동해선",
+      "branch": "강릉지사",
+      "section": "동해IC~하조대",
+      "startKm": 0,
+      "endKm": 76.01
+    },
+    {
+      "year": 2011,
+      "route": "부산울산선",
+      "branch": "울산지사",
+      "section": "기장IC~울산",
+      "startKm": 0,
+      "endKm": 47.2
+    },
+    {
+      "year": 2011,
+      "route": "서울외곽순환선",
+      "branch": "인천지사",
+      "section": "일산IC~시흥IC",
+      "startKm": 69.82,
+      "endKm": 94.62
+    },
+    {
+      "year": 2011,
+      "route": "서울외곽순환선",
+      "branch": "시흥지사",
+      "section": "시흥IC~평촌IC",
+      "startKm": 94.62,
+      "endKm": 114.52
+    },
+    {
+      "year": 2011,
+      "route": "서울외곽순환선",
+      "branch": "동서울지사",
+      "section": "판교JCT~판교JCT",
+      "startKm": 0,
+      "endKm": 128.02
+    },
+    {
+      "year": 2011,
+      "route": "남해제1지선",
+      "branch": "창원지사",
+      "section": "산인JCT~창원",
+      "startKm": 0,
+      "endKm": 17.88
+    },
+    {
+      "year": 2011,
+      "route": "남해제2지선",
+      "branch": "창원지사",
+      "section": "냉정JCT~서부산",
+      "startKm": 0,
+      "endKm": 20.6
+    },
+    {
+      "year": 2011,
+      "route": "제2경인선",
+      "branch": "군포지사",
+      "section": "인천~서창JCT",
+      "startKm": 0,
+      "endKm": 9.83
+    },
+    {
+      "year": 2011,
+      "route": "제2경인선",
+      "branch": "시흥지사",
+      "section": "서창JCT~안양",
+      "startKm": 9.83,
+      "endKm": 26.68
+    },
+    {
+      "year": 2011,
+      "route": "경인선",
+      "branch": "인천지사",
+      "section": "인천~서울",
+      "startKm": 0,
+      "endKm": 23.89
+    },
+    {
+      "year": 2011,
+      "route": "서천공주선",
+      "branch": "부여지사",
+      "section": "~",
+      "startKm": 0,
+      "endKm": 61.36
+    },
+    {
+      "year": 2011,
+      "route": "화성오산선",
+      "branch": "수원지사",
+      "section": "~",
+      "startKm": 0,
+      "endKm": 2.55
+    },
+    {
+      "year": 2011,
+      "route": "호남선의지선",
+      "branch": "논산지사",
+      "section": "논산JCT~회덕JCT",
+      "startKm": 0,
+      "endKm": 53.97
+    },
+    {
+      "year": 2011,
+      "route": "대전남부순환선",
+      "branch": "논산지사",
+      "section": "서대전JCT~서대전IC",
+      "startKm": 0,
+      "endKm": 1.1
+    },
+    {
+      "year": 2011,
+      "route": "대전남부순환선",
+      "branch": "영동지사",
+      "section": "~산내JCT",
+      "startKm": 9.36,
+      "endKm": 13.28
+    },
+    {
+      "year": 2011,
+      "route": "봉담동탄선",
+      "branch": "수원지사",
+      "section": "~",
+      "startKm": 0,
+      "endKm": 17.8
+    },
+    {
+      "year": 2011,
+      "route": "중부내륙지선",
+      "branch": "창녕도로관리소",
+      "section": "현풍IC~옥포JCT",
+      "startKm": 0,
+      "endKm": 15.71
+    },
+    {
+      "year": 2011,
+      "route": "중부내륙지선",
+      "branch": "군위지사",
+      "section": "옥포JCT~금호JCT",
+      "startKm": 15.71,
+      "endKm": 30
+    },
+    {
+      "year": 2011,
+      "route": "중앙선의 지선",
+      "branch": "양산지사",
+      "section": "대동JCT~양산JCT",
+      "startKm": 0,
+      "endKm": 8.2
+    },
+    {
+      "year": 2010,
+      "route": "경부선",
+      "branch": "양산지사",
+      "section": "부산~서울산IC",
+      "startKm": 0,
+      "endKm": 38.5
+    },
+    {
+      "year": 2010,
+      "route": "경부선",
+      "branch": "울산지사",
+      "section": "서울산IC~경주IC",
+      "startKm": 38.48,
+      "endKm": 67.85
+    },
+    {
+      "year": 2010,
+      "route": "경부선",
+      "branch": "대구지사",
+      "section": "경주IC~금호JCT",
+      "startKm": 67.85,
+      "endKm": 140.1
+    },
+    {
+      "year": 2010,
+      "route": "경부선",
+      "branch": "구미지사",
+      "section": "금호JCT~추풍령IC",
+      "startKm": 140.1,
+      "endKm": 213.01
+    },
+    {
+      "year": 2010,
+      "route": "경부선",
+      "branch": "영동지사",
+      "section": "추풍령IC~비룡JCT",
+      "startKm": 213.01,
+      "endKm": 267.8
+    },
+    {
+      "year": 2010,
+      "route": "경부선",
+      "branch": "대전지사",
+      "section": "비룡JCT~청주IC",
+      "startKm": 267.8,
+      "endKm": 304.94
+    },
+    {
+      "year": 2010,
+      "route": "경부선",
+      "branch": "천안지사",
+      "section": "청주IC~안성IC",
+      "startKm": 304.94,
+      "endKm": 360.44
+    },
+    {
+      "year": 2010,
+      "route": "경부선",
+      "branch": "수원지사",
+      "section": "안성IC~양재IC",
+      "startKm": 360.41,
+      "endKm": 416.05
+    },
+    {
+      "year": 2010,
+      "route": "남해선(순천부산)",
+      "branch": "순천지사",
+      "section": "서순천IC~심진강교",
+      "startKm": 0,
+      "endKm": 32.02
+    },
+    {
+      "year": 2010,
+      "route": "남해선(순천부산)",
+      "branch": "진주지사",
+      "section": "섬진강교~함안IC",
+      "startKm": 32.02,
+      "endKm": 106.78
+    },
+    {
+      "year": 2010,
+      "route": "남해선(순천부산)",
+      "branch": "창원지사",
+      "section": "함안IC~냉정JCT",
+      "startKm": 106.78,
+      "endKm": 148.41
+    },
+    {
+      "year": 2010,
+      "route": "남해선(순천부산)",
+      "branch": "양산지사",
+      "section": "냉정JCT~부산",
+      "startKm": 147.26,
+      "endKm": 167.52
+    },
+    {
+      "year": 2010,
+      "route": "88올림픽선",
+      "branch": "광주지사",
+      "section": "고서JCT~담양IC",
+      "startKm": 0,
+      "endKm": 6.1
+    },
+    {
+      "year": 2010,
+      "route": "88올림픽선",
+      "branch": "남원도로관리소",
+      "section": "담양IC~함양IC",
+      "startKm": 5.83,
+      "endKm": 94.53
+    },
+    {
+      "year": 2010,
+      "route": "88올림픽선",
+      "branch": "고령지사",
+      "section": "함양IC~옥포JCT",
+      "startKm": 94.53,
+      "endKm": 181.83
+    },
+    {
+      "year": 2010,
+      "route": "무안광주선",
+      "branch": "함평지사",
+      "section": "무안공항IC~문평IC",
+      "startKm": 0,
+      "endKm": 21.11
+    },
+    {
+      "year": 2010,
+      "route": "무안광주선",
+      "branch": "광주지사",
+      "section": "문평IC~운수IC",
+      "startKm": 21.11,
+      "endKm": 41.35
+    },
+    {
+      "year": 2010,
+      "route": "고창담양선",
+      "branch": "담양지사",
+      "section": "고장JCT~대덕JCT",
+      "startKm": 0,
+      "endKm": 42.5
+    },
+    {
+      "year": 2010,
+      "route": "서해안선",
+      "branch": "함평지사",
+      "section": "목포IC~영광IC",
+      "startKm": 0,
+      "endKm": 58.48
+    },
+    {
+      "year": 2010,
+      "route": "서해안선",
+      "branch": "부안지사",
+      "section": "영광IC~동군산IC",
+      "startKm": 58.48,
+      "endKm": 138.15
+    },
+    {
+      "year": 2010,
+      "route": "서해안선",
+      "branch": "부여지사",
+      "section": "동군산IC~동서천JCT",
+      "startKm": 138.15,
+      "endKm": 152.01
+    },
+    {
+      "year": 2010,
+      "route": "서해안선",
+      "branch": "보령도로관리소",
+      "section": "동서천JCT~홍성IC",
+      "startKm": 152.01,
+      "endKm": 224.12
+    },
+    {
+      "year": 2010,
+      "route": "서해안선",
+      "branch": "당진지사",
+      "section": "홍성IC~서평택IC",
+      "startKm": 224.12,
+      "endKm": 284.7
+    },
+    {
+      "year": 2010,
+      "route": "서해안선",
+      "branch": "화성지사",
+      "section": "~안산JCT",
+      "startKm": 284.7,
+      "endKm": 326.2
+    },
+    {
+      "year": 2010,
+      "route": "서해안선",
+      "branch": "시흥지사",
+      "section": "안산JCT~서울",
+      "startKm": 326.2,
+      "endKm": 340.81
+    },
+    {
+      "year": 2010,
+      "route": "울산선",
+      "branch": "울산지사",
+      "section": "언양JCT~울산",
+      "startKm": 0,
+      "endKm": 14.3
+    },
+    {
+      "year": 2010,
+      "route": "평택화성선",
+      "branch": "화성지사",
+      "section": "평택화성선~평택화성선",
+      "startKm": 2.58,
+      "endKm": 2.58
+    },
+    {
+      "year": 2010,
+      "route": "익산장수선",
+      "branch": "진안지사",
+      "section": "익산JCT~장수IC",
+      "startKm": 0,
+      "endKm": 58.93
+    },
+    {
+      "year": 2010,
+      "route": "익산장수선",
+      "branch": "무주지사",
+      "section": "장수IC~장수JCT",
+      "startKm": 58.93,
+      "endKm": 60.98
+    },
+    {
+      "year": 2010,
+      "route": "대구포항선",
+      "branch": "영천지사",
+      "section": "팔공산IC~포항IC",
+      "startKm": 0,
+      "endKm": 69.37
+    },
+    {
+      "year": 2010,
+      "route": "논산천안선/호남선",
+      "branch": "순천지사",
+      "section": "서순천IC~곡성IC",
+      "startKm": 0,
+      "endKm": 41.14
+    },
+    {
+      "year": 2010,
+      "route": "논산천안선/호남선",
+      "branch": "담양지사",
+      "section": "곡성IC~창평IC",
+      "startKm": 41.14,
+      "endKm": 63.73
+    },
+    {
+      "year": 2010,
+      "route": "논산천안선/호남선",
+      "branch": "광주지사",
+      "section": "창평IC~백양사IC",
+      "startKm": 63.73,
+      "endKm": 111.42
+    },
+    {
+      "year": 2010,
+      "route": "논산천안선/호남선",
+      "branch": "전주지사",
+      "section": "~익산IC",
+      "startKm": 106.17,
+      "endKm": 183.94
+    },
+    {
+      "year": 2010,
+      "route": "논산천안선/호남선",
+      "branch": "논산지사",
+      "section": "익산IC~논산JCT",
+      "startKm": 183.94,
+      "endKm": 194.22
+    },
+    {
+      "year": 2010,
+      "route": "순천완주선",
+      "branch": "구례지사",
+      "section": "동순천~임실",
+      "startKm": 0,
+      "endKm": 85.83
+    },
+    {
+      "year": 2010,
+      "route": "순천완주선",
+      "branch": "진안지사",
+      "section": "~",
+      "startKm": 118.33,
+      "endKm": 116.47
+    },
+    {
+      "year": 2010,
+      "route": "청주상주선",
+      "branch": "보은지사",
+      "section": "청주JCT~낙동JCT",
+      "startKm": 0,
+      "endKm": 79.42
+    },
+    {
+      "year": 2010,
+      "route": "당진대전선",
+      "branch": "당진지사",
+      "section": "~고덕IC",
+      "startKm": 0,
+      "endKm": 12.98
+    },
+    {
+      "year": 2010,
+      "route": "당진대전선",
+      "branch": "공주지사",
+      "section": "고덕IC~유성JCT",
+      "startKm": 12.98,
+      "endKm": 91.58
+    },
+    {
+      "year": 2010,
+      "route": "중부선/통영대전선",
+      "branch": "고성도로관리소",
+      "section": "통영~진주JCT",
+      "startKm": 0,
+      "endKm": 47.2
+    },
+    {
+      "year": 2010,
+      "route": "중부선/통영대전선",
+      "branch": "산청지사",
+      "section": "진주JCT~서상IC",
+      "startKm": 47.2,
+      "endKm": 125.8
+    },
+    {
+      "year": 2010,
+      "route": "중부선/통영대전선",
+      "branch": "무주지사",
+      "section": "서상IC~산내JCT",
+      "startKm": 125.8,
+      "endKm": 207.73
+    },
+    {
+      "year": 2010,
+      "route": "중부선/통영대전선",
+      "branch": "대전지사",
+      "section": "산내JCT~비룡JCT",
+      "startKm": 207.73,
+      "endKm": 215.25
+    },
+    {
+      "year": 2010,
+      "route": "중부선/통영대전선",
+      "branch": "진천지사",
+      "section": "남이JCT~일죽IC",
+      "startKm": 247.36,
+      "endKm": 306.38
+    },
+    {
+      "year": 2010,
+      "route": "중부선/통영대전선",
+      "branch": "이천지사",
+      "section": "일죽IC~호법JCT",
+      "startKm": 306.38,
+      "endKm": 323.97
+    },
+    {
+      "year": 2010,
+      "route": "중부선/통영대전선",
+      "branch": "경안지사",
+      "section": "호법JCT~하남JCT",
+      "startKm": 323.97,
+      "endKm": 364.59
+    },
+    {
+      "year": 2010,
+      "route": "제2중부선",
+      "branch": "경안지사",
+      "section": "마장JCT~산곡JCT",
+      "startKm": 325.89,
+      "endKm": 356.97
+    },
+    {
+      "year": 2010,
+      "route": "평택제천선",
+      "branch": "화성지사",
+      "section": "평택JCT~남안성IC",
+      "startKm": 0,
+      "endKm": 35.89
+    },
+    {
+      "year": 2010,
+      "route": "평택제천선",
+      "branch": "진천지사",
+      "section": "남안성IC~음성8공구",
+      "startKm": 35.89,
+      "endKm": 57.89
+    },
+    {
+      "year": 2010,
+      "route": "중부내륙선",
+      "branch": "창녕도로관리소",
+      "section": "내서JCT~현풍IC",
+      "startKm": 0,
+      "endKm": 52.38
+    },
+    {
+      "year": 2010,
+      "route": "중부내륙선",
+      "branch": "성주도로관리소",
+      "section": "현풍IC~김천JCT",
+      "startKm": 52.38,
+      "endKm": 114.37
+    },
+    {
+      "year": 2010,
+      "route": "중부내륙선",
+      "branch": "상주지사",
+      "section": "김천JCT~연풍IC",
+      "startKm": 114.37,
+      "endKm": 194.7
+    },
+    {
+      "year": 2010,
+      "route": "중부내륙선",
+      "branch": "충주지사",
+      "section": "연풍IC~북여주IC",
+      "startKm": 194.72,
+      "endKm": 283.2
+    },
+    {
+      "year": 2010,
+      "route": "영동선",
+      "branch": "화성지사",
+      "section": "~",
+      "startKm": 22.7,
+      "endKm": 22.7
+    },
+    {
+      "year": 2010,
+      "route": "영동선",
+      "branch": "군포지사",
+      "section": "~",
+      "startKm": 0,
+      "endKm": 36.89
+    },
+    {
+      "year": 2010,
+      "route": "영동선",
+      "branch": "이천지사",
+      "section": "신갈JCT~여주JCT",
+      "startKm": 41.79,
+      "endKm": 88.1
+    },
+    {
+      "year": 2010,
+      "route": "영동선",
+      "branch": "원주지사",
+      "section": "여주JCT~둔내IC",
+      "startKm": 88.1,
+      "endKm": 162.27
+    },
+    {
+      "year": 2010,
+      "route": "영동선",
+      "branch": "대관령지사",
+      "section": "둔내IC~강릉JCT",
+      "startKm": 162.27,
+      "endKm": 234.4
+    },
+    {
+      "year": 2010,
+      "route": "중앙선",
+      "branch": "양산지사",
+      "section": "부산~대동JCT",
+      "startKm": 0,
+      "endKm": 10.12
+    },
+    {
+      "year": 2010,
+      "route": "중앙선",
+      "branch": "군위지사",
+      "section": "금호JCT~남안동IC",
+      "startKm": 108.58,
+      "endKm": 179.18
+    },
+    {
+      "year": 2010,
+      "route": "중앙선",
+      "branch": "영주도로관리소",
+      "section": "남안동IC~단양IC",
+      "startKm": 179.18,
+      "endKm": 246.9
+    },
+    {
+      "year": 2010,
+      "route": "중앙선",
+      "branch": "제천도로관리소",
+      "section": "단양IC~남원주IC",
+      "startKm": 246.9,
+      "endKm": 313.48
+    },
+    {
+      "year": 2010,
+      "route": "중앙선",
+      "branch": "홍천지사",
+      "section": "남원주IC~춘천IC",
+      "startKm": 311.58,
+      "endKm": 387.17
+    },
+    {
+      "year": 2010,
+      "route": "서울양양",
+      "branch": "춘천지사",
+      "section": "시점~종점",
+      "startKm": 0,
+      "endKm": 78.5
+    },
+    {
+      "year": 2010,
+      "route": "동해선",
+      "branch": "강릉지사",
+      "section": "동해IC~하조대",
+      "startKm": 0,
+      "endKm": 76.01
+    },
+    {
+      "year": 2010,
+      "route": "부산울산선",
+      "branch": "울산지사",
+      "section": "기장IC~울산",
+      "startKm": 0,
+      "endKm": 47.2
+    },
+    {
+      "year": 2010,
+      "route": "서울외곽순환선",
+      "branch": "인천지사",
+      "section": "일산IC~시흥IC",
+      "startKm": 69.82,
+      "endKm": 94.62
+    },
+    {
+      "year": 2010,
+      "route": "서울외곽순환선",
+      "branch": "시흥지사",
+      "section": "시흥IC~평촌IC",
+      "startKm": 94.62,
+      "endKm": 114.52
+    },
+    {
+      "year": 2010,
+      "route": "서울외곽순환선",
+      "branch": "동서울지사",
+      "section": "판교JCT~판교JCT",
+      "startKm": 0,
+      "endKm": 128.02
+    },
+    {
+      "year": 2010,
+      "route": "남해제1지선",
+      "branch": "창원지사",
+      "section": "산인JCT~창원",
+      "startKm": 0,
+      "endKm": 17.88
+    },
+    {
+      "year": 2010,
+      "route": "남해제2지선",
+      "branch": "창원지사",
+      "section": "냉정JCT~서부산",
+      "startKm": 0,
+      "endKm": 20.6
+    },
+    {
+      "year": 2010,
+      "route": "제2경인선",
+      "branch": "군포지사",
+      "section": "인천~서창JCT",
+      "startKm": 0,
+      "endKm": 9.83
+    },
+    {
+      "year": 2010,
+      "route": "제2경인선",
+      "branch": "시흥지사",
+      "section": "서창JCT~안양",
+      "startKm": 9.83,
+      "endKm": 26.68
+    },
+    {
+      "year": 2010,
+      "route": "경인선",
+      "branch": "인천지사",
+      "section": "인천~서울",
+      "startKm": 0,
+      "endKm": 23.89
+    },
+    {
+      "year": 2010,
+      "route": "서천공주선",
+      "branch": "부여지사",
+      "section": "~",
+      "startKm": 0,
+      "endKm": 61.36
+    },
+    {
+      "year": 2010,
+      "route": "화성오산선",
+      "branch": "수원지사",
+      "section": "~",
+      "startKm": 0,
+      "endKm": 2.55
+    },
+    {
+      "year": 2010,
+      "route": "호남선의지선",
+      "branch": "논산지사",
+      "section": "논산JCT~회덕JCT",
+      "startKm": 0,
+      "endKm": 53.97
+    },
+    {
+      "year": 2010,
+      "route": "대전남부순환선",
+      "branch": "논산지사",
+      "section": "서대전JCT~서대전IC",
+      "startKm": 0,
+      "endKm": 1.1
+    },
+    {
+      "year": 2010,
+      "route": "대전남부순환선",
+      "branch": "대전지사",
+      "section": "서대전IC~",
+      "startKm": 1.1,
+      "endKm": 9.36
+    },
+    {
+      "year": 2010,
+      "route": "봉담동탄선",
+      "branch": "수원지사",
+      "section": "~",
+      "startKm": 0,
+      "endKm": 17.8
+    },
+    {
+      "year": 2010,
+      "route": "중부내륙지선",
+      "branch": "창녕도로관리소",
+      "section": "현풍IC~옥포JCT",
+      "startKm": 0,
+      "endKm": 15.71
+    },
+    {
+      "year": 2010,
+      "route": "중부내륙지선",
+      "branch": "군위지사",
+      "section": "옥포JCT~",
+      "startKm": 15.71,
+      "endKm": 30
+    },
+    {
+      "year": 2010,
+      "route": "중앙선의 지선",
+      "branch": "양산지사",
+      "section": "대동JCT~양산JCT",
+      "startKm": 0,
+      "endKm": 8.2
+    },
+    {
+      "year": 2009,
+      "route": "경부선",
+      "branch": "울산지사",
+      "section": "서울산IC~경주IC",
+      "startKm": 38.48,
+      "endKm": 67.85
+    },
+    {
+      "year": 2009,
+      "route": "경부선",
+      "branch": "대구지사",
+      "section": "경주IC~금호JCT",
+      "startKm": 67.85,
+      "endKm": 140.1
+    },
+    {
+      "year": 2009,
+      "route": "경부선",
+      "branch": "구미지사",
+      "section": "금호JCT~추풍령IC",
+      "startKm": 140.1,
+      "endKm": 213.01
+    },
+    {
+      "year": 2009,
+      "route": "경부선",
+      "branch": "영동지사",
+      "section": "추풍령IC~비룡JCT",
+      "startKm": 213.01,
+      "endKm": 267.8
+    },
+    {
+      "year": 2009,
+      "route": "경부선",
+      "branch": "천안지사",
+      "section": "청주IC~안성IC",
+      "startKm": 304.94,
+      "endKm": 360.44
+    },
+    {
+      "year": 2009,
+      "route": "경부선",
+      "branch": "수원지사",
+      "section": "안성IC~양재IC",
+      "startKm": 360.41,
+      "endKm": 416.05
+    },
+    {
+      "year": 2009,
+      "route": "남해선(순천부산)",
+      "branch": "순천지사",
+      "section": "서순천IC~섬진강교",
+      "startKm": 0,
+      "endKm": 32.02
+    },
+    {
+      "year": 2009,
+      "route": "남해선(순천부산)",
+      "branch": "진주지사",
+      "section": "섬진강교~함안IC",
+      "startKm": 32.02,
+      "endKm": 106.78
+    },
+    {
+      "year": 2009,
+      "route": "남해선(순천부산)",
+      "branch": "창원지사",
+      "section": "함안IC~냉정JCT",
+      "startKm": 106.78,
+      "endKm": 148.41
+    },
+    {
+      "year": 2009,
+      "route": "88올림픽선",
+      "branch": "광주지사",
+      "section": "고서JCT~담양IC",
+      "startKm": 0,
+      "endKm": 6.1
+    },
+    {
+      "year": 2009,
+      "route": "88올림픽선",
+      "branch": "남원도로관리소",
+      "section": "담양IC~함양IC",
+      "startKm": 6.1,
+      "endKm": 94.53
+    },
+    {
+      "year": 2009,
+      "route": "88올림픽선",
+      "branch": "고령지사",
+      "section": "함양IC~옥포JCT",
+      "startKm": 94.53,
+      "endKm": 181.83
+    },
+    {
+      "year": 2009,
+      "route": "무안광주선",
+      "branch": "함평지사",
+      "section": "무안공항IC~문평IC",
+      "startKm": 0,
+      "endKm": 21.11
+    },
+    {
+      "year": 2009,
+      "route": "무안광주선",
+      "branch": "광주지사",
+      "section": "문평IC~운수IC",
+      "startKm": 21.08,
+      "endKm": 41.35
+    },
+    {
+      "year": 2009,
+      "route": "고창담양선",
+      "branch": "담양지사",
+      "section": "고장JCT~대덕JCT",
+      "startKm": 0,
+      "endKm": 42.5
+    },
+    {
+      "year": 2009,
+      "route": "서해안선",
+      "branch": "함평지사",
+      "section": "목포IC~영광IC",
+      "startKm": 0,
+      "endKm": 58.48
+    },
+    {
+      "year": 2009,
+      "route": "서해안선",
+      "branch": "부안지사",
+      "section": "영광IC~동군산IC",
+      "startKm": 58.48,
+      "endKm": 138.15
+    },
+    {
+      "year": 2009,
+      "route": "서해안선",
+      "branch": "부여지사",
+      "section": "동군산IC~동서천JCT",
+      "startKm": 138.15,
+      "endKm": 152.01
+    },
+    {
+      "year": 2009,
+      "route": "서해안선",
+      "branch": "보령도로관리소",
+      "section": "동서천JCT~홍성IC",
+      "startKm": 152.01,
+      "endKm": 224.12
+    },
+    {
+      "year": 2009,
+      "route": "서해안선",
+      "branch": "당진지사",
+      "section": "~서평택IC",
+      "startKm": 224.12,
+      "endKm": 284.7
+    },
+    {
+      "year": 2009,
+      "route": "서해안선",
+      "branch": "화성지사",
+      "section": "서평택IC~안산JCT",
+      "startKm": 284.7,
+      "endKm": 326.2
+    },
+    {
+      "year": 2009,
+      "route": "울산선",
+      "branch": "울산지사",
+      "section": "언양JCT~울산",
+      "startKm": 0,
+      "endKm": 14.3
+    },
+    {
+      "year": 2009,
+      "route": "익산장수선",
+      "branch": "무주지사",
+      "section": "장수IC~장수JCT",
+      "startKm": 58.93,
+      "endKm": 60.98
+    },
+    {
+      "year": 2009,
+      "route": "대구포항선",
+      "branch": "영천지사",
+      "section": "도동IC~포항IC",
+      "startKm": 0,
+      "endKm": 69.37
+    },
+    {
+      "year": 2009,
+      "route": "논산천안선/호남선",
+      "branch": "순천지사",
+      "section": "서순천IC~곡성IC",
+      "startKm": 0,
+      "endKm": 41.14
+    },
+    {
+      "year": 2009,
+      "route": "논산천안선/호남선",
+      "branch": "담양지사",
+      "section": "곡성IC~창평IC",
+      "startKm": 41.14,
+      "endKm": 63.73
+    },
+    {
+      "year": 2009,
+      "route": "논산천안선/호남선",
+      "branch": "광주지사",
+      "section": "창평IC~백양사IC",
+      "startKm": 63.73,
+      "endKm": 111.42
+    },
+    {
+      "year": 2009,
+      "route": "논산천안선/호남선",
+      "branch": "전주지사",
+      "section": "백양사IC~익산IC",
+      "startKm": 111.42,
+      "endKm": 183.94
+    },
+    {
+      "year": 2009,
+      "route": "논산천안선/호남선",
+      "branch": "논산지사",
+      "section": "익산IC~논산JCT",
+      "startKm": 183.94,
+      "endKm": 194.22
+    },
+    {
+      "year": 2009,
+      "route": "청주상주선",
+      "branch": "보은지사",
+      "section": "청주JCT~낙동JCT",
+      "startKm": 0,
+      "endKm": 79.42
+    },
+    {
+      "year": 2009,
+      "route": "당진대전선",
+      "branch": "당진지사",
+      "section": "당진시점~고덕IC",
+      "startKm": 0,
+      "endKm": 12.98
+    },
+    {
+      "year": 2009,
+      "route": "당진대전선",
+      "branch": "공주지사",
+      "section": "고덕IC~유성JCT",
+      "startKm": 12.98,
+      "endKm": 91.58
+    },
+    {
+      "year": 2009,
+      "route": "중부선/통영대전선",
+      "branch": "고성도로관리소",
+      "section": "통영~진주JCT",
+      "startKm": 0,
+      "endKm": 47.2
+    },
+    {
+      "year": 2009,
+      "route": "중부선/통영대전선",
+      "branch": "산청지사",
+      "section": "진주JCT~서상IC",
+      "startKm": 47.2,
+      "endKm": 125.8
+    },
+    {
+      "year": 2009,
+      "route": "중부선/통영대전선",
+      "branch": "무주지사",
+      "section": "서상IC~산내JCT",
+      "startKm": 125.8,
+      "endKm": 207.73
+    },
+    {
+      "year": 2009,
+      "route": "중부선/통영대전선",
+      "branch": "진천지사",
+      "section": "남이JCT~일죽IC",
+      "startKm": 247.36,
+      "endKm": 306.38
+    },
+    {
+      "year": 2009,
+      "route": "중부선/통영대전선",
+      "branch": "이천지사",
+      "section": "일죽IC~호법JCT",
+      "startKm": 306.38,
+      "endKm": 323.97
+    },
+    {
+      "year": 2009,
+      "route": "중부선/통영대전선",
+      "branch": "경안지사",
+      "section": "호법JCT~하남JCT",
+      "startKm": 323.97,
+      "endKm": 364.59
+    },
+    {
+      "year": 2009,
+      "route": "제2중부선",
+      "branch": "경안지사",
+      "section": "마장JCT~산곡JCT",
+      "startKm": 325.89,
+      "endKm": 356.97
+    },
+    {
+      "year": 2009,
+      "route": "평택제천선",
+      "branch": "화성지사",
+      "section": "서평택IC~남안성IC",
+      "startKm": 0,
+      "endKm": 35.89
+    },
+    {
+      "year": 2009,
+      "route": "평택제천선",
+      "branch": "진천지사",
+      "section": "남안성IC~음성8공구",
+      "startKm": 35.89,
+      "endKm": 57.89
+    },
+    {
+      "year": 2009,
+      "route": "중부내륙선",
+      "branch": "창녕도로관리소",
+      "section": "내서JCT~현풍IC",
+      "startKm": 0,
+      "endKm": 52.38
+    },
+    {
+      "year": 2009,
+      "route": "중부내륙선",
+      "branch": "성주도로관리소",
+      "section": "현풍IC~김천JCT",
+      "startKm": 52.38,
+      "endKm": 114.37
+    },
+    {
+      "year": 2009,
+      "route": "중부내륙선",
+      "branch": "상주지사",
+      "section": "김천JCT~연풍IC",
+      "startKm": 114.37,
+      "endKm": 194.7
+    },
+    {
+      "year": 2009,
+      "route": "중부내륙선",
+      "branch": "충주지사",
+      "section": "연풍IC~",
+      "startKm": 194.72,
+      "endKm": 275.96
+    },
+    {
+      "year": 2009,
+      "route": "영동선",
+      "branch": "화성지사",
+      "section": "~",
+      "startKm": 22.7,
+      "endKm": 22.7
+    },
+    {
+      "year": 2009,
+      "route": "영동선",
+      "branch": "이천지사",
+      "section": "신갈JCT~여주JCT",
+      "startKm": 41.79,
+      "endKm": 88.1
+    },
+    {
+      "year": 2009,
+      "route": "영동선",
+      "branch": "원주지사",
+      "section": "여주JCT~둔내IC",
+      "startKm": 88.1,
+      "endKm": 162.27
+    },
+    {
+      "year": 2009,
+      "route": "영동선",
+      "branch": "대관령지사",
+      "section": "둔내IC~강릉JCT",
+      "startKm": 162.27,
+      "endKm": 234.4
+    },
+    {
+      "year": 2009,
+      "route": "중앙선",
+      "branch": "군위지사",
+      "section": "금호JCT~남안동IC",
+      "startKm": 108.58,
+      "endKm": 179.18
+    },
+    {
+      "year": 2009,
+      "route": "중앙선",
+      "branch": "영주도로관리소",
+      "section": "남안동IC~단양IC",
+      "startKm": 179.18,
+      "endKm": 246.9
+    },
+    {
+      "year": 2009,
+      "route": "중앙선",
+      "branch": "제천도로관리소",
+      "section": "단양IC~남원주IC",
+      "startKm": 246.9,
+      "endKm": 313.48
+    },
+    {
+      "year": 2009,
+      "route": "중앙선",
+      "branch": "홍천지사",
+      "section": "남원주IC~춘천IC",
+      "startKm": 311.58,
+      "endKm": 387.17
+    },
+    {
+      "year": 2009,
+      "route": "서울양양",
+      "branch": "춘천지사",
+      "section": "시점~종점",
+      "startKm": 0,
+      "endKm": 78.5
+    },
+    {
+      "year": 2009,
+      "route": "동해선",
+      "branch": "강릉지사",
+      "section": "동해IC~하조대",
+      "startKm": 0,
+      "endKm": 76.01
+    },
+    {
+      "year": 2009,
+      "route": "부산울산선",
+      "branch": "울산지사",
+      "section": "기장IC~울산",
+      "startKm": 0,
+      "endKm": 47.2
+    },
+    {
+      "year": 2009,
+      "route": "서울외곽순환선",
+      "branch": "인천지사",
+      "section": "일산IC~시흥IC",
+      "startKm": 69.82,
+      "endKm": 94.62
+    },
+    {
+      "year": 2009,
+      "route": "서울외곽순환선",
+      "branch": "동서울지사",
+      "section": "판교시점~판교종점",
+      "startKm": 0,
+      "endKm": 128.02
+    },
+    {
+      "year": 2009,
+      "route": "남해제1지선",
+      "branch": "창원지사",
+      "section": "산인JCT~창원",
+      "startKm": 0,
+      "endKm": 17.88
+    },
+    {
+      "year": 2009,
+      "route": "남해제2지선",
+      "branch": "창원지사",
+      "section": "냉정JCT~서부산",
+      "startKm": 0,
+      "endKm": 20.6
+    },
+    {
+      "year": 2009,
+      "route": "제2경인선",
+      "branch": "군포지사",
+      "section": "인천~서창JCT",
+      "startKm": 0,
+      "endKm": 9.83
+    },
+    {
+      "year": 2009,
+      "route": "경인선",
+      "branch": "인천지사",
+      "section": "인천~서울",
+      "startKm": 0,
+      "endKm": 23.89
+    },
+    {
+      "year": 2009,
+      "route": "서천공주선",
+      "branch": "부여지사",
+      "section": "~",
+      "startKm": 0,
+      "endKm": 61.36
+    },
+    {
+      "year": 2009,
+      "route": "화성오산선",
+      "branch": "수원지사",
+      "section": "~",
+      "startKm": 0,
+      "endKm": 2.55
+    },
+    {
+      "year": 2009,
+      "route": "호남선의지선",
+      "branch": "논산지사",
+      "section": "논산JCT~회덕JCT",
+      "startKm": 0,
+      "endKm": 53.97
+    },
+    {
+      "year": 2009,
+      "route": "대전남부순환선",
+      "branch": "논산지사",
+      "section": "서대전JCT~서대전IC",
+      "startKm": 0,
+      "endKm": 1.1
+    },
+    {
+      "year": 2009,
+      "route": "봉담동탄선",
+      "branch": "수원지사",
+      "section": "~",
+      "startKm": 0,
+      "endKm": 17.8
+    },
+    {
+      "year": 2009,
+      "route": "중부내륙지선",
+      "branch": "창녕도로관리소",
+      "section": "현풍IC~옥포JCT",
+      "startKm": 0,
+      "endKm": 15.71
+    },
+    {
+      "year": 2009,
+      "route": "중부내륙지선",
+      "branch": "군위지사",
+      "section": "옥포JCT~금호JCT",
+      "startKm": 15.71,
+      "endKm": 30
+    },
+    {
+      "year": 2008,
+      "route": "경부선",
+      "branch": "양산지사",
+      "section": "부산~서울산IC",
+      "startKm": 0,
+      "endKm": 38.48
+    },
+    {
+      "year": 2008,
+      "route": "경부선",
+      "branch": "울산지사",
+      "section": "서울산IC~경주IC",
+      "startKm": 38.48,
+      "endKm": 67.85
+    },
+    {
+      "year": 2008,
+      "route": "경부선",
+      "branch": "대구지사",
+      "section": "경주IC~금호JCT",
+      "startKm": 67.85,
+      "endKm": 140.1
+    },
+    {
+      "year": 2008,
+      "route": "경부선",
+      "branch": "구미지사",
+      "section": "금호JCT~추풍령IC",
+      "startKm": 140.1,
+      "endKm": 213.01
+    },
+    {
+      "year": 2008,
+      "route": "경부선",
+      "branch": "영동지사",
+      "section": "추풍령IC~비룡JCT",
+      "startKm": 213.01,
+      "endKm": 267.8
+    },
+    {
+      "year": 2008,
+      "route": "경부선",
+      "branch": "천안지사",
+      "section": "청주IC~안성IC",
+      "startKm": 304.94,
+      "endKm": 360.44
+    },
+    {
+      "year": 2008,
+      "route": "경부선",
+      "branch": "수원지사",
+      "section": "안성IC~양재IC",
+      "startKm": 360.44,
+      "endKm": 416.05
+    },
+    {
+      "year": 2008,
+      "route": "남해선(순천부산)",
+      "branch": "순천지사",
+      "section": "서순천IC~심진강교",
+      "startKm": 0,
+      "endKm": 32.02
+    },
+    {
+      "year": 2008,
+      "route": "남해선(순천부산)",
+      "branch": "진주지사",
+      "section": "섬진강교~함안IC",
+      "startKm": 32.02,
+      "endKm": 106.78
+    },
+    {
+      "year": 2008,
+      "route": "남해선(순천부산)",
+      "branch": "창원지사",
+      "section": "함안IC~냉정JCT",
+      "startKm": 106.78,
+      "endKm": 148.41
+    },
+    {
+      "year": 2008,
+      "route": "남해선(순천부산)",
+      "branch": "양산지사",
+      "section": "냉정JCT~부산",
+      "startKm": 148.41,
+      "endKm": 167.57
+    },
+    {
+      "year": 2008,
+      "route": "88올림픽선",
+      "branch": "광주지사",
+      "section": "고서JCT~담양IC",
+      "startKm": 0,
+      "endKm": 6.1
+    },
+    {
+      "year": 2008,
+      "route": "88올림픽선",
+      "branch": "남원도로관리소",
+      "section": "담양IC~함양IC",
+      "startKm": 6.1,
+      "endKm": 94.53
+    },
+    {
+      "year": 2008,
+      "route": "88올림픽선",
+      "branch": "고령지사",
+      "section": "함양IC~옥포JCT",
+      "startKm": 94.53,
+      "endKm": 181.83
+    },
+    {
+      "year": 2008,
+      "route": "무안광주선",
+      "branch": "함평지사",
+      "section": "무안공항IC~문평IC",
+      "startKm": 0,
+      "endKm": 21.11
+    },
+    {
+      "year": 2008,
+      "route": "무안광주선",
+      "branch": "광주지사",
+      "section": "문평IC~운수IC",
+      "startKm": 21.08,
+      "endKm": 41.35
+    },
+    {
+      "year": 2008,
+      "route": "고창담양선",
+      "branch": "담양지사",
+      "section": "고장JCT~대덕JCT",
+      "startKm": 0,
+      "endKm": 42.5
+    },
+    {
+      "year": 2008,
+      "route": "서해안선",
+      "branch": "함평지사",
+      "section": "목포IC~영광IC",
+      "startKm": 0,
+      "endKm": 58.48
+    },
+    {
+      "year": 2008,
+      "route": "서해안선",
+      "branch": "부안지사",
+      "section": "영광IC~동군산IC",
+      "startKm": 58.48,
+      "endKm": 138.15
+    },
+    {
+      "year": 2008,
+      "route": "서해안선",
+      "branch": "부여지사",
+      "section": "동군산IC~동서천JCT",
+      "startKm": 138.15,
+      "endKm": 152.01
+    },
+    {
+      "year": 2008,
+      "route": "서해안선",
+      "branch": "보령도로관리소",
+      "section": "동서천JCT~홍성IC",
+      "startKm": 152.01,
+      "endKm": 224.12
+    },
+    {
+      "year": 2008,
+      "route": "서해안선",
+      "branch": "당진지사",
+      "section": "홍성IC~서평택IC",
+      "startKm": 224.12,
+      "endKm": 284.7
+    },
+    {
+      "year": 2008,
+      "route": "서해안선",
+      "branch": "화성지사",
+      "section": "서평택IC~안산JCT",
+      "startKm": 284.7,
+      "endKm": 326.2
+    },
+    {
+      "year": 2008,
+      "route": "서해안선",
+      "branch": "시흥지사",
+      "section": "안산JCT~서울",
+      "startKm": 326.2,
+      "endKm": 340.81
+    },
+    {
+      "year": 2008,
+      "route": "울산선",
+      "branch": "울산지사",
+      "section": "언양JCT~울산",
+      "startKm": 0,
+      "endKm": 14.3
+    },
+    {
+      "year": 2008,
+      "route": "익산장수선",
+      "branch": "진안지사",
+      "section": "익산JCT~장수IC",
+      "startKm": 0,
+      "endKm": 58.93
+    },
+    {
+      "year": 2008,
+      "route": "익산장수선",
+      "branch": "무주지사",
+      "section": "장수IC~장수JCT",
+      "startKm": 58.93,
+      "endKm": 60.98
+    },
+    {
+      "year": 2008,
+      "route": "대구포항선",
+      "branch": "영천지사",
+      "section": "도동IC~포항",
+      "startKm": 0,
+      "endKm": 68.42
+    },
+    {
+      "year": 2008,
+      "route": "논산천안선/호남선",
+      "branch": "순천지사",
+      "section": "서순천IC~곡성IC",
+      "startKm": 0,
+      "endKm": 41.14
+    },
+    {
+      "year": 2008,
+      "route": "논산천안선/호남선",
+      "branch": "담양지사",
+      "section": "곡성IC~창평IC",
+      "startKm": 41.14,
+      "endKm": 63.73
+    },
+    {
+      "year": 2008,
+      "route": "논산천안선/호남선",
+      "branch": "광주지사",
+      "section": "창평IC~백양사IC",
+      "startKm": 63.73,
+      "endKm": 111.42
+    },
+    {
+      "year": 2008,
+      "route": "논산천안선/호남선",
+      "branch": "전주지사",
+      "section": "백양사IC~익산IC",
+      "startKm": 111.42,
+      "endKm": 183.94
+    },
+    {
+      "year": 2008,
+      "route": "논산천안선/호남선",
+      "branch": "논산지사",
+      "section": "익산IC~논산JCT",
+      "startKm": 183.94,
+      "endKm": 194.22
+    },
+    {
+      "year": 2008,
+      "route": "청주상주선",
+      "branch": "보은지사",
+      "section": "청주JCT~낙동JCT",
+      "startKm": 0,
+      "endKm": 79.42
+    },
+    {
+      "year": 2008,
+      "route": "당진대전선",
+      "branch": "당진지사",
+      "section": "당진시점~고덕IC",
+      "startKm": 0,
+      "endKm": 12.98
+    },
+    {
+      "year": 2008,
+      "route": "당진대전선",
+      "branch": "공주지사",
+      "section": "고덕IC~유성JCT",
+      "startKm": 12.98,
+      "endKm": 91.58
+    },
+    {
+      "year": 2008,
+      "route": "중부선/통영대전선",
+      "branch": "고성도로관리소",
+      "section": "통영~진주JCT",
+      "startKm": 0,
+      "endKm": 47.2
+    },
+    {
+      "year": 2008,
+      "route": "중부선/통영대전선",
+      "branch": "산청지사",
+      "section": "진주JCT~서상IC",
+      "startKm": 47.2,
+      "endKm": 125.8
+    },
+    {
+      "year": 2008,
+      "route": "중부선/통영대전선",
+      "branch": "무주지사",
+      "section": "서상IC~산내JCT",
+      "startKm": 125.8,
+      "endKm": 207.73
+    },
+    {
+      "year": 2008,
+      "route": "중부선/통영대전선",
+      "branch": "이천지사",
+      "section": "일죽IC~호법JCT",
+      "startKm": 306.38,
+      "endKm": 323.97
+    },
+    {
+      "year": 2008,
+      "route": "중부선/통영대전선",
+      "branch": "경안지사",
+      "section": "호법JCT~하남JCT",
+      "startKm": 323.97,
+      "endKm": 364.59
+    },
+    {
+      "year": 2008,
+      "route": "제2중부선",
+      "branch": "경안지사",
+      "section": "마장JCT~산곡JCT",
+      "startKm": 325.89,
+      "endKm": 356.97
+    },
+    {
+      "year": 2008,
+      "route": "평택제천선",
+      "branch": "화성지사",
+      "section": "서평택IC~남안성IC",
+      "startKm": 0,
+      "endKm": 35.89
+    },
+    {
+      "year": 2008,
+      "route": "평택제천선",
+      "branch": "진천지사",
+      "section": "남안성IC~음성8공구",
+      "startKm": 35.89,
+      "endKm": 57.89
+    },
+    {
+      "year": 2008,
+      "route": "중부내륙선",
+      "branch": "창녕도로관리소",
+      "section": "내서JCT~현풍IC",
+      "startKm": 0,
+      "endKm": 52.38
+    },
+    {
+      "year": 2008,
+      "route": "중부내륙선",
+      "branch": "성주도로관리소",
+      "section": "현풍IC~김천JCT",
+      "startKm": 52.38,
+      "endKm": 114.37
+    },
+    {
+      "year": 2008,
+      "route": "중부내륙선",
+      "branch": "상주지사",
+      "section": "김천JCT~연풍IC",
+      "startKm": 114.37,
+      "endKm": 194.7
+    },
+    {
+      "year": 2008,
+      "route": "중부내륙선",
+      "branch": "충주지사",
+      "section": "연풍IC~여주JCT",
+      "startKm": 194.7,
+      "endKm": 265.62
+    },
+    {
+      "year": 2008,
+      "route": "영동선",
+      "branch": "군포지사",
+      "section": "서창JCT~신갈JCT",
+      "startKm": 0,
+      "endKm": 41.79
+    },
+    {
+      "year": 2008,
+      "route": "영동선",
+      "branch": "이천지사",
+      "section": "신갈JCT~여주JCT",
+      "startKm": 41.79,
+      "endKm": 88.1
+    },
+    {
+      "year": 2008,
+      "route": "영동선",
+      "branch": "원주지사",
+      "section": "여주JCT~둔내IC",
+      "startKm": 88.1,
+      "endKm": 162.27
+    },
+    {
+      "year": 2008,
+      "route": "영동선",
+      "branch": "대관령지사",
+      "section": "둔내IC~강릉JCT",
+      "startKm": 162.27,
+      "endKm": 234.4
+    },
+    {
+      "year": 2008,
+      "route": "중앙선",
+      "branch": "양산지사",
+      "section": "부산~대동JCT",
+      "startKm": 0,
+      "endKm": 10.12
+    },
+    {
+      "year": 2008,
+      "route": "중앙선",
+      "branch": "군위지사",
+      "section": "금호JCT~남안동IC",
+      "startKm": 108.58,
+      "endKm": 179.18
+    },
+    {
+      "year": 2008,
+      "route": "중앙선",
+      "branch": "영주도로관리소",
+      "section": "남안동IC~단양IC",
+      "startKm": 179.18,
+      "endKm": 246.9
+    },
+    {
+      "year": 2008,
+      "route": "중앙선",
+      "branch": "제천도로관리소",
+      "section": "단양IC~남원주IC",
+      "startKm": 246.9,
+      "endKm": 313.48
+    },
+    {
+      "year": 2008,
+      "route": "중앙선",
+      "branch": "홍천지사",
+      "section": "남원주IC~춘천IC",
+      "startKm": 313.48,
+      "endKm": 387.17
+    },
+    {
+      "year": 2008,
+      "route": "서울양양",
+      "branch": "춘천지사",
+      "section": "선동IC~춘천JCT",
+      "startKm": 0,
+      "endKm": 61.41
+    },
+    {
+      "year": 2008,
+      "route": "동해선",
+      "branch": "강릉지사",
+      "section": "동해IC~현남IC",
+      "startKm": 0,
+      "endKm": 60.19
+    },
+    {
+      "year": 2008,
+      "route": "부산울산선",
+      "branch": "울산지사",
+      "section": "기장IC~울산",
+      "startKm": 0,
+      "endKm": 47.2
+    },
+    {
+      "year": 2008,
+      "route": "서울외곽순환선",
+      "branch": "인천지사",
+      "section": "일산IC~시흥IC",
+      "startKm": 69.82,
+      "endKm": 94.62
+    },
+    {
+      "year": 2008,
+      "route": "서울외곽순환선",
+      "branch": "시흥지사",
+      "section": "시흥IC~평촌IC",
+      "startKm": 94.62,
+      "endKm": 114.52
+    },
+    {
+      "year": 2008,
+      "route": "남해제1지선",
+      "branch": "창원지사",
+      "section": "산인JCT~창원",
+      "startKm": 0,
+      "endKm": 17.88
+    },
+    {
+      "year": 2008,
+      "route": "남해제2지선",
+      "branch": "창원지사",
+      "section": "냉정JCT~서부산",
+      "startKm": 0,
+      "endKm": 20.6
+    },
+    {
+      "year": 2008,
+      "route": "제2경인선",
+      "branch": "군포지사",
+      "section": "인천~서창JCT",
+      "startKm": 0,
+      "endKm": 9.83
+    },
+    {
+      "year": 2008,
+      "route": "제2경인선",
+      "branch": "시흥지사",
+      "section": "서창JCT~안양",
+      "startKm": 9.83,
+      "endKm": 26.68
+    },
+    {
+      "year": 2008,
+      "route": "경인선",
+      "branch": "인천지사",
+      "section": "인천~서울",
+      "startKm": 0,
+      "endKm": 23.89
+    },
+    {
+      "year": 2008,
+      "route": "서천공주선",
+      "branch": "부여지사",
+      "section": "~",
+      "startKm": 0,
+      "endKm": 61.36
+    },
+    {
+      "year": 2008,
+      "route": "화성오산선",
+      "branch": "수원지사",
+      "section": "~",
+      "startKm": 0,
+      "endKm": 2.55
+    },
+    {
+      "year": 2008,
+      "route": "호남선의지선",
+      "branch": "논산지사",
+      "section": "논산JCT~회덕JCT",
+      "startKm": 0,
+      "endKm": 53.97
+    },
+    {
+      "year": 2008,
+      "route": "대전남부순환선",
+      "branch": "논산지사",
+      "section": "서대전JCT~서대전IC",
+      "startKm": 0,
+      "endKm": 1.1
+    },
+    {
+      "year": 2008,
+      "route": "봉담동탄선",
+      "branch": "수원지사",
+      "section": "~",
+      "startKm": 0,
+      "endKm": 17.8
+    },
+    {
+      "year": 2008,
+      "route": "중부내륙지선",
+      "branch": "창녕도로관리소",
+      "section": "현풍IC~옥포JCT",
+      "startKm": 0,
+      "endKm": 15.71
+    },
+    {
+      "year": 2008,
+      "route": "중부내륙지선",
+      "branch": "군위지사",
+      "section": "옥포JCT~금호JCT",
+      "startKm": 15.71,
+      "endKm": 30
+    },
+    {
+      "year": 2008,
+      "route": "중앙선의 지선",
+      "branch": "양산지사",
+      "section": "대동JCT~양산JCT",
+      "startKm": 0,
+      "endKm": 8.2
+    },
+    {
+      "year": 2007,
+      "route": "경부선",
+      "branch": "양산지사",
+      "section": "부산~양산IC",
+      "startKm": 0,
+      "endKm": 15.4
+    },
+    {
+      "year": 2007,
+      "route": "경부선",
+      "branch": "울산지사",
+      "section": "양산IC~경주IC",
+      "startKm": 15.4,
+      "endKm": 67.85
+    },
+    {
+      "year": 2007,
+      "route": "경부선",
+      "branch": "대구지사",
+      "section": "경주IC~금호JCT",
+      "startKm": 67.85,
+      "endKm": 140.1
+    },
+    {
+      "year": 2007,
+      "route": "경부선",
+      "branch": "구미지사",
+      "section": "금호JCT~추풍령IC",
+      "startKm": 140.1,
+      "endKm": 213.01
+    },
+    {
+      "year": 2007,
+      "route": "경부선",
+      "branch": "영동지사",
+      "section": "추풍령IC~비룡JCT",
+      "startKm": 213.01,
+      "endKm": 267.8
+    },
+    {
+      "year": 2007,
+      "route": "경부선",
+      "branch": "대전지사",
+      "section": "비룡JCT~청주IC",
+      "startKm": 267.8,
+      "endKm": 304.94
+    },
+    {
+      "year": 2007,
+      "route": "경부선",
+      "branch": "천안지사",
+      "section": "청주IC~안성IC",
+      "startKm": 304.94,
+      "endKm": 360.44
+    },
+    {
+      "year": 2007,
+      "route": "경부선",
+      "branch": "수원지사",
+      "section": "안성IC~양재IC",
+      "startKm": 360.44,
+      "endKm": 416.05
+    },
+    {
+      "year": 2007,
+      "route": "남해선(순천부산)",
+      "branch": "순천지사",
+      "section": "서순천IC~심진강교",
+      "startKm": 0,
+      "endKm": 32.02
+    },
+    {
+      "year": 2007,
+      "route": "남해선(순천부산)",
+      "branch": "진주지사",
+      "section": "섬진강교~함안IC",
+      "startKm": 32.02,
+      "endKm": 106.78
+    },
+    {
+      "year": 2007,
+      "route": "남해선(순천부산)",
+      "branch": "창원지사",
+      "section": "함안IC~냉정JCT",
+      "startKm": 106.78,
+      "endKm": 150.14
+    },
+    {
+      "year": 2007,
+      "route": "남해선(순천부산)",
+      "branch": "양산지사",
+      "section": "냉정JCT~부산",
+      "startKm": 150.14,
+      "endKm": 169.3
+    },
+    {
+      "year": 2007,
+      "route": "88올림픽선",
+      "branch": "광주지사",
+      "section": "고서JCT~담양IC",
+      "startKm": 0,
+      "endKm": 6.1
+    },
+    {
+      "year": 2007,
+      "route": "88올림픽선",
+      "branch": "남원도로관리소",
+      "section": "담양IC~함양IC",
+      "startKm": 6.1,
+      "endKm": 95.73
+    },
+    {
+      "year": 2007,
+      "route": "88올림픽선",
+      "branch": "고령지사",
+      "section": "함양IC~옥포JCT",
+      "startKm": 95.73,
+      "endKm": 183.03
+    },
+    {
+      "year": 2007,
+      "route": "무안광주선",
+      "branch": "함평지사",
+      "section": "무안공항IC~문평IC",
+      "startKm": 0,
+      "endKm": 20.2
+    },
+    {
+      "year": 2007,
+      "route": "무안광주선",
+      "branch": "광주지사",
+      "section": "문평IC~나주IC",
+      "startKm": 20.2,
+      "endKm": 30.4
+    },
+    {
+      "year": 2007,
+      "route": "고창담양선",
+      "branch": "담양지사",
+      "section": "고장JCT~대덕JCT",
+      "startKm": 0,
+      "endKm": 42.5
+    },
+    {
+      "year": 2007,
+      "route": "서해안선",
+      "branch": "함평지사",
+      "section": "목포IC~영광IC",
+      "startKm": 0,
+      "endKm": 58.28
+    },
+    {
+      "year": 2007,
+      "route": "서해안선",
+      "branch": "부안지사",
+      "section": "고창IC~동군산IC",
+      "startKm": 58.28,
+      "endKm": 138.15
+    },
+    {
+      "year": 2007,
+      "route": "서해안선",
+      "branch": "보령도로관리소",
+      "section": "동군산IC~광천IC",
+      "startKm": 138.15,
+      "endKm": 213.01
+    },
+    {
+      "year": 2007,
+      "route": "서해안선",
+      "branch": "당진지사",
+      "section": "광천IC~서평택IC",
+      "startKm": 213.01,
+      "endKm": 284.7
+    },
+    {
+      "year": 2007,
+      "route": "서해안선",
+      "branch": "화성지사",
+      "section": "서평택IC~안산JCT",
+      "startKm": 284.7,
+      "endKm": 326.2
+    },
+    {
+      "year": 2007,
+      "route": "서해안선",
+      "branch": "시흥지사",
+      "section": "안산JCT~서울",
+      "startKm": 326.2,
+      "endKm": 340.81
+    },
+    {
+      "year": 2007,
+      "route": "울산선",
+      "branch": "울산지사",
+      "section": "언양JCT~울산",
+      "startKm": 0,
+      "endKm": 14.3
+    },
+    {
+      "year": 2007,
+      "route": "익산포항선(구 전주함양선)",
+      "branch": "진안지사",
+      "section": "익산JCT~장수IC",
+      "startKm": 0,
+      "endKm": 58.93
+    },
+    {
+      "year": 2007,
+      "route": "익산포항선(구 전주함양선)",
+      "branch": "무주지사",
+      "section": "장수IC~장수JCT",
+      "startKm": 58.93,
+      "endKm": 61.54
+    },
+    {
+      "year": 2007,
+      "route": "대구포항선",
+      "branch": "영천지사",
+      "section": "도동IC~포항",
+      "startKm": 0,
+      "endKm": 68.42
+    },
+    {
+      "year": 2007,
+      "route": "논산천안선/호남선",
+      "branch": "순천지사",
+      "section": "서순천IC~곡성IC",
+      "startKm": 0,
+      "endKm": 41.14
+    },
+    {
+      "year": 2007,
+      "route": "논산천안선/호남선",
+      "branch": "광주지사",
+      "section": "창평~백양사IC",
+      "startKm": 41.14,
+      "endKm": 111.42
+    },
+    {
+      "year": 2007,
+      "route": "논산천안선/호남선",
+      "branch": "전주지사",
+      "section": "백양사IC~백양사IC",
+      "startKm": 111.42,
+      "endKm": 115.32
+    },
+    {
+      "year": 2007,
+      "route": "논산천안선/호남선",
+      "branch": "논산지사",
+      "section": "익산IC~논산JCT",
+      "startKm": 183.94,
+      "endKm": 194.22
+    },
+    {
+      "year": 2007,
+      "route": "청주상주선",
+      "branch": "보은지사",
+      "section": "청주JCT~낙동JCT",
+      "startKm": 0,
+      "endKm": 79.45
+    },
+    {
+      "year": 2007,
+      "route": "중부선/통영대전선",
+      "branch": "고성도로관리소",
+      "section": "통영~진주JCT",
+      "startKm": 0,
+      "endKm": 47.2
+    },
+    {
+      "year": 2007,
+      "route": "중부선/통영대전선",
+      "branch": "산청지사",
+      "section": "진주JCT~서상IC",
+      "startKm": 47.2,
+      "endKm": 125.8
+    },
+    {
+      "year": 2007,
+      "route": "중부선/통영대전선",
+      "branch": "무주지사",
+      "section": "서상IC~산내JCT",
+      "startKm": 125.8,
+      "endKm": 207.73
+    },
+    {
+      "year": 2007,
+      "route": "중부선/통영대전선",
+      "branch": "대전지사",
+      "section": "산내JCT~비룡JCT",
+      "startKm": 207.73,
+      "endKm": 215.25
+    },
+    {
+      "year": 2007,
+      "route": "중부선/통영대전선",
+      "branch": "진천지사",
+      "section": "남이JCT~일죽IC",
+      "startKm": 247.36,
+      "endKm": 306.38
+    },
+    {
+      "year": 2007,
+      "route": "중부선/통영대전선",
+      "branch": "이천지사",
+      "section": "일죽IC~호법JCT",
+      "startKm": 306.38,
+      "endKm": 323.86
+    },
+    {
+      "year": 2007,
+      "route": "중부선/통영대전선",
+      "branch": "경안지사",
+      "section": "호법JCT~하남JCT",
+      "startKm": 323.86,
+      "endKm": 364.59
+    },
+    {
+      "year": 2007,
+      "route": "제2중부선",
+      "branch": "경안지사",
+      "section": "마장JCT~산곡JCT",
+      "startKm": 325.89,
+      "endKm": 356.97
+    },
+    {
+      "year": 2007,
+      "route": "평택제천선",
+      "branch": "화성지사",
+      "section": "서평택IC~남안성IC",
+      "startKm": 0,
+      "endKm": 35.89
+    },
+    {
+      "year": 2007,
+      "route": "중부내륙선",
+      "branch": "창녕도로관리소",
+      "section": "내서JCT~현풍IC",
+      "startKm": 0,
+      "endKm": 52.38
+    },
+    {
+      "year": 2007,
+      "route": "중부내륙선",
+      "branch": "성주도로관리소",
+      "section": "현풍IC~김천JCT",
+      "startKm": 52.38,
+      "endKm": 114.3
+    },
+    {
+      "year": 2007,
+      "route": "중부내륙선",
+      "branch": "상주지사",
+      "section": "김천JCT~연풍IC",
+      "startKm": 114.3,
+      "endKm": 194.72
+    },
+    {
+      "year": 2007,
+      "route": "중부내륙선",
+      "branch": "충주지사",
+      "section": "연풍IC~여주JCT",
+      "startKm": 194.72,
+      "endKm": 265.62
+    },
+    {
+      "year": 2007,
+      "route": "영동선",
+      "branch": "군포지사",
+      "section": "서창JCT~신갈JCT",
+      "startKm": 0,
+      "endKm": 41.79
+    },
+    {
+      "year": 2007,
+      "route": "영동선",
+      "branch": "이천지사",
+      "section": "신갈JCT~여주JCT",
+      "startKm": 41.79,
+      "endKm": 88.1
+    },
+    {
+      "year": 2007,
+      "route": "영동선",
+      "branch": "원주지사",
+      "section": "여주JCT~둔내IC",
+      "startKm": 88.1,
+      "endKm": 162.27
+    },
+    {
+      "year": 2007,
+      "route": "영동선",
+      "branch": "대관령지사",
+      "section": "둔내IC~강릉JCT",
+      "startKm": 162.27,
+      "endKm": 234.4
+    },
+    {
+      "year": 2007,
+      "route": "중앙선",
+      "branch": "양산지사",
+      "section": "부산~대동JCT",
+      "startKm": 0,
+      "endKm": 10.3
+    },
+    {
+      "year": 2007,
+      "route": "중앙선",
+      "branch": "군위지사",
+      "section": "금호JCT~남안동IC",
+      "startKm": 108.58,
+      "endKm": 179.18
+    },
+    {
+      "year": 2007,
+      "route": "중앙선",
+      "branch": "영주도로관리소",
+      "section": "남안동IC~단양IC",
+      "startKm": 179.18,
+      "endKm": 246.9
+    },
+    {
+      "year": 2007,
+      "route": "중앙선",
+      "branch": "제천도로관리소",
+      "section": "단양IC~남원주IC",
+      "startKm": 246.9,
+      "endKm": 313.48
+    },
+    {
+      "year": 2007,
+      "route": "중앙선",
+      "branch": "홍천지사",
+      "section": "남원주IC~춘천IC",
+      "startKm": 313.48,
+      "endKm": 387.17
+    },
+    {
+      "year": 2007,
+      "route": "동해선",
+      "branch": "강릉지사",
+      "section": "동해IC~현남IC",
+      "startKm": 0,
+      "endKm": 60.19
+    },
+    {
+      "year": 2007,
+      "route": "서울외곽순환선",
+      "branch": "인천지사",
+      "section": "일산IC~시흥IC",
+      "startKm": 69.85,
+      "endKm": 94.62
+    },
+    {
+      "year": 2007,
+      "route": "서울외곽순환선",
+      "branch": "시흥지사",
+      "section": "시흥IC~평촌IC",
+      "startKm": 94.62,
+      "endKm": 114.52
+    },
+    {
+      "year": 2007,
+      "route": "서울외곽순환선",
+      "branch": "동서울지사",
+      "section": "판교JCT~판교JCT",
+      "startKm": 0,
+      "endKm": 128.02
+    },
+    {
+      "year": 2007,
+      "route": "남해제1지선",
+      "branch": "창원지사",
+      "section": "산인JCT~창원JCT",
+      "startKm": 0,
+      "endKm": 16.15
+    },
+    {
+      "year": 2007,
+      "route": "남해제2지선",
+      "branch": "창원지사",
+      "section": "냉정JCT~서부산",
+      "startKm": 0,
+      "endKm": 20.6
+    },
+    {
+      "year": 2007,
+      "route": "제2경인선",
+      "branch": "군포지사",
+      "section": "인천~서창JCT",
+      "startKm": 0,
+      "endKm": 9.83
+    },
+    {
+      "year": 2007,
+      "route": "제2경인선",
+      "branch": "시흥지사",
+      "section": "서창JCT~안양",
+      "startKm": 9.83,
+      "endKm": 26.68
+    },
+    {
+      "year": 2007,
+      "route": "경인선",
+      "branch": "인천지사",
+      "section": "인천~서울",
+      "startKm": 0,
+      "endKm": 23.89
+    },
+    {
+      "year": 2007,
+      "route": "호남선의지선",
+      "branch": "논산지사",
+      "section": "논산JCT~회덕JCT",
+      "startKm": 0,
+      "endKm": 53.97
+    },
+    {
+      "year": 2007,
+      "route": "대전남부순환선",
+      "branch": "논산지사",
+      "section": "서대전JCT~서대전IC",
+      "startKm": 0,
+      "endKm": 1.1
+    },
+    {
+      "year": 2007,
+      "route": "대전남부순환선",
+      "branch": "대전지사",
+      "section": "서대전IC~산내JCT",
+      "startKm": 1.1,
+      "endKm": 13.28
+    },
+    {
+      "year": 2007,
+      "route": "중부내륙지선",
+      "branch": "창녕도로관리소",
+      "section": "현풍IC~옥포JCT",
+      "startKm": 0,
+      "endKm": 15.71
+    },
+    {
+      "year": 2007,
+      "route": "중부내륙지선",
+      "branch": "군위지사",
+      "section": "옥포JCT~금호JCT",
+      "startKm": 15.71,
+      "endKm": 30
+    },
+    {
+      "year": 2007,
+      "route": "중앙선의 지선",
+      "branch": "양산지사",
+      "section": "대동JCT~양산JCT",
+      "startKm": 0,
+      "endKm": 8.2
+    },
+    {
+      "year": 2006,
+      "route": "경부선",
+      "branch": "양산지사",
+      "section": "부산~양산IC",
+      "startKm": 0,
+      "endKm": 15.4
+    },
+    {
+      "year": 2006,
+      "route": "경부선",
+      "branch": "울산지사",
+      "section": "양산IC~경주IC",
+      "startKm": 15.4,
+      "endKm": 67.85
+    },
+    {
+      "year": 2006,
+      "route": "경부선",
+      "branch": "대구지사",
+      "section": "경주IC~금호JCT",
+      "startKm": 67.85,
+      "endKm": 140.1
+    },
+    {
+      "year": 2006,
+      "route": "경부선",
+      "branch": "구미지사",
+      "section": "금호JCT~추풍령IC",
+      "startKm": 140.1,
+      "endKm": 213.01
+    },
+    {
+      "year": 2006,
+      "route": "경부선",
+      "branch": "영동지사",
+      "section": "추풍령IC~비룡JCT",
+      "startKm": 213.01,
+      "endKm": 267.8
+    },
+    {
+      "year": 2006,
+      "route": "경부선",
+      "branch": "대전지사",
+      "section": "비룡JCT~청주IC",
+      "startKm": 267.8,
+      "endKm": 304.94
+    },
+    {
+      "year": 2006,
+      "route": "경부선",
+      "branch": "천안지사",
+      "section": "청주IC~안성IC",
+      "startKm": 304.94,
+      "endKm": 360.44
+    },
+    {
+      "year": 2006,
+      "route": "경부선",
+      "branch": "수원지사",
+      "section": "안성IC~양재IC",
+      "startKm": 360.44,
+      "endKm": 416.05
+    },
+    {
+      "year": 2006,
+      "route": "남해선(순천부산)",
+      "branch": "순천지사",
+      "section": "서순천IC~섬진강교",
+      "startKm": 0,
+      "endKm": 32.02
+    },
+    {
+      "year": 2006,
+      "route": "남해선(순천부산)",
+      "branch": "진주지사",
+      "section": "섬진강교~함안IC",
+      "startKm": 32.02,
+      "endKm": 106.78
+    },
+    {
+      "year": 2006,
+      "route": "남해선(순천부산)",
+      "branch": "창원지사",
+      "section": "함안IC~냉정JCT",
+      "startKm": 106.78,
+      "endKm": 150.14
+    },
+    {
+      "year": 2006,
+      "route": "남해선(순천부산)",
+      "branch": "양산지사",
+      "section": "냉정JCT~부산",
+      "startKm": 150.14,
+      "endKm": 169.3
+    },
+    {
+      "year": 2006,
+      "route": "88올림픽선",
+      "branch": "광주지사",
+      "section": "고서JCT~담양IC",
+      "startKm": 0,
+      "endKm": 7.73
+    },
+    {
+      "year": 2006,
+      "route": "88올림픽선",
+      "branch": "남원도로관리소",
+      "section": "담양IC~함양IC",
+      "startKm": 7.73,
+      "endKm": 95.73
+    },
+    {
+      "year": 2006,
+      "route": "88올림픽선",
+      "branch": "고령지사",
+      "section": "함양IC~옥포JCT",
+      "startKm": 95.73,
+      "endKm": 183.03
+    },
+    {
+      "year": 2006,
+      "route": "고창담양선",
+      "branch": "담양지사",
+      "section": "장성JCT~대덕JCT",
+      "startKm": 17.2,
+      "endKm": 42.5
+    },
+    {
+      "year": 2006,
+      "route": "서해안선",
+      "branch": "함평지사",
+      "section": "목포IC~영광IC",
+      "startKm": 0,
+      "endKm": 76.72
+    },
+    {
+      "year": 2006,
+      "route": "서해안선",
+      "branch": "부안지사",
+      "section": "고창IC~동군산IC",
+      "startKm": 76.72,
+      "endKm": 146.11
+    },
+    {
+      "year": 2006,
+      "route": "서해안선",
+      "branch": "보령도로관리소",
+      "section": "동군산IC~광천IC",
+      "startKm": 146.11,
+      "endKm": 213.01
+    },
+    {
+      "year": 2006,
+      "route": "서해안선",
+      "branch": "당진지사",
+      "section": "광천IC~서평택IC",
+      "startKm": 213.01,
+      "endKm": 284.7
+    },
+    {
+      "year": 2006,
+      "route": "서해안선",
+      "branch": "화성지사",
+      "section": "서평택IC~안산JCT",
+      "startKm": 284.7,
+      "endKm": 326.2
+    },
+    {
+      "year": 2006,
+      "route": "서해안선",
+      "branch": "시흥지사",
+      "section": "안산JCT~서울",
+      "startKm": 326.2,
+      "endKm": 340.81
+    },
+    {
+      "year": 2006,
+      "route": "울산선",
+      "branch": "울산지사",
+      "section": "언양JCT~울산",
+      "startKm": 0,
+      "endKm": 14.3
+    },
+    {
+      "year": 2006,
+      "route": "익산장수선",
+      "branch": "무주지사",
+      "section": "장수IC~장수JCT",
+      "startKm": 57.63,
+      "endKm": 60.24
+    },
+    {
+      "year": 2006,
+      "route": "대구포항선",
+      "branch": "영천지사",
+      "section": "도동IC~장수IC",
+      "startKm": 0,
+      "endKm": 68.42
+    },
+    {
+      "year": 2006,
+      "route": "논산천안선/호남선",
+      "branch": "순천지사",
+      "section": "서순천IC~곡성IC",
+      "startKm": 0,
+      "endKm": 41.14
+    },
+    {
+      "year": 2006,
+      "route": "논산천안선/호남선",
+      "branch": "광주지사",
+      "section": "창평~백양사IC",
+      "startKm": 41.14,
+      "endKm": 111.78
+    },
+    {
+      "year": 2006,
+      "route": "논산천안선/호남선",
+      "branch": "전주지사",
+      "section": "백양사IC~익산IC",
+      "startKm": 111.78,
+      "endKm": 183.94
+    },
+    {
+      "year": 2006,
+      "route": "논산천안선/호남선",
+      "branch": "논산지사",
+      "section": "익산IC~논산JCT",
+      "startKm": 183.94,
+      "endKm": 194.22
+    },
+    {
+      "year": 2006,
+      "route": "중부선/통영대전선",
+      "branch": "고성도로관리소",
+      "section": "통영~진주JCT",
+      "startKm": 0,
+      "endKm": 47.2
+    },
+    {
+      "year": 2006,
+      "route": "중부선/통영대전선",
+      "branch": "산청지사",
+      "section": "진주JCT~서상IC",
+      "startKm": 47.2,
+      "endKm": 125.8
+    },
+    {
+      "year": 2006,
+      "route": "중부선/통영대전선",
+      "branch": "무주지사",
+      "section": "서상IC~산내JCT",
+      "startKm": 125.8,
+      "endKm": 207.73
+    },
+    {
+      "year": 2006,
+      "route": "중부선/통영대전선",
+      "branch": "대전지사",
+      "section": "산내JCT~비룡JCT",
+      "startKm": 207.73,
+      "endKm": 247.36
+    },
+    {
+      "year": 2006,
+      "route": "중부선/통영대전선",
+      "branch": "진천지사",
+      "section": "남이JCT~일죽IC",
+      "startKm": 247.36,
+      "endKm": 306.38
+    },
+    {
+      "year": 2006,
+      "route": "중부선/통영대전선",
+      "branch": "이천지사",
+      "section": "일죽IC~호법JCT",
+      "startKm": 306.38,
+      "endKm": 323.97
+    },
+    {
+      "year": 2006,
+      "route": "중부선/통영대전선",
+      "branch": "경안지사",
+      "section": "호법JCT~하남JCT",
+      "startKm": 323.97,
+      "endKm": 364.59
+    },
+    {
+      "year": 2006,
+      "route": "제2중부선",
+      "branch": "경안지사",
+      "section": "마장JCT~산곡JCT",
+      "startKm": 325.89,
+      "endKm": 356.97
+    },
+    {
+      "year": 2006,
+      "route": "평택제천선",
+      "branch": "화성지사",
+      "section": "서평택IC~서안성IC",
+      "startKm": 0,
+      "endKm": 25.8
+    },
+    {
+      "year": 2006,
+      "route": "중부내륙선",
+      "branch": "창녕도로관리소",
+      "section": "내서JCT~현풍IC",
+      "startKm": 0,
+      "endKm": 52.38
+    },
+    {
+      "year": 2006,
+      "route": "중부내륙선",
+      "branch": "상주지사",
+      "section": "김천JCT~연풍IC",
+      "startKm": 114.38,
+      "endKm": 194.7
+    },
+    {
+      "year": 2006,
+      "route": "중부내륙선",
+      "branch": "충주지사",
+      "section": "연풍IC~여주JCT",
+      "startKm": 194.7,
+      "endKm": 265.6
+    },
+    {
+      "year": 2006,
+      "route": "영동선",
+      "branch": "군포지사",
+      "section": "서창JCT~신갈JCT",
+      "startKm": 0,
+      "endKm": 41.79
+    },
+    {
+      "year": 2006,
+      "route": "영동선",
+      "branch": "이천지사",
+      "section": "신갈JCT~여주JCT",
+      "startKm": 41.79,
+      "endKm": 88.1
+    },
+    {
+      "year": 2006,
+      "route": "영동선",
+      "branch": "원주지사",
+      "section": "여주JCT~둔내IC",
+      "startKm": 88.1,
+      "endKm": 162.27
+    },
+    {
+      "year": 2006,
+      "route": "영동선",
+      "branch": "대관령지사",
+      "section": "둔내IC~강릉JCT",
+      "startKm": 162.27,
+      "endKm": 234.4
+    },
+    {
+      "year": 2006,
+      "route": "중앙선",
+      "branch": "양산지사",
+      "section": "부산~대동JCT",
+      "startKm": 0,
+      "endKm": 10.32
+    },
+    {
+      "year": 2006,
+      "route": "중앙선",
+      "branch": "군위지사",
+      "section": "금호JCT~남안동IC",
+      "startKm": 108.58,
+      "endKm": 179.18
+    },
+    {
+      "year": 2006,
+      "route": "중앙선",
+      "branch": "영주도로관리소",
+      "section": "남안동IC~단양IC",
+      "startKm": 179.18,
+      "endKm": 246.9
+    },
+    {
+      "year": 2006,
+      "route": "중앙선",
+      "branch": "제천도로관리소",
+      "section": "단양IC~남원주IC",
+      "startKm": 246.9,
+      "endKm": 313.48
+    },
+    {
+      "year": 2006,
+      "route": "중앙선",
+      "branch": "홍천지사",
+      "section": "남원주IC~춘천IC",
+      "startKm": 313.48,
+      "endKm": 387.17
+    },
+    {
+      "year": 2006,
+      "route": "동해선",
+      "branch": "강릉지사",
+      "section": "동해IC~현남IC",
+      "startKm": 0,
+      "endKm": 60.19
+    },
+    {
+      "year": 2006,
+      "route": "서울외곽순환선",
+      "branch": "인천지사",
+      "section": "일산IC~시흥IC",
+      "startKm": 69.82,
+      "endKm": 94.62
+    },
+    {
+      "year": 2006,
+      "route": "서울외곽순환선",
+      "branch": "시흥지사",
+      "section": "시흥IC~평촌IC",
+      "startKm": 94.62,
+      "endKm": 114.52
+    },
+    {
+      "year": 2006,
+      "route": "서울외곽순환선",
+      "branch": "동서울지사",
+      "section": "판교JCT~판교JCT",
+      "startKm": 0,
+      "endKm": 128.02
+    },
+    {
+      "year": 2006,
+      "route": "남해제1지선",
+      "branch": "창원지사",
+      "section": "산인JCT~창원JCT",
+      "startKm": 0,
+      "endKm": 16.15
+    },
+    {
+      "year": 2006,
+      "route": "남해제2지선",
+      "branch": "창원지사",
+      "section": "냉정JCT~서부산",
+      "startKm": 0,
+      "endKm": 20.6
+    },
+    {
+      "year": 2006,
+      "route": "제2경인선",
+      "branch": "군포지사",
+      "section": "인천~서창JCT",
+      "startKm": 0,
+      "endKm": 9.6
+    },
+    {
+      "year": 2006,
+      "route": "제2경인선",
+      "branch": "시흥지사",
+      "section": "서창JCT~안양",
+      "startKm": 9.6,
+      "endKm": 26.68
+    },
+    {
+      "year": 2006,
+      "route": "경인선",
+      "branch": "인천지사",
+      "section": "인천~서울",
+      "startKm": 0,
+      "endKm": 23.89
+    },
+    {
+      "year": 2006,
+      "route": "호남선의지선",
+      "branch": "논산지사",
+      "section": "논산JCT~회덕JCT",
+      "startKm": 0,
+      "endKm": 53.97
+    },
+    {
+      "year": 2006,
+      "route": "대전남부순환선",
+      "branch": "논산지사",
+      "section": "서대전JCT~서대전IC",
+      "startKm": 0,
+      "endKm": 1.1
+    },
+    {
+      "year": 2006,
+      "route": "대전남부순환선",
+      "branch": "대전지사",
+      "section": "서대전IC~산내JCT",
+      "startKm": 1.1,
+      "endKm": 13.28
+    },
+    {
+      "year": 2006,
+      "route": "중부내륙지선",
+      "branch": "창녕도로관리소",
+      "section": "현풍IC~옥포JCT",
+      "startKm": 0,
+      "endKm": 15.71
+    },
+    {
+      "year": 2006,
+      "route": "중부내륙지선",
+      "branch": "군위지사",
+      "section": "옥포JCT~금호JCT",
+      "startKm": 15.71,
+      "endKm": 30
+    },
+    {
+      "year": 2006,
+      "route": "중앙선의 지선",
+      "branch": "양산지사",
+      "section": "대동JCT~양산JCT",
+      "startKm": 0,
+      "endKm": 8.2
+    },
+    {
+      "year": 2005,
+      "route": "경부선",
+      "branch": "양산지사",
+      "section": "부산~양산IC",
+      "startKm": 0,
+      "endKm": 15.44
+    },
+    {
+      "year": 2005,
+      "route": "경부선",
+      "branch": "울산지사",
+      "section": "양산IC~경주IC",
+      "startKm": 15.44,
+      "endKm": 68.3
+    },
+    {
+      "year": 2005,
+      "route": "경부선",
+      "branch": "대구지사",
+      "section": "경주IC~금호JCT",
+      "startKm": 68.3,
+      "endKm": 140.6
+    },
+    {
+      "year": 2005,
+      "route": "경부선",
+      "branch": "구미지사",
+      "section": "금호JCT~추풍령IC",
+      "startKm": 140.6,
+      "endKm": 213.8
+    },
+    {
+      "year": 2005,
+      "route": "경부선",
+      "branch": "영동지사",
+      "section": "추풍령IC~비룡JCT",
+      "startKm": 213.8,
+      "endKm": 270.42
+    },
+    {
+      "year": 2005,
+      "route": "경부선",
+      "branch": "대전지사",
+      "section": "비룡JCT~청주IC",
+      "startKm": 270.42,
+      "endKm": 307.56
+    },
+    {
+      "year": 2005,
+      "route": "경부선",
+      "branch": "천안지사",
+      "section": "청주IC~안성IC",
+      "startKm": 307.56,
+      "endKm": 363.06
+    },
+    {
+      "year": 2005,
+      "route": "경부선",
+      "branch": "수원지사",
+      "section": "안성IC~양재IC",
+      "startKm": 363.06,
+      "endKm": 418.68
+    },
+    {
+      "year": 2005,
+      "route": "남해선(순천부산)",
+      "branch": "순천지사",
+      "section": "서순천IC~심진강교",
+      "startKm": 0,
+      "endKm": 32.02
+    },
+    {
+      "year": 2005,
+      "route": "남해선(순천부산)",
+      "branch": "진주지사",
+      "section": "섬진강교~함안IC",
+      "startKm": 32.02,
+      "endKm": 106.78
+    },
+    {
+      "year": 2005,
+      "route": "남해선(순천부산)",
+      "branch": "창원지사",
+      "section": "함안IC~냉정JCT",
+      "startKm": 106.78,
+      "endKm": 150.14
+    },
+    {
+      "year": 2005,
+      "route": "남해선(순천부산)",
+      "branch": "양산지사",
+      "section": "냉정JCT~부산",
+      "startKm": 150.14,
+      "endKm": 169.32
+    },
+    {
+      "year": 2005,
+      "route": "88올림픽선",
+      "branch": "광주지사",
+      "section": "고서JCT~담양IC",
+      "startKm": 0,
+      "endKm": 7.73
+    },
+    {
+      "year": 2005,
+      "route": "88올림픽선",
+      "branch": "남원도로관리소",
+      "section": "담양IC~함양IC",
+      "startKm": 7.73,
+      "endKm": 95.73
+    },
+    {
+      "year": 2005,
+      "route": "88올림픽선",
+      "branch": "고령지사",
+      "section": "함양IC~옥포JCT",
+      "startKm": 95.73,
+      "endKm": 183.03
+    },
+    {
+      "year": 2005,
+      "route": "서해안선",
+      "branch": "함평지사",
+      "section": "목포IC~영광IC",
+      "startKm": 0,
+      "endKm": 76.72
+    },
+    {
+      "year": 2005,
+      "route": "서해안선",
+      "branch": "부안지사",
+      "section": "고창IC~동군산IC",
+      "startKm": 76.72,
+      "endKm": 146.11
+    },
+    {
+      "year": 2005,
+      "route": "서해안선",
+      "branch": "보령도로관리소",
+      "section": "동군산IC~광천IC",
+      "startKm": 146.11,
+      "endKm": 213.22
+    },
+    {
+      "year": 2005,
+      "route": "서해안선",
+      "branch": "당진지사",
+      "section": "광천IC~서평택IC",
+      "startKm": 213.22,
+      "endKm": 284.65
+    },
+    {
+      "year": 2005,
+      "route": "서해안선",
+      "branch": "화성지사",
+      "section": "서평택IC~안산JCT",
+      "startKm": 284.65,
+      "endKm": 325.8
+    },
+    {
+      "year": 2005,
+      "route": "서해안선",
+      "branch": "시흥지사",
+      "section": "안산JCT~서울",
+      "startKm": 325.8,
+      "endKm": 340.61
+    },
+    {
+      "year": 2005,
+      "route": "울산선",
+      "branch": "울산지사",
+      "section": "언양JCT~울산",
+      "startKm": 0,
+      "endKm": 14.3
+    },
+    {
+      "year": 2005,
+      "route": "익산장수선",
+      "branch": "무주지사",
+      "section": "장수IC~장수JCT",
+      "startKm": 57.63,
+      "endKm": 60.24
+    },
+    {
+      "year": 2005,
+      "route": "대구포항선",
+      "branch": "영천지사",
+      "section": "도동IC~장수IC",
+      "startKm": 0,
+      "endKm": 68.46
+    },
+    {
+      "year": 2005,
+      "route": "논산천안선/호남선",
+      "branch": "순천지사",
+      "section": "서순천IC~곡성IC",
+      "startKm": 0,
+      "endKm": 41.14
+    },
+    {
+      "year": 2005,
+      "route": "논산천안선/호남선",
+      "branch": "광주지사",
+      "section": "창평~백양사IC",
+      "startKm": 41.14,
+      "endKm": 111.78
+    },
+    {
+      "year": 2005,
+      "route": "논산천안선/호남선",
+      "branch": "전주지사",
+      "section": "백양사IC~익산IC",
+      "startKm": 111.78,
+      "endKm": 184.88
+    },
+    {
+      "year": 2005,
+      "route": "논산천안선/호남선",
+      "branch": "논산지사",
+      "section": "익산IC~논산JCT",
+      "startKm": 184.88,
+      "endKm": 195.16
+    },
+    {
+      "year": 2005,
+      "route": "중부선/통영대전선",
+      "branch": "고성도로관리소",
+      "section": "동통영IC~진주JCT",
+      "startKm": 0,
+      "endKm": 47.2
+    },
+    {
+      "year": 2005,
+      "route": "중부선/통영대전선",
+      "branch": "산청지사",
+      "section": "진주JCT~서상IC",
+      "startKm": 47.2,
+      "endKm": 125.8
+    },
+    {
+      "year": 2005,
+      "route": "중부선/통영대전선",
+      "branch": "무주지사",
+      "section": "서상IC~산내JCT",
+      "startKm": 125.8,
+      "endKm": 207.4
+    },
+    {
+      "year": 2005,
+      "route": "중부선/통영대전선",
+      "branch": "대전지사",
+      "section": "산내JCT~비룡JCT",
+      "startKm": 207.4,
+      "endKm": 215.7
+    },
+    {
+      "year": 2005,
+      "route": "중부선/통영대전선",
+      "branch": "진천지사",
+      "section": "남이JCT~일죽IC",
+      "startKm": 247.81,
+      "endKm": 306.83
+    },
+    {
+      "year": 2005,
+      "route": "중부선/통영대전선",
+      "branch": "경안지사",
+      "section": "호법JCT~하남JCT",
+      "startKm": 306.83,
+      "endKm": 365.03
+    },
+    {
+      "year": 2005,
+      "route": "제2중부선",
+      "branch": "경안지사",
+      "section": "마장JCT~산곡JCT",
+      "startKm": 326.41,
+      "endKm": 357.48
+    },
+    {
+      "year": 2005,
+      "route": "평택제천선",
+      "branch": "화성지사",
+      "section": "서평택IC~서안성IC",
+      "startKm": 0,
+      "endKm": 25.8
+    },
+    {
+      "year": 2005,
+      "route": "중부내륙선",
+      "branch": "창녕도로관리소",
+      "section": "내서JCT~현풍IC",
+      "startKm": 0,
+      "endKm": 52.38
+    },
+    {
+      "year": 2005,
+      "route": "중부내륙선",
+      "branch": "상주지사",
+      "section": "김천JCT~연풍IC",
+      "startKm": 114.38,
+      "endKm": 194.88
+    },
+    {
+      "year": 2005,
+      "route": "중부내륙선",
+      "branch": "충주지사",
+      "section": "연풍IC~여주JCT",
+      "startKm": 194.88,
+      "endKm": 265.62
+    },
+    {
+      "year": 2005,
+      "route": "영동선",
+      "branch": "군포지사",
+      "section": "서창JCT~신갈JCT",
+      "startKm": 0,
+      "endKm": 41.76
+    },
+    {
+      "year": 2005,
+      "route": "영동선",
+      "branch": "이천지사",
+      "section": "신갈JCT~여주JCT",
+      "startKm": 41.76,
+      "endKm": 114.09
+    },
+    {
+      "year": 2005,
+      "route": "영동선",
+      "branch": "원주지사",
+      "section": "여주JCT~둔내IC",
+      "startKm": 114.09,
+      "endKm": 176.59
+    },
+    {
+      "year": 2005,
+      "route": "영동선",
+      "branch": "대관령지사",
+      "section": "둔내IC~강릉JCT",
+      "startKm": 176.59,
+      "endKm": 234.39
+    },
+    {
+      "year": 2005,
+      "route": "중앙선",
+      "branch": "양산지사",
+      "section": "부산~대동JCT",
+      "startKm": 0,
+      "endKm": 10.12
+    },
+    {
+      "year": 2005,
+      "route": "중앙선",
+      "branch": "군위지사",
+      "section": "금호JCT~남안동IC",
+      "startKm": 108.58,
+      "endKm": 179.18
+    },
+    {
+      "year": 2005,
+      "route": "중앙선",
+      "branch": "영주도로관리소",
+      "section": "남안동IC~단양IC",
+      "startKm": 179.18,
+      "endKm": 246.87
+    },
+    {
+      "year": 2005,
+      "route": "중앙선",
+      "branch": "제천도로관리소",
+      "section": "단양IC~남원주IC",
+      "startKm": 246.87,
+      "endKm": 313.53
+    },
+    {
+      "year": 2005,
+      "route": "중앙선",
+      "branch": "홍천지사",
+      "section": "남원주IC~춘천IC",
+      "startKm": 313.53,
+      "endKm": 387.5
+    },
+    {
+      "year": 2005,
+      "route": "동해선",
+      "branch": "강릉지사",
+      "section": "동해IC~현남IC",
+      "startKm": 0,
+      "endKm": 60.73
+    },
+    {
+      "year": 2005,
+      "route": "서울외곽순환선",
+      "branch": "인천지사",
+      "section": "일산IC~시흥IC",
+      "startKm": 69.72,
+      "endKm": 94.12
+    },
+    {
+      "year": 2005,
+      "route": "서울외곽순환선",
+      "branch": "시흥지사",
+      "section": "시흥IC~평촌IC",
+      "startKm": 94.21,
+      "endKm": 113.5
+    },
+    {
+      "year": 2005,
+      "route": "서울외곽순환선",
+      "branch": "동서울지사",
+      "section": "판교JCT~평촌IC",
+      "startKm": 0,
+      "endKm": 114.52
+    },
+    {
+      "year": 2005,
+      "route": "남해제1지선",
+      "branch": "창원지사",
+      "section": "산인JCT~창원JCT",
+      "startKm": 113.58,
+      "endKm": 129.73
+    },
+    {
+      "year": 2005,
+      "route": "남해제2지선",
+      "branch": "창원지사",
+      "section": "냉정JCT~서부산",
+      "startKm": 0,
+      "endKm": 20.6
+    },
+    {
+      "year": 2005,
+      "route": "제2경인선",
+      "branch": "군포지사",
+      "section": "인천~서창JCT",
+      "startKm": 0,
+      "endKm": 9.83
+    },
+    {
+      "year": 2005,
+      "route": "제2경인선",
+      "branch": "시흥지사",
+      "section": "서창JCT~안양",
+      "startKm": 9.83,
+      "endKm": 26.65
+    },
+    {
+      "year": 2005,
+      "route": "경인선",
+      "branch": "인천지사",
+      "section": "인천~서울",
+      "startKm": 0,
+      "endKm": 23.89
+    },
+    {
+      "year": 2005,
+      "route": "호남선의지선",
+      "branch": "논산지사",
+      "section": "논산JCT~회덕JCT",
+      "startKm": 0,
+      "endKm": 53.97
+    },
+    {
+      "year": 2005,
+      "route": "대전남부순환선",
+      "branch": "논산지사",
+      "section": "서대전JCT~서대전IC",
+      "startKm": 0,
+      "endKm": 1.1
+    },
+    {
+      "year": 2005,
+      "route": "대전남부순환선",
+      "branch": "대전지사",
+      "section": "서대전IC~산내JCT",
+      "startKm": 1.1,
+      "endKm": 12.5
+    },
+    {
+      "year": 2005,
+      "route": "중부내륙지선",
+      "branch": "창녕도로관리소",
+      "section": "현풍IC~옥포JCT",
+      "startKm": 0,
+      "endKm": 15.71
+    },
+    {
+      "year": 2005,
+      "route": "중부내륙지선",
+      "branch": "군위지사",
+      "section": "옥포JCT~금호JCT",
+      "startKm": 15.71,
+      "endKm": 30
+    },
+    {
+      "year": 2005,
+      "route": "중앙선의 지선",
+      "branch": "양산지사",
+      "section": "대동JCT~양산JCT",
+      "startKm": 0,
+      "endKm": 8.2
+    },
+    {
+      "year": 2004,
+      "route": "경부선",
+      "branch": "양산지사",
+      "section": "부산~양산IC",
+      "startKm": 0,
+      "endKm": 15.44
+    },
+    {
+      "year": 2004,
+      "route": "경부선",
+      "branch": "울산지사",
+      "section": "양산IC~경주IC",
+      "startKm": 15.44,
+      "endKm": 68.3
+    },
+    {
+      "year": 2004,
+      "route": "경부선",
+      "branch": "대구지사",
+      "section": "경주IC~금호JCT",
+      "startKm": 68.3,
+      "endKm": 140.6
+    },
+    {
+      "year": 2004,
+      "route": "경부선",
+      "branch": "구미지사",
+      "section": "금호JCT~추풍령IC",
+      "startKm": 140.6,
+      "endKm": 213.8
+    },
+    {
+      "year": 2004,
+      "route": "경부선",
+      "branch": "영동지사",
+      "section": "추풍령IC~비룡JCT",
+      "startKm": 213.8,
+      "endKm": 270.42
+    },
+    {
+      "year": 2004,
+      "route": "경부선",
+      "branch": "대전지사",
+      "section": "비룡JCT~청주IC",
+      "startKm": 270.42,
+      "endKm": 307.56
+    },
+    {
+      "year": 2004,
+      "route": "경부선",
+      "branch": "천안지사",
+      "section": "청주IC~안성IC",
+      "startKm": 307.56,
+      "endKm": 363.06
+    },
+    {
+      "year": 2004,
+      "route": "경부선",
+      "branch": "수원지사",
+      "section": "안성IC~양재IC",
+      "startKm": 363.06,
+      "endKm": 418.7
+    },
+    {
+      "year": 2004,
+      "route": "남해선(순천부산)",
+      "branch": "순천지사",
+      "section": "서순천IC~섬진강교",
+      "startKm": 0,
+      "endKm": 32.02
+    },
+    {
+      "year": 2004,
+      "route": "남해선(순천부산)",
+      "branch": "진주지사",
+      "section": "섬진강교~함안IC",
+      "startKm": 32.02,
+      "endKm": 106.78
+    },
+    {
+      "year": 2004,
+      "route": "남해선(순천부산)",
+      "branch": "창원지사",
+      "section": "함안IC~냉정JCT",
+      "startKm": 106.78,
+      "endKm": 150.14
+    },
+    {
+      "year": 2004,
+      "route": "남해선(순천부산)",
+      "branch": "양산지사",
+      "section": "냉정JCT~부산",
+      "startKm": 150.14,
+      "endKm": 169.32
+    },
+    {
+      "year": 2004,
+      "route": "88올림픽선",
+      "branch": "광주지사",
+      "section": "고서JCT~담양IC",
+      "startKm": 0,
+      "endKm": 7.73
+    },
+    {
+      "year": 2004,
+      "route": "88올림픽선",
+      "branch": "남원도로관리소",
+      "section": "담양IC~함양IC",
+      "startKm": 7.73,
+      "endKm": 95.73
+    },
+    {
+      "year": 2004,
+      "route": "88올림픽선",
+      "branch": "고령지사",
+      "section": "함양IC~옥포JCT",
+      "startKm": 95.73,
+      "endKm": 183.03
+    },
+    {
+      "year": 2004,
+      "route": "서해안선",
+      "branch": "함평지사",
+      "section": "목포IC~영광IC",
+      "startKm": 0,
+      "endKm": 76.72
+    },
+    {
+      "year": 2004,
+      "route": "서해안선",
+      "branch": "부안지사",
+      "section": "고창IC~군산IC",
+      "startKm": 76.72,
+      "endKm": 146.11
+    },
+    {
+      "year": 2004,
+      "route": "서해안선",
+      "branch": "보령도로관리소",
+      "section": "군산IC~광천IC",
+      "startKm": 146.11,
+      "endKm": 213.22
+    },
+    {
+      "year": 2004,
+      "route": "서해안선",
+      "branch": "당진지사",
+      "section": "광천IC~서평택IC",
+      "startKm": 213.22,
+      "endKm": 284.65
+    },
+    {
+      "year": 2004,
+      "route": "서해안선",
+      "branch": "화성지사",
+      "section": "서평택IC~안산JCT",
+      "startKm": 284.65,
+      "endKm": 325.8
+    },
+    {
+      "year": 2004,
+      "route": "서해안선",
+      "branch": "시흥지사",
+      "section": "안산JCT~서울",
+      "startKm": 325.8,
+      "endKm": 340.61
+    },
+    {
+      "year": 2004,
+      "route": "울산선",
+      "branch": "울산지사",
+      "section": "언양JCT~울산",
+      "startKm": 0,
+      "endKm": 14.3
+    },
+    {
+      "year": 2004,
+      "route": "익산포항선",
+      "branch": "무주지사",
+      "section": "장수IC~장수JCT",
+      "startKm": 57.63,
+      "endKm": 60.24
+    },
+    {
+      "year": 2004,
+      "route": "대구포항선",
+      "branch": "영천지사",
+      "section": "도동IC~장수IC",
+      "startKm": 0,
+      "endKm": 68.458
+    },
+    {
+      "year": 2004,
+      "route": "논산천안선/호남선",
+      "branch": "순천지사",
+      "section": "서순천IC~곡성IC",
+      "startKm": 0,
+      "endKm": 41.14
+    },
+    {
+      "year": 2004,
+      "route": "논산천안선/호남선",
+      "branch": "광주지사",
+      "section": "창평~백양사IC",
+      "startKm": 41.14,
+      "endKm": 111.78
+    },
+    {
+      "year": 2004,
+      "route": "논산천안선/호남선",
+      "branch": "전주지사",
+      "section": "백양사IC~익산IC",
+      "startKm": 111.78,
+      "endKm": 184.88
+    },
+    {
+      "year": 2004,
+      "route": "논산천안선/호남선",
+      "branch": "논산지사",
+      "section": "익산IC~논산JCT",
+      "startKm": 184.88,
+      "endKm": 195.16
+    },
+    {
+      "year": 2004,
+      "route": "중부선/통영대전선",
+      "branch": "산청지사",
+      "section": "진주JCT~서상IC",
+      "startKm": 47.15,
+      "endKm": 125.8
+    },
+    {
+      "year": 2004,
+      "route": "중부선/통영대전선",
+      "branch": "무주지사",
+      "section": "서상IC~산내JCT",
+      "startKm": 125.8,
+      "endKm": 207.4
+    },
+    {
+      "year": 2004,
+      "route": "중부선/통영대전선",
+      "branch": "대전지사",
+      "section": "산내JCT~비룡JCT",
+      "startKm": 207.4,
+      "endKm": 215.7
+    },
+    {
+      "year": 2004,
+      "route": "중부선/통영대전선",
+      "branch": "진천지사",
+      "section": "남이JCT~일죽IC",
+      "startKm": 247.81,
+      "endKm": 306.83
+    },
+    {
+      "year": 2004,
+      "route": "중부선/통영대전선",
+      "branch": "경안지사",
+      "section": "일죽IC~하남JCT",
+      "startKm": 306.83,
+      "endKm": 365.03
+    },
+    {
+      "year": 2004,
+      "route": "제2중부선",
+      "branch": "경안지사",
+      "section": "마장JCT~산곡JCT",
+      "startKm": 326.41,
+      "endKm": 357.48
+    },
+    {
+      "year": 2004,
+      "route": "평택제천선",
+      "branch": "화성지사",
+      "section": "서평택IC~서안성IC",
+      "startKm": 0,
+      "endKm": 25.8
+    },
+    {
+      "year": 2004,
+      "route": "중부내륙선",
+      "branch": "창녕도로관리소",
+      "section": "내서JCT~현풍IC",
+      "startKm": 0,
+      "endKm": 52.38
+    },
+    {
+      "year": 2004,
+      "route": "중부내륙선",
+      "branch": "상주지사",
+      "section": "김천JCT~연풍IC",
+      "startKm": 114.38,
+      "endKm": 194.88
+    },
+    {
+      "year": 2004,
+      "route": "중부내륙선",
+      "branch": "충주지사",
+      "section": "연풍IC~여주JCT",
+      "startKm": 194.88,
+      "endKm": 265.62
+    },
+    {
+      "year": 2004,
+      "route": "영동선",
+      "branch": "군포지사",
+      "section": "서창JCT~신갈JCT",
+      "startKm": 0,
+      "endKm": 41.76
+    },
+    {
+      "year": 2004,
+      "route": "영동선",
+      "branch": "이천지사",
+      "section": "신갈JCT~여주JCT",
+      "startKm": 41.76,
+      "endKm": 114.09
+    },
+    {
+      "year": 2004,
+      "route": "영동선",
+      "branch": "원주지사",
+      "section": "여주JCT~둔내IC",
+      "startKm": 114.09,
+      "endKm": 176.59
+    },
+    {
+      "year": 2004,
+      "route": "영동선",
+      "branch": "대관령지사",
+      "section": "둔내IC~강릉JCT",
+      "startKm": 176.59,
+      "endKm": 234.39
+    },
+    {
+      "year": 2004,
+      "route": "중앙선",
+      "branch": "양산지사",
+      "section": "부산~대동JCT",
+      "startKm": 0,
+      "endKm": 10.12
+    },
+    {
+      "year": 2004,
+      "route": "중앙선",
+      "branch": "군위지사",
+      "section": "금호JCT~남안동IC",
+      "startKm": 108.58,
+      "endKm": 179.18
+    },
+    {
+      "year": 2004,
+      "route": "중앙선",
+      "branch": "영주도로관리소",
+      "section": "남안동IC~단양IC",
+      "startKm": 179.18,
+      "endKm": 246.98
+    },
+    {
+      "year": 2004,
+      "route": "중앙선",
+      "branch": "제천도로관리소",
+      "section": "단양IC~남원주IC",
+      "startKm": 246.98,
+      "endKm": 313.53
+    },
+    {
+      "year": 2004,
+      "route": "중앙선",
+      "branch": "홍천지사",
+      "section": "남원주IC~춘천IC",
+      "startKm": 313.53,
+      "endKm": 387.33
+    },
+    {
+      "year": 2004,
+      "route": "동해선",
+      "branch": "강릉지사",
+      "section": "동해IC~현남IC",
+      "startKm": 0,
+      "endKm": 60.73
+    },
+    {
+      "year": 2004,
+      "route": "서울외곽순환선",
+      "branch": "인천지사",
+      "section": "일산IC~시흥IC",
+      "startKm": 69.72,
+      "endKm": 94.12
+    },
+    {
+      "year": 2004,
+      "route": "서울외곽순환선",
+      "branch": "시흥지사",
+      "section": "시흥IC~평촌IC",
+      "startKm": 94.21,
+      "endKm": 113.5
+    },
+    {
+      "year": 2004,
+      "route": "서울외곽순환선",
+      "branch": "동서울지사",
+      "section": "판교JCT~평촌IC",
+      "startKm": 0,
+      "endKm": 114.52
+    },
+    {
+      "year": 2004,
+      "route": "남해제1지선",
+      "branch": "창원지사",
+      "section": "산인JCT~창원JCT",
+      "startKm": 113.58,
+      "endKm": 129.73
+    },
+    {
+      "year": 2004,
+      "route": "남해제2지선",
+      "branch": "창원지사",
+      "section": "냉정JCT~서부산",
+      "startKm": 0,
+      "endKm": 20.6
+    },
+    {
+      "year": 2004,
+      "route": "제2경인선",
+      "branch": "군포지사",
+      "section": "인천~서창JCT",
+      "startKm": 0,
+      "endKm": 9.83
+    },
+    {
+      "year": 2004,
+      "route": "제2경인선",
+      "branch": "시흥지사",
+      "section": "서창JCT~안양",
+      "startKm": 9.83,
+      "endKm": 26.65
+    },
+    {
+      "year": 2004,
+      "route": "경인선",
+      "branch": "인천지사",
+      "section": "인천~서울",
+      "startKm": 0,
+      "endKm": 23.89
+    },
+    {
+      "year": 2004,
+      "route": "호남선의지선",
+      "branch": "논산지사",
+      "section": "논산JCT~회덕JCT",
+      "startKm": 0,
+      "endKm": 53.97
+    },
+    {
+      "year": 2004,
+      "route": "대전남부순환선",
+      "branch": "논산지사",
+      "section": "서대전JCT~서대전IC",
+      "startKm": 0,
+      "endKm": 1.1
+    },
+    {
+      "year": 2004,
+      "route": "대전남부순환선",
+      "branch": "대전지사",
+      "section": "서대전IC~산내JCT",
+      "startKm": 1.1,
+      "endKm": 12.5
+    },
+    {
+      "year": 2004,
+      "route": "중부내륙지선",
+      "branch": "창녕도로관리소",
+      "section": "섬진강교~옥포JCT",
+      "startKm": 0,
+      "endKm": 15.71
+    },
+    {
+      "year": 2004,
+      "route": "중부내륙지선",
+      "branch": "군위지사",
+      "section": "옥포JCT~금호JCT",
+      "startKm": 15.71,
+      "endKm": 30
+    },
+    {
+      "year": 2004,
+      "route": "중앙선의 지선",
+      "branch": "창원지사",
+      "section": "대동JCT~양산JCT",
+      "startKm": 0,
+      "endKm": 8.2
+    },
+    {
+      "year": 2003,
+      "route": "경부선",
+      "branch": "양산지사",
+      "section": "부산~양산IC",
+      "startKm": 0,
+      "endKm": 15.4
+    },
+    {
+      "year": 2003,
+      "route": "경부선",
+      "branch": "울산지사",
+      "section": "양산IC~경주IC",
+      "startKm": 15.4,
+      "endKm": 68.3
+    },
+    {
+      "year": 2003,
+      "route": "경부선",
+      "branch": "대구지사",
+      "section": "경주IC~금호JCT",
+      "startKm": 68.3,
+      "endKm": 140.6
+    },
+    {
+      "year": 2003,
+      "route": "경부선",
+      "branch": "구미지사",
+      "section": "금호JCT~추풍령IC",
+      "startKm": 140.6,
+      "endKm": 213.8
+    },
+    {
+      "year": 2003,
+      "route": "경부선",
+      "branch": "영동지사",
+      "section": "추풍령IC~비룡JCT",
+      "startKm": 213.8,
+      "endKm": 270.42
+    },
+    {
+      "year": 2003,
+      "route": "경부선",
+      "branch": "대전지사",
+      "section": "비룡JCT~청주IC",
+      "startKm": 270.42,
+      "endKm": 307.56
+    },
+    {
+      "year": 2003,
+      "route": "경부선",
+      "branch": "천안지사",
+      "section": "청주IC~안성IC",
+      "startKm": 307.56,
+      "endKm": 363.06
+    },
+    {
+      "year": 2003,
+      "route": "경부선",
+      "branch": "수원지사",
+      "section": "안성IC~양재IC",
+      "startKm": 363.06,
+      "endKm": 425.48
+    },
+    {
+      "year": 2003,
+      "route": "남해선(순천부산)",
+      "branch": "순천지사",
+      "section": "서순천IC~섬진강교",
+      "startKm": 0,
+      "endKm": 32.02
+    },
+    {
+      "year": 2003,
+      "route": "남해선(순천부산)",
+      "branch": "진주지사",
+      "section": "섬진강교~함안IC",
+      "startKm": 32.02,
+      "endKm": 106.78
+    },
+    {
+      "year": 2003,
+      "route": "남해선(순천부산)",
+      "branch": "창원지사",
+      "section": "함안IC~냉정JCT",
+      "startKm": 106.78,
+      "endKm": 150.14
+    },
+    {
+      "year": 2003,
+      "route": "남해선(순천부산)",
+      "branch": "양산지사",
+      "section": "냉정JCT~부산",
+      "startKm": 150.14,
+      "endKm": 169.32
+    },
+    {
+      "year": 2003,
+      "route": "88올림픽선",
+      "branch": "광주지사",
+      "section": "고서JCT~담양IC",
+      "startKm": 0,
+      "endKm": 7.73
+    },
+    {
+      "year": 2003,
+      "route": "88올림픽선",
+      "branch": "남원도로관리소",
+      "section": "담양IC~함양IC",
+      "startKm": 7.73,
+      "endKm": 95.73
+    },
+    {
+      "year": 2003,
+      "route": "88올림픽선",
+      "branch": "고령지사",
+      "section": "함양IC~옥포JCT",
+      "startKm": 95.73,
+      "endKm": 183.03
+    },
+    {
+      "year": 2003,
+      "route": "서해안선",
+      "branch": "함평지사",
+      "section": "목포IC~영광IC",
+      "startKm": 0,
+      "endKm": 76.72
+    },
+    {
+      "year": 2003,
+      "route": "서해안선",
+      "branch": "부안지사",
+      "section": "고창IC~동군산IC",
+      "startKm": 76.72,
+      "endKm": 146.11
+    },
+    {
+      "year": 2003,
+      "route": "서해안선",
+      "branch": "보령도로관리소",
+      "section": "동군산IC~광천IC",
+      "startKm": 146.11,
+      "endKm": 213.22
+    },
+    {
+      "year": 2003,
+      "route": "서해안선",
+      "branch": "당진지사",
+      "section": "광천IC~서평택IC",
+      "startKm": 213.22,
+      "endKm": 284.65
+    },
+    {
+      "year": 2003,
+      "route": "서해안선",
+      "branch": "화성지사",
+      "section": "서평택IC~안산JCT",
+      "startKm": 284.65,
+      "endKm": 325.8
+    },
+    {
+      "year": 2003,
+      "route": "서해안선",
+      "branch": "시흥지사",
+      "section": "안산JCT~서울",
+      "startKm": 325.8,
+      "endKm": 340.61
+    },
+    {
+      "year": 2003,
+      "route": "울산선",
+      "branch": "울산지사",
+      "section": "언양JCT~울산",
+      "startKm": 0,
+      "endKm": 14.3
+    },
+    {
+      "year": 2003,
+      "route": "익산포항선",
+      "branch": "무주지사",
+      "section": "장수IC~장수JCT",
+      "startKm": 57.63,
+      "endKm": 60.24
+    },
+    {
+      "year": 2003,
+      "route": "논산천안선/호남선",
+      "branch": "순천지사",
+      "section": "서순천IC~곡성IC",
+      "startKm": 0,
+      "endKm": 41.14
+    },
+    {
+      "year": 2003,
+      "route": "논산천안선/호남선",
+      "branch": "광주지사",
+      "section": "창평~백양사IC",
+      "startKm": 41.14,
+      "endKm": 111.78
+    },
+    {
+      "year": 2003,
+      "route": "논산천안선/호남선",
+      "branch": "전주지사",
+      "section": "백양사IC~익산IC",
+      "startKm": 111.78,
+      "endKm": 184.88
+    },
+    {
+      "year": 2003,
+      "route": "논산천안선/호남선",
+      "branch": "논산지사",
+      "section": "익산IC~논산JCT",
+      "startKm": 184.88,
+      "endKm": 195.16
+    },
+    {
+      "year": 2003,
+      "route": "중부선/통영대전선",
+      "branch": "산청지사",
+      "section": "진주JCT~서상IC",
+      "startKm": 47.15,
+      "endKm": 125.8
+    },
+    {
+      "year": 2003,
+      "route": "중부선/통영대전선",
+      "branch": "무주지사",
+      "section": "서상IC~산내JCT",
+      "startKm": 125.8,
+      "endKm": 207.4
+    },
+    {
+      "year": 2003,
+      "route": "중부선/통영대전선",
+      "branch": "대전지사",
+      "section": "산내JCT~비룡JCT",
+      "startKm": 207.4,
+      "endKm": 215.7
+    },
+    {
+      "year": 2003,
+      "route": "중부선/통영대전선",
+      "branch": "진천지사",
+      "section": "남이JCT~일죽IC",
+      "startKm": 247.81,
+      "endKm": 306.81
+    },
+    {
+      "year": 2003,
+      "route": "중부선/통영대전선",
+      "branch": "경안지사",
+      "section": "일죽IC~하남JCT",
+      "startKm": 306.81,
+      "endKm": 365.03
+    },
+    {
+      "year": 2003,
+      "route": "제2중부선",
+      "branch": "경안지사",
+      "section": "마장JCT~산곡JCT",
+      "startKm": 326.41,
+      "endKm": 357.48
+    },
+    {
+      "year": 2003,
+      "route": "평택제천선",
+      "branch": "화성지사",
+      "section": "서평택IC~서안성IC",
+      "startKm": 0,
+      "endKm": 25.8
+    },
+    {
+      "year": 2003,
+      "route": "중부내륙선",
+      "branch": "창녕도로관리소",
+      "section": "내서JCT~현풍IC",
+      "startKm": 0,
+      "endKm": 52.38
+    },
+    {
+      "year": 2003,
+      "route": "중부내륙선",
+      "branch": "상주지사",
+      "section": "김천JCT~연풍IC",
+      "startKm": 114.38,
+      "endKm": 146.46
+    },
+    {
+      "year": 2003,
+      "route": "중부내륙선",
+      "branch": "충주지사",
+      "section": "연풍IC~여주JCT",
+      "startKm": 224,
+      "endKm": 265.6
+    },
+    {
+      "year": 2003,
+      "route": "영동선",
+      "branch": "군포지사",
+      "section": "서창JCT~신갈JCT",
+      "startKm": 0,
+      "endKm": 41.76
+    },
+    {
+      "year": 2003,
+      "route": "영동선",
+      "branch": "이천지사",
+      "section": "신갈JCT~여주JCT",
+      "startKm": 41.76,
+      "endKm": 114.09
+    },
+    {
+      "year": 2003,
+      "route": "영동선",
+      "branch": "원주지사",
+      "section": "여주JCT~둔내IC",
+      "startKm": 114.09,
+      "endKm": 176.59
+    },
+    {
+      "year": 2003,
+      "route": "영동선",
+      "branch": "대관령지사",
+      "section": "둔내IC~강릉JCT",
+      "startKm": 176.59,
+      "endKm": 234.39
+    },
+    {
+      "year": 2003,
+      "route": "중앙선",
+      "branch": "양산지사",
+      "section": "부산~대동JCT",
+      "startKm": 0,
+      "endKm": 10.12
+    },
+    {
+      "year": 2003,
+      "route": "중앙선",
+      "branch": "영주도로관리소",
+      "section": "남안동IC~단양IC",
+      "startKm": 179.18,
+      "endKm": 246.98
+    },
+    {
+      "year": 2003,
+      "route": "중앙선",
+      "branch": "제천도로관리소",
+      "section": "단양IC~남원주IC",
+      "startKm": 246.98,
+      "endKm": 313.53
+    },
+    {
+      "year": 2003,
+      "route": "중앙선",
+      "branch": "홍천지사",
+      "section": "남원주IC~춘천IC",
+      "startKm": 313.53,
+      "endKm": 387.33
+    },
+    {
+      "year": 2003,
+      "route": "동해선",
+      "branch": "강릉지사",
+      "section": "동해IC~현남IC",
+      "startKm": 0,
+      "endKm": 60.73
+    },
+    {
+      "year": 2003,
+      "route": "서울외곽순환선",
+      "branch": "인천지사",
+      "section": "일산IC~시흥IC",
+      "startKm": 69.72,
+      "endKm": 94.12
+    },
+    {
+      "year": 2003,
+      "route": "서울외곽순환선",
+      "branch": "시흥지사",
+      "section": "시흥IC~평촌IC",
+      "startKm": 94.21,
+      "endKm": 113.5
+    },
+    {
+      "year": 2003,
+      "route": "서울외곽순환선",
+      "branch": "동서울지사",
+      "section": "판교JCT~판교JCT",
+      "startKm": 0,
+      "endKm": 127.84
+    },
+    {
+      "year": 2003,
+      "route": "남해제1지선",
+      "branch": "창원지사",
+      "section": "산인JCT~창원JCT",
+      "startKm": 113.58,
+      "endKm": 129.73
+    },
+    {
+      "year": 2003,
+      "route": "남해제2지선",
+      "branch": "창원지사",
+      "section": "냉정JCT~서부산",
+      "startKm": 0,
+      "endKm": 20.6
+    },
+    {
+      "year": 2003,
+      "route": "제2경인선",
+      "branch": "군포지사",
+      "section": "인천~서창JCT",
+      "startKm": 0,
+      "endKm": 9.83
+    },
+    {
+      "year": 2003,
+      "route": "제2경인선",
+      "branch": "시흥지사",
+      "section": "서창JCT~안양",
+      "startKm": 9.83,
+      "endKm": 26.65
+    },
+    {
+      "year": 2003,
+      "route": "경인선",
+      "branch": "인천지사",
+      "section": "인천~서울",
+      "startKm": 0,
+      "endKm": 23.89
+    },
+    {
+      "year": 2003,
+      "route": "호남선의지선",
+      "branch": "논산지사",
+      "section": "논산JCT~회덕JCT",
+      "startKm": 0,
+      "endKm": 53.97
+    },
+    {
+      "year": 2003,
+      "route": "대전남부순환선",
+      "branch": "논산지사",
+      "section": "서대전JCT~서대전IC",
+      "startKm": 0,
+      "endKm": 1.1
+    },
+    {
+      "year": 2003,
+      "route": "대전남부순환선",
+      "branch": "대전지사",
+      "section": "서대전IC~산내JCT",
+      "startKm": 1.1,
+      "endKm": 12.51
+    },
+    {
+      "year": 2003,
+      "route": "중부내륙지선",
+      "branch": "창녕도로관리소",
+      "section": "현풍IC~옥포JCT",
+      "startKm": 0,
+      "endKm": 15.71
+    },
+    {
+      "year": 2003,
+      "route": "중부내륙지선",
+      "branch": "군위지사",
+      "section": "옥포JCT~금호JCT",
+      "startKm": 15.71,
+      "endKm": 30
+    },
+    {
+      "year": 2003,
+      "route": "중앙선의 지선",
+      "branch": "양산지사",
+      "section": "대동JCT~양산JCT",
+      "startKm": 0,
+      "endKm": 8.2
+    }
+  ]
+}

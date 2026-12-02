@@ -1,0 +1,45 @@
+{
+  "_설명": "모두 [가설]이다. 운영 경험과 매뉴얼에 맞게 이 파일만 고치면 된다. 코드는 고치지 않아도 된다.",
+  "searchKm": {
+    "openings": 5,
+    "ramps": 20,
+    "vms": 20,
+    "entry": 20,
+    "entryStationToVms": 5
+  },
+  "limits": { "ramps": 3, "openings": 3, "tow": 5, "rescue": 12, "rescuePerType": 3, "bypass": 5 },
+  "vmsBands": [
+    { "name": "가까운 곳", "minKm": 0, "targetKm": 0 },
+    { "name": "5km 부근", "minKm": 3, "maxKm": 8, "targetKm": 5 },
+    { "name": "10km 이상", "minKm": 10, "targetKm": 10 }
+  ],
+  "vmsLineMaxLength": 24,
+  "laneBoundaryKm": 3,
+  "rescueTypes": ["고속도로순찰대", "구조대", "응급의료기관", "종합병원", "소방본부"],
+  "patrolType": "고속도로순찰대",
+  "patrolNamePattern": "고속도로\\s*순찰대",
+  "towNamePattern": "렉카|레카|렉커|레커|랙카|견인|구난",
+  "medicalTypes": ["응급의료기관", "종합병원"],
+  "alert": { "types": ["사고"], "maxAgeMinutes": 120, "pollSeconds": 30 },
+  "icAliases": { "수원IC": "수원신갈IC" },
+  "levelNames": { "minor": "갓길·1개 차로 차단", "partial": "2개 이상 차로 차단(일부 통행)", "full": "전면 차단", "offMainline": "본선 외 사고 (본선 차단으로 계산하지 않음)" },
+  "scenarios": {
+    "offMainline": [
+      { "name": "1안: 발생 위치 그대로 안내", "actions": ["vms", "tow", "rescue"] }
+    ],
+    "minor": [
+      { "name": "1안: 안내와 현장 처리", "actions": ["vms", "tow", "rescue"] },
+      { "name": "2안: 1안 + 상류 진입조절 1단계", "actions": ["vms", "tow", "rescue", "entry1"] }
+    ],
+    "partial": [
+      { "name": "1안: 안내와 현장 처리", "actions": ["vms", "tow", "rescue"] },
+      { "name": "2안: 1안 + 상류 진입조절 1단계", "actions": ["vms", "tow", "rescue", "entry1"] },
+      { "name": "3안: 2안 + 상류 비상연결로·우회 안내", "actions": ["vms", "tow", "rescue", "entry1", "ramp"] }
+    ],
+    "full": [
+      { "name": "1안: 상류 비상연결로 이탈 + 진입조절 2단계", "actions": ["vms", "tow", "ramp", "entry2"] },
+      { "name": "2안: 1안 + 개구부 개방(긴급차량 진입)", "actions": ["vms", "tow", "ramp", "entry2", "openingAccess"] },
+      { "name": "3안: 1안 + 개구부 개방(갇힌 차량 회차)", "actions": ["vms", "tow", "ramp", "entry2", "openingTurn"] }
+    ]
+  }
+}
