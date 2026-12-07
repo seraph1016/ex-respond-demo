@@ -29,6 +29,7 @@ const FILES = {
   "/app.js": ["app.js", "text/javascript; charset=utf-8"],
   "/api.js": ["api.js", "text/javascript; charset=utf-8"],
   "/feedback-ui.js": ["feedback-ui.js", "text/javascript; charset=utf-8"],
+  "/share.js": ["share.js", "text/javascript; charset=utf-8"],
   "/lanemath.js": ["lanemath.js", "text/javascript; charset=utf-8"],
   "/map.js": ["map.js", "text/javascript; charset=utf-8"],
   "/mapmath.js": ["mapmath.js", "text/javascript; charset=utf-8"],

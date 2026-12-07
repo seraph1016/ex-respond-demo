@@ -1,6 +1,7 @@
 // 화면. 받은 값은 모두 글자로만 넣는다(textContent). innerHTML 을 쓰지 않는다.
 import { createApi } from "/api.js";
 import { createMapView } from "/map.js";
+import { toQuery, fromQuery } from "/share.js";
 import { feedbackBox } from "/feedback-ui.js";
 import { blockChips, readBlocked, toggleBlocked, limitBlocked, autoLanes } from "/lanemath.js";
 
@@ -267,7 +268,7 @@ function signs(items) {
 
 function actionBlock(action, isNew) {
   const body = action.note ? el("p", { class: "hint" }, action.note) : action.id === "vms" ? signs(action.items) : table(COLUMNS[action.id], action.items);
-  return el("section", { class: "action" }, el("h3", {}, action.title, isNew ? el("em", {}, "추가·변경") : null), body);
+  return el("section", { class: "action", "data-action": action.id }, el("h3", {}, action.title, isNew ? el("em", {}, "추가·변경") : null), body);
 }
 
 function render(data) {
@@ -316,12 +317,39 @@ function render(data) {
     ),
   );
 
+  // 바로가기: 지금 고른 안에 해당 항목이 있으면 그리로 옮긴다.
+  const go = (target) => target?.scrollIntoView({ block: "start", behavior: "auto" });
+  const jump = el("nav", { class: "jump", "aria-label": "결과 바로가기" });
+  for (const [label, find] of [
+    ["VMS", () => panel.querySelector('[data-action="vms"]')],
+    ["렉카", () => panel.querySelector('[data-action="tow"]')],
+    ["순찰대", () => panel.querySelector('[data-action="rescue"]')],
+    ["지도", () => mapSection],
+  ]) {
+    // 전면 차단처럼 어느 안에도 없는 항목은 단추를 만들지 않는다.
+    const id = { VMS: "vms", 렉카: "tow", 순찰대: "rescue" }[label];
+    if (id && !scenarios.some((s) => s.actions.some((a) => a.id === id))) continue;
+    const button = el("button", { type: "button" }, label);
+    button.addEventListener("click", () => go(find()));
+    jump.append(button);
+  }
+  const copy = el("button", { type: "button" }, "주소 복사");
+  copy.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(location.href);
+      copy.textContent = "복사했습니다";
+    } catch {
+      copy.textContent = "주소창에서 복사하세요";
+    }
+  });
+  jump.append(copy);
+
   // 넓은 화면은 왼쪽 조치·오른쪽 지도, 좁은 화면은 상황·지도·조치 순(style.css)
   results.replaceChildren(
     el(
       "div",
       { class: "board" },
-      el("div", { class: "head" }, summary, warnings),
+      el("div", { class: "head" }, summary, jump, warnings),
       mapSection,
       el("div", { class: "actions-col" }, tabs, panel, reason, feedbackOn ? feedbackBox({ el, api, incident, scenarios }) : null),
     ),
@@ -343,7 +371,9 @@ form.addEventListener("submit", async (event) => {
   const button = form.querySelector(".primary");
   button.disabled = true;
   try {
-    render(await api.scenarios(input));
+    const data = await api.scenarios(input);
+    history.replaceState(null, "", toQuery(input)); // 주소를 복사하면 같은 결과가 열린다.
+    render(data);
   } catch (e) {
     // 이전 결과가 새 입력의 결과처럼 보이지 않게 지운다.
     results.replaceChildren(el("p", { class: "empty" }, "시나리오를 만들지 못했습니다."));
@@ -356,6 +386,7 @@ form.addEventListener("submit", async (event) => {
 form.elements.route.addEventListener("change", () => {
   applyRoute();
   form.elements.blocked.value = "";
+  history.replaceState(null, "", location.pathname);
   refreshLanes();
   // 다른 노선의 결과가 남아 있지 않게 지운다.
   results.replaceChildren(el("p", { class: "empty" }, "사고를 입력하고 시나리오 만들기를 누르세요."));
@@ -556,18 +587,30 @@ $("#alert-demo").addEventListener("click", () => pollAlerts({ demo: true, show: 
 $("#alert-close").addEventListener("click", () => (popup.hidden = true));
 
 // 상황실의 다른 프로그램이 주소로 사고를 넘길 수 있다(docs/api.md). auto=1 이면 바로 만든다.
-function fromAddress() {
-  const query = new URLSearchParams(location.search);
-  if (!query.has("km")) return;
-  const incident = Object.fromEntries(["route", "direction", "km", "blocked", "place", "type", "lanes"].map((k) => [k, query.get(k) ?? undefined]));
-  incident.route ??= "경부선";
-  const auto = query.get("auto") === "1";
-  return applyIncident(auto ? incident : { ...incident, place: undefined }, { submit: auto });
+async function fromAddress() {
+  const incident = fromQuery(location.search);
+  if (!incident) return;
+  if (!incident.history) return applyIncident(incident.auto ? incident : { ...incident, place: undefined }, { submit: incident.auto });
+  // 과거 사고: 날짜와 번호를 고른 상태로 만든다.
+  if (!routes.some((r) => r.name === incident.route)) return showError(`지원하지 않는 노선입니다: ${incident.route}`);
+  form.elements.route.value = incident.route;
+  applyRoute();
+  setMode("history");
+  form.elements.history.value = incident.history;
+  await loadIncidents();
+  form.elements.pick.value = incident.pick ?? "";
+  if (!form.elements.pick.value) return showError("주소의 사고를 찾지 못했습니다. 목록에서 골라 주세요.");
+  await refreshLanes();
+  form.elements.blocked.value = incident.blocked ?? "";
+  form.elements.place.value = incident.place ?? "";
+  if (incident.lanes) form.elements.lanes.value = incident.lanes;
+  drawChips();
+  form.requestSubmit();
 }
 
 init()
   .then(() => {
-    fromAddress();
+    fromAddress().catch((e) => showError(e.message));
     // 새로 받은 뒤에 알림을 확인해야 팝업도 최신이다.
     (demo ? Promise.resolve() : refreshToday()).then(watchAlerts);
   })
