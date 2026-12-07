@@ -12,6 +12,7 @@ import { analyze, listIncidents, findLanes } from "../processing/run.mjs";
 import { checksFor } from "../processing/render.mjs";
 import { pickAlerts, pickToday } from "../processing/alerts.mjs";
 import { collectEvents, kstDate } from "../input/events.mjs";
+import { supabaseStore, readEntry } from "./feedback.mjs";
 
 const webDir = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(webDir, "..");
@@ -27,6 +28,7 @@ const FILES = {
   "/": ["index.html", "text/html; charset=utf-8"],
   "/app.js": ["app.js", "text/javascript; charset=utf-8"],
   "/api.js": ["api.js", "text/javascript; charset=utf-8"],
+  "/feedback-ui.js": ["feedback-ui.js", "text/javascript; charset=utf-8"],
   "/lanemath.js": ["lanemath.js", "text/javascript; charset=utf-8"],
   "/map.js": ["map.js", "text/javascript; charset=utf-8"],
   "/mapmath.js": ["mapmath.js", "text/javascript; charset=utf-8"],
@@ -56,7 +58,7 @@ function send(res, status, type, body) {
 }
 const sendJson = (res, status, value) => send(res, status, "application/json; charset=utf-8", JSON.stringify(value));
 
-async function readInput(req) {
+async function readBody(req) {
   if (!String(req.headers["content-type"]).startsWith("application/json")) throw new HttpError(415, "JSON 으로 보내 주세요.");
   const chunks = [];
   let size = 0;
@@ -71,6 +73,11 @@ async function readInput(req) {
   } catch {
     throw new HttpError(400, "요청 형식이 올바르지 않습니다.");
   }
+  return body;
+}
+
+async function readInput(req) {
+  const body = await readBody(req);
   const input = {};
   for (const key of INPUT_KEYS) {
     const value = body?.[key];
@@ -153,6 +160,24 @@ const NO_KEY = "인증키가 없어 새로 받지 못합니다. 12주차 폴더�
 const DEMO_MESSAGE = "공개 데모에서는 실시간 자료를 받지 않습니다. 받아 둔 과거 자료로 시연합니다.";
 const FETCH_FAILED = "실시간 자료를 받지 못했습니다. 저장된 자료를 보여 줍니다.";
 
+// 의견 저장소 설정은 환경변수에서만 읽는다(저장소에 키를 넣지 않는다). 없으면 의견 칸을 쓰지 않는다.
+async function configuredStore() {
+  return supabaseStore({ url: process.env.SUPABASE_URL, publishableKey: process.env.SUPABASE_PUBLISHABLE_KEY });
+}
+
+async function feedbackResponse(req, store) {
+  if (!store) throw new HttpError(404, "의견 칸을 쓰지 않는 설정입니다.");
+  const entry = readEntry(await readBody(req));
+  if (!entry) throw new HttpError(400, "판정과 채택한 안을 고르고, 의견은 1000자 안으로 적어 주세요.");
+  try {
+    await store.submit(entry);
+  } catch (e) {
+    console.error(e.message);
+    throw new HttpError(502, "의견 저장소에 연결하지 못했습니다. 잠시 뒤 다시 시도하세요.");
+  }
+  return { ok: true };
+}
+
 // 간격 안의 요청과 동시에 온 요청은 마지막 호출의 결과를 함께 쓴다.
 function createRefresher(collect) {
   let last = null;
@@ -173,12 +198,13 @@ function createRefresher(collect) {
   };
 }
 
-async function api(req, res, url, dataDir, refresh, demo) {
+async function api(req, res, url, dataDir, refresh, demo, feedback) {
   const route = `${req.method} ${url.pathname}`;
   if (route === "GET /api/v1/config") {
     const routes = JSON.parse(await readFile(path.join(root, "config", "routes.json"), "utf8"));
     return sendJson(res, 200, {
       demo,
+      feedback: Boolean(await feedback()),
       routes: Object.entries(routes).map(([name, r]) => ({ name, directions: Object.keys(r.directions), kmRange: r.kmRange ?? null })),
       places: ["진출로", "진입로", "램프", "요금소 광장"],
       types: ["사고", "고장"],
@@ -207,6 +233,9 @@ async function api(req, res, url, dataDir, refresh, demo) {
     await readInput(req); // JSON 요청만 받아, 다른 사이트의 양식으로는 부를 수 없게 한다.
     return sendJson(res, 200, demo ? { ok: false, fetched: false, demo: true, message: DEMO_MESSAGE } : await refresh());
   }
+  if (route === "POST /api/v1/feedback") {
+    return sendJson(res, 200, await feedbackResponse(req, await feedback()));
+  }
   if (route === "POST /api/v1/scenarios") {
     return sendJson(res, 200, await scenarioResponse(await readInput(req), dataDir));
   }
@@ -216,8 +245,10 @@ async function api(req, res, url, dataDir, refresh, demo) {
 // 요청 하나를 처리하는 함수. 로컬 서버(createServer)와 Vercel 함수(deploy/api/index.js)가 함께 쓴다.
 // collect: 실시간 자료를 받아 data/ 를 갱신하는 함수. 없으면 새로고침은 안내만 한다.
 // demo: 공개 읽기 전용. 어떤 주소로 열어도 되고, 실시간 수집과 오늘 사고는 쓰지 않는다.
-export function createHandler({ dataDir = path.join(root, "data"), collect = null, demo = false } = {}) {
+// feedback: 의견 저장소. 주지 않으면 환경변수 설정을 쓰고, null 이면 끈다.
+export function createHandler({ dataDir = path.join(root, "data"), collect = null, demo = false, feedback } = {}) {
   const refresh = createRefresher(collect);
+  const store = feedback === undefined ? configuredStore : async () => feedback;
   return async (req, res) => {
     try {
       // 다른 이름(주소)으로 이 PC 에 접근하게 만드는 공격을 막는다. 공개 데모는 이 PC 밖에서 열리므로 건너뛴다.
@@ -225,7 +256,7 @@ export function createHandler({ dataDir = path.join(root, "data"), collect = nul
       if (!demo && !LOCAL_HOSTS.includes(host)) throw new HttpError(403, "허용되지 않은 주소입니다.");
 
       const url = new URL(req.url, "http://localhost");
-      if (url.pathname.startsWith("/api/")) return await api(req, res, url, dataDir, refresh, demo);
+      if (url.pathname.startsWith("/api/")) return await api(req, res, url, dataDir, refresh, demo, store);
 
       const file = req.method === "GET" && Object.hasOwn(FILES, url.pathname) ? FILES[url.pathname] : null;
       if (!file) throw new HttpError(404, "없는 주소입니다.");

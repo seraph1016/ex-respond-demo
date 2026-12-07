@@ -224,3 +224,17 @@ summary { cursor: pointer; font-weight: 700; min-height: 32px; color: var(--ink)
   .board { display: block; }
   .map-col { position: static; max-height: none; }
 }
+
+/* 관리자 의견 */
+.feedback { margin-top: 20px; padding: 20px; border: 1px solid var(--line-soft); border-radius: var(--radius); background: var(--card); }
+.feedback h2 { margin: 0 0 4px; font-size: 18px; }
+.feedback fieldset { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 12px 0 0; padding: 0; border: 0; font-size: 14px; }
+.feedback legend { float: left; margin-right: 6px; font-weight: 700; color: var(--muted); }
+.feedback label.field { display: block; margin-top: 12px; font-size: 13px; font-weight: 700; color: var(--muted); }
+.feedback textarea, .feedback label.field input { display: block; width: 100%; margin-top: 4px; padding: 10px; border: 1px solid var(--line); border-radius: var(--radius-small); font: inherit; }
+.feedback .buttons { display: flex; gap: 8px; margin-top: 12px; }
+.feedback .buttons button { min-height: 48px; white-space: nowrap; padding: 0 14px; border-radius: var(--radius-small); }
+.feedback .buttons .primary { flex: 1; }
+.feedback ul { list-style: none; margin: 12px 0 0; padding: 0; }
+.feedback li { margin-top: 8px; padding: 12px; border-radius: var(--radius-small); background: var(--layer); font-size: 13px; line-height: 20px; white-space: pre-wrap; overflow-wrap: anywhere; }
+@media print { .feedback { display: none; } }

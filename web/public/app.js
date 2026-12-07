@@ -1,6 +1,7 @@
 // 화면. 받은 값은 모두 글자로만 넣는다(textContent). innerHTML 을 쓰지 않는다.
 import { createApi } from "/api.js";
 import { createMapView } from "/map.js";
+import { feedbackBox } from "/feedback-ui.js";
 import { blockChips, readBlocked, toggleBlocked, limitBlocked, autoLanes } from "/lanemath.js";
 
 const api = createApi();
@@ -10,6 +11,7 @@ const results = $("#results");
 let mode = "direct";
 let incidents = [];
 let routes = [];
+let feedbackOn = false; // 의견 저장소가 설정된 경우에만 의견 칸을 보인다.
 let demo = false; // 공개 읽기 전용 데모: 실시간 수집과 오늘 사고를 쓰지 않는다.
 
 function el(tag, attributes = {}, ...children) {
@@ -165,6 +167,7 @@ async function init() {
   const [config, { dates }] = await Promise.all([api.config(), api.dates()]);
   routes = config.routes;
   demo = config.demo;
+  feedbackOn = config.feedback;
   if (demo) {
     $("#mode-today").hidden = true;
     $("#demo-note").textContent = "공개 데모입니다. 받아 둔 과거 자료로 만든 시연이며 실시간 자료는 쓰지 않습니다. 실제 대응에는 쓰지 마세요.";
@@ -316,7 +319,7 @@ function render(data) {
       { class: "board" },
       el("div", { class: "head" }, summary, warnings),
       mapSection,
-      el("div", { class: "actions-col" }, tabs, panel, reason),
+      el("div", { class: "actions-col" }, tabs, panel, reason, feedbackOn ? feedbackBox({ el, api, incident, scenarios }) : null),
     ),
   );
   select(0);

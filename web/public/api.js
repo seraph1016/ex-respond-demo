@@ -17,6 +17,8 @@ export function createApi(baseUrl = "") {
     incidents: (date, route) => call(`/incidents?date=${encodeURIComponent(date)}&route=${encodeURIComponent(route)}`),
     lanes: (input) => call(`/lanes?${new URLSearchParams(input)}`),
     today: () => call("/today"),
+    feedback: (body) =>
+      call("/feedback", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) }),
     refresh: () => call("/refresh", { method: "POST", headers: { "content-type": "application/json" }, body: "{}" }),
     alerts: (demo = false) => call(`/alerts${demo ? "?demo=1" : ""}`),
     scenarios: (input) =>

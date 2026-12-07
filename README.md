@@ -16,6 +16,6 @@
 ## Vercel에 올리기
 1. 이 폴더를 GitHub 저장소로 올립니다(저장소는 비공개로 둘 수 있습니다).
 2. Vercel에서 그 저장소를 가져옵니다. Framework Preset 은 **Other**, 빌드 명령은 비워 둡니다(출력 폴더는 `vercel.json` 이 정합니다).
-3. 환경변수는 필요 없습니다.
+3. 의견 칸을 쓰려면 Vercel 환경변수 `SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY` 를 넣고 다시 배포합니다. 없으면 의견 칸이 숨겨집니다. 키는 저장소에 넣지 않습니다.
 
 `vercel.json` 의 `outputDirectory: "public"` 은 저장소의 `data/`, `config/`, `web/` 같은 폴더가 정적 파일로 내려받아지는 것을 막습니다. 지우지 마세요.
