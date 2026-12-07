@@ -35,6 +35,12 @@ async function save(file, value) {
   await rename(tmp, file);
 }
 
+// 파일에 쓰지 않고 실시간 돌발만 받는다(공개 데모의 알림).
+export async function fetchEvents({ key, fetchImpl }) {
+  const { items } = await fetchAll(source.apiPath, { key, fetchImpl });
+  return items.map(source.normalize).map(({ raw, ...r }) => r);
+}
+
 export async function collectEvents({ dataDir, key, fetchImpl, now = new Date() }) {
   const { items } = await fetchAll(source.apiPath, { key, fetchImpl });
   const normalized = items.map(source.normalize);

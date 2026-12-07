@@ -10,7 +10,7 @@ import { fileURLToPath } from "node:url";
 import path from "node:path";
 import { analyze, listIncidents, findLanes } from "../processing/run.mjs";
 import { checksFor } from "../processing/render.mjs";
-import { pickAlerts, pickToday } from "../processing/alerts.mjs";
+import { pickAlerts, pickToday, pickLive } from "../processing/alerts.mjs";
 import { collectEvents, kstDate } from "../input/events.mjs";
 import { supabaseStore, readEntry } from "./feedback.mjs";
 
@@ -53,7 +53,8 @@ class HttpError extends Error {
 }
 
 function send(res, status, type, body) {
-  res.writeHead(status, { ...SECURITY_HEADERS, "content-type": type });
+  const cache = res.getHeader("x-live-cache") ? { "cache-control": "public, max-age=0, s-maxage=60" } : {};
+  res.writeHead(status, { ...SECURITY_HEADERS, ...cache, "content-type": type });
   res.end(body);
 }
 const sendJson = (res, status, value) => send(res, status, "application/json; charset=utf-8", JSON.stringify(value));
@@ -178,6 +179,37 @@ async function feedbackResponse(req, store) {
   return { ok: true };
 }
 
+const LIVE_MS = 60_000; // 공개 데모가 포털을 부르는 최소 간격
+const LIVE_FAILED = "실시간 자료를 받지 못했습니다. 잠시 뒤 다시 확인합니다.";
+
+// 결과와 실패를 모두 60초 동안 함께 써서, 방문자가 많아도 포털을 자주 부르지 않는다.
+function createLive(live) {
+  let last = null;
+  return async () => {
+    if (!last || Date.now() - last.at >= LIVE_MS) {
+      const result = Promise.resolve().then(live).then(
+        (items) => ({ items, collectedAt: new Date().toISOString() }),
+        (e) => {
+          console.error(`실시간 수집 실패: ${e.message}`);
+          return { items: [], collectedAt: null, message: LIVE_FAILED };
+        },
+      );
+      last = { at: Date.now(), result };
+    }
+    return last.result;
+  };
+}
+
+async function liveResponse(current) {
+  const routes = JSON.parse(await readFile(path.join(root, "config", "routes.json"), "utf8"));
+  const rules = JSON.parse(await readFile(path.join(root, "config", "rules.json"), "utf8"));
+  const { items, collectedAt, message } = await current();
+  return {
+    live: true, demo: false, pollSeconds: LIVE_MS / 1000, collectedAt, message,
+    alerts: pickLive(items, { routes, rules, date: kstDate(Date.now()) }),
+  };
+}
+
 // 간격 안의 요청과 동시에 온 요청은 마지막 호출의 결과를 함께 쓴다.
 function createRefresher(collect) {
   let last = null;
@@ -198,13 +230,14 @@ function createRefresher(collect) {
   };
 }
 
-async function api(req, res, url, dataDir, refresh, demo, feedback) {
+async function api(req, res, url, dataDir, refresh, demo, feedback, live) {
   const route = `${req.method} ${url.pathname}`;
   if (route === "GET /api/v1/config") {
     const routes = JSON.parse(await readFile(path.join(root, "config", "routes.json"), "utf8"));
     return sendJson(res, 200, {
       demo,
       feedback: Boolean(await feedback()),
+      live: Boolean(live),
       routes: Object.entries(routes).map(([name, r]) => ({ name, directions: Object.keys(r.directions), kmRange: r.kmRange ?? null })),
       places: ["진출로", "진입로", "램프", "요금소 광장"],
       types: ["사고", "고장"],
@@ -222,6 +255,11 @@ async function api(req, res, url, dataDir, refresh, demo, feedback) {
   if (route === "GET /api/v1/lanes") {
     const input = Object.fromEntries(["route", "direction", "km"].map((k) => [k, url.searchParams.get(k) ?? undefined]));
     return sendJson(res, 200, await findLanes(input, { dataDir }));
+  }
+  if (route === "GET /api/v1/alerts" && live && url.searchParams.get("demo") !== "1") {
+    // CDN 도 60초 동안 같은 답을 준다.
+    res.setHeader("x-live-cache", "60");
+    return sendJson(res, 200, await liveResponse(live));
   }
   if (route === "GET /api/v1/alerts") {
     return sendJson(res, 200, await alertResponse(dataDir, demo || url.searchParams.get("demo") === "1"));
@@ -246,7 +284,8 @@ async function api(req, res, url, dataDir, refresh, demo, feedback) {
 // collect: 실시간 자료를 받아 data/ 를 갱신하는 함수. 없으면 새로고침은 안내만 한다.
 // demo: 공개 읽기 전용. 어떤 주소로 열어도 되고, 실시간 수집과 오늘 사고는 쓰지 않는다.
 // feedback: 의견 저장소. 주지 않으면 환경변수 설정을 쓰고, null 이면 끈다.
-export function createHandler({ dataDir = path.join(root, "data"), collect = null, demo = false, feedback } = {}) {
+export function createHandler({ dataDir = path.join(root, "data"), collect = null, demo = false, feedback, live = null } = {}) {
+  const current = demo && live ? createLive(live) : null;
   const refresh = createRefresher(collect);
   const store = feedback === undefined ? configuredStore : async () => feedback;
   return async (req, res) => {
@@ -256,7 +295,7 @@ export function createHandler({ dataDir = path.join(root, "data"), collect = nul
       if (!demo && !LOCAL_HOSTS.includes(host)) throw new HttpError(403, "허용되지 않은 주소입니다.");
 
       const url = new URL(req.url, "http://localhost");
-      if (url.pathname.startsWith("/api/")) return await api(req, res, url, dataDir, refresh, demo, store);
+      if (url.pathname.startsWith("/api/")) return await api(req, res, url, dataDir, refresh, demo, store, current);
 
       const file = req.method === "GET" && Object.hasOwn(FILES, url.pathname) ? FILES[url.pathname] : null;
       if (!file) throw new HttpError(404, "없는 주소입니다.");

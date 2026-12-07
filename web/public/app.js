@@ -12,6 +12,7 @@ let mode = "direct";
 let incidents = [];
 let routes = [];
 let feedbackOn = false; // 의견 저장소가 설정된 경우에만 의견 칸을 보인다.
+let live = false; // 공개 데모에서 사고 알림만 실시간인 상태
 let demo = false; // 공개 읽기 전용 데모: 실시간 수집과 오늘 사고를 쓰지 않는다.
 
 function el(tag, attributes = {}, ...children) {
@@ -167,10 +168,13 @@ async function init() {
   const [config, { dates }] = await Promise.all([api.config(), api.dates()]);
   routes = config.routes;
   demo = config.demo;
+  live = config.live;
   feedbackOn = config.feedback;
   if (demo) {
     $("#mode-today").hidden = true;
-    $("#demo-note").textContent = "공개 데모입니다. 받아 둔 과거 자료로 만든 시연이며 실시간 자료는 쓰지 않습니다. 실제 대응에는 쓰지 마세요.";
+    $("#demo-note").textContent = live
+      ? "공개 데모입니다. 사고 알림만 한국도로공사 실시간 자료이고, 시설 자료는 받아 둔 것입니다. 실제 대응에는 쓰지 마세요."
+      : "공개 데모입니다. 받아 둔 과거 자료로 만든 시연이며 실시간 자료는 쓰지 않습니다. 실제 대응에는 쓰지 마세요.";
     $("#demo-note").hidden = false;
   }
   form.elements.route.append(...routes.map((r) => option(r.name)));
@@ -425,7 +429,7 @@ function drawAlerts() {
   const open = alerts.filter((a) => !dismissed.has(a.id));
   $("#alert-count").textContent = open.length;
   $("#alert-open").classList.toggle("has", open.length > 0);
-  $("#alert-title").textContent = demoMode ? "[시연] 사고 알림" : "새 사고 알림";
+  $("#alert-title").textContent = demoMode ? "[시연] 사고 알림" : live ? "오늘 사고 현황" : "새 사고 알림";
   $("#alert-list").replaceChildren(
     ...open.map((a) => {
       const apply = el("button", { type: "button", class: "primary" }, "적용하기");
@@ -440,10 +444,12 @@ function drawAlerts() {
         dismiss(a.id);
         drawAlerts();
       });
+      if (a.supported === false) apply.hidden = true;
       return el(
         "li",
         {},
-        el("strong", {}, `${a.route} ${a.direction} ${a.km}k ${a.type}`),
+        el("strong", {}, `${a.route} ${a.direction ?? ""} ${a.km === null ? "" : `${a.km}k`} ${a.type}${a.state ? ` · ${a.state}` : ""}`),
+        a.supported === false ? el("span", { class: "hint" }, "시나리오를 지원하지 않는 노선·구간입니다.") : null,
         el("span", {}, `${a.time} · ${a.pointName}`),
         el("span", {}, a.text || "내용 없음"),
         el("span", { class: "hint" }, a.place ? `본선 외: ${a.place}` : a.blocked ? `차단 차로: ${a.blocked}` : "차단 차로 정보 없음"),
@@ -451,7 +457,7 @@ function drawAlerts() {
       );
     }),
   );
-  if (!open.length) $("#alert-list").replaceChildren(el("li", {}, "확인하지 않은 알림이 없습니다."));
+  if (!open.length) $("#alert-list").replaceChildren(el("li", {}, live && !demoMode && !alerts.length ? "오늘 받은 사고가 없습니다." : "확인하지 않은 알림이 없습니다."));
 }
 
 async function pollAlerts({ demo = false, show = false } = {}) {
@@ -461,7 +467,9 @@ async function pollAlerts({ demo = false, show = false } = {}) {
   alerts = data.alerts;
   if (demo) for (const a of alerts) dismissed.delete(a.id);
   const fresh = alerts.some((a) => !known.has(a.id) && !dismissed.has(a.id));
-  $("#alert-status").textContent = data.demo
+  $("#alert-status").textContent = data.live
+    ? data.message ?? `한국도로공사 실시간 자료 · ${new Date(data.collectedAt).toLocaleTimeString("ko-KR")} 수집 · 오늘 ${alerts.length}건`
+    : data.demo
     ? "과거 이력의 사고를 지금 들어온 것처럼 보여 주는 시연입니다."
     : !data.collectedAt
       ? "실시간 자료가 없습니다. '오늘 사고'의 새로고침을 누르세요."

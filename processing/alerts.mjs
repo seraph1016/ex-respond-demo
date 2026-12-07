@@ -70,3 +70,27 @@ export function pickToday(rows, { routes, rules }) {
     }),
   );
 }
+
+// 공개 데모의 '오늘 현황': 모든 노선의 오늘 사고. 지원 노선만 시나리오를 만들 수 있다(supported).
+export function pickLive(rows, { routes, rules, date }) {
+  const latest = new Map();
+  for (const e of rows) {
+    if (e.occurredDate !== date || !rules.alert.types.includes(e.accidentType)) continue;
+    const id = [e.route, e.direction, e.pointName, e.occurredDate].join("|");
+    if (latest.has(id) && String(latest.get(id).occurredHour) >= String(e.occurredHour)) continue;
+    latest.set(id, e);
+  }
+  return [...latest.entries()]
+    .sort(([, a], [, b]) => String(b.occurredHour).localeCompare(String(a.occurredHour)))
+    .map(([id, e]) => {
+      const route = routes[e.route];
+      const km = parseKm(e.pointName).startKm;
+      const [min, max] = route?.kmRange ?? [-Infinity, Infinity];
+      return {
+        id, route: e.route, direction: e.direction, km, pointName: e.pointName, type: e.accidentType,
+        time: `${e.occurredDate} ${String(e.occurredHour).slice(0, 5)}`, text: e.text ?? "",
+        blocked: blockedText(parseBlockage(e.text)), place: parsePlace(e.text), state: e.processName ?? null,
+        supported: Boolean(route && Object.hasOwn(route.directions, e.direction ?? "") && km !== null && km >= min && km <= max),
+      };
+    });
+}
