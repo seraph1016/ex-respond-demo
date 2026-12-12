@@ -14,6 +14,15 @@
 
 이 폴더는 원본 프로젝트의 `scripts/build-demo.mjs` 가 만든 결과물입니다. 직접 고치지 말고 원본에서 고친 뒤 다시 만드세요.
 
+## 내 PC에서 실행
+Node.js 22 이상이 있으면 추가 설치 없이 실행됩니다. 받아 둔 자료가 `data/` 에 들어 있습니다.
+
+```
+node web/server.mjs
+```
+
+브라우저에서 http://localhost:4173 을 엽니다. 실시간 알림을 보려면 `.env` 파일에 `EX_API_KEY=발급받은키` 를 적습니다(올리지 않음).
+
 ## Vercel에 올리기
 1. 이 폴더를 GitHub 저장소로 올립니다(저장소는 비공개로 둘 수 있습니다).
 2. Vercel에서 그 저장소를 가져옵니다. Framework Preset 은 **Other**, 빌드 명령은 비워 둡니다(출력 폴더는 `vercel.json` 이 정합니다).
